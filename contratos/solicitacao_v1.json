@@ -1,0 +1,14 @@
+{
+  "$comment": "Contrato de solicitação v1 (exemplo). Campos exigidos pelo motor: id, departamento, tipo, formato, dados, origem_dados, autorizacao.",
+  "id": "RADAR-2026-000123-inscricoes-abertas",
+  "departamento": "Radar",
+  "tipo": "concurso",
+  "formato": ["feed", "story", "share"],
+  "variantes": ["padrao"],
+  "dados": {"titulo": "...", "status": "Inscrições abertas", "campos": [["Banca","..."],["Prazo","..."]], "fonte": "...", "conferido_em": "dd/mm/aaaa"},
+  "origem_dados": "radar_publico_v1.json#id",
+  "autorizacao": "aprovado_automatico | quarentena | teste_interno_nao_publicar",
+  "sintetico": false,
+  "prioridade": "normal",
+  "alt": "texto alternativo"
+}

@@ -1,0 +1,10 @@
+{
+  "$comment": "Contrato de entrega v1: cada pedido gera um manifesto (ver saida/pilotos/manifestos.json). Campos reais emitidos pelo motor 0.1.0.",
+  "id_material": "FV-<12 hex da chave do pedido>", "id_solicitacao": "...", "departamento": "...", "tipo": "...",
+  "template": "tipo@versao", "versao": "0.1.0", "gerado_em": "ISO-8601", "origem_dados": "...", "dados_sinteticos": false,
+  "autorizacao_editorial": "...", "estado_publicacao": "nao_publicado (a Fábrica nunca publica)",
+  "licenca": "material próprio", "creditos": [], "texto_alternativo": "...", "custo_efetivo_brl": 0.0,
+  "estado_validacao": "aprovado | reprovado",
+  "arquivos": [{"arquivo": "...", "formato": "feed", "largura": 1080, "altura": 1350, "variante": "padrao", "tamanho_bytes": 0, "sha256": "...", "validacao": {"aprovado": true, "testes": {}}}],
+  "$pendente": ["URL estável (R2/CDN), legendas/transcrição por arquivo de vídeo, duração (vídeos têm manifesto próprio)"]
+}
