@@ -1,0 +1,49 @@
+{
+ "disponiveis_pt_BR": [
+  "pt-BR-AntonioNeural",
+  "pt-BR-BrendaNeural",
+  "pt-BR-DonatoNeural",
+  "pt-BR-ElzaNeural",
+  "pt-BR-FabioNeural",
+  "pt-BR-FranciscaNeural",
+  "pt-BR-GiovannaNeural",
+  "pt-BR-HumbertoNeural",
+  "pt-BR-JulioNeural",
+  "pt-BR-LeilaNeural",
+  "pt-BR-LeticiaNeural",
+  "pt-BR-ManuelaNeural",
+  "pt-BR-NicolauNeural",
+  "pt-BR-ThalitaNeural",
+  "pt-BR-ValerioNeural",
+  "pt-BR-YaraNeural"
+ ],
+ "monologo": {
+  "Aula e Bizu - Voz 1": "pt-BR-FranciscaNeural",
+  "Aula e Bizu - Voz 2": "pt-BR-ThalitaNeural",
+  "Aula e Bizu - Voz 3": "pt-BR-AntonioNeural",
+  "Aula e Bizu - Voz 4": "pt-BR-DonatoNeural",
+  "Noticiário e Radar - Voz 1": "pt-BR-FranciscaNeural",
+  "Noticiário e Radar - Voz 2": "pt-BR-ThalitaNeural",
+  "Noticiário e Radar - Voz 3": "pt-BR-AntonioNeural",
+  "Noticiário e Radar - Voz 4": "pt-BR-DonatoNeural",
+  "Lei seca - Voz 1": "pt-BR-FranciscaNeural",
+  "Lei seca - Voz 2": "pt-BR-ThalitaNeural",
+  "Lei seca - Voz 3": "pt-BR-AntonioNeural",
+  "Lei seca - Voz 4": "pt-BR-DonatoNeural"
+ },
+ "dialogo": {
+  "Podcast em dupla - Opção 1": [
+   "pt-BR-FranciscaNeural",
+   "pt-BR-AntonioNeural"
+  ],
+  "Podcast em dupla - Opção 2": [
+   "pt-BR-ThalitaNeural",
+   "pt-BR-DonatoNeural"
+  ],
+  "Podcast em dupla - Opção 3": [
+   "pt-BR-BrendaNeural",
+   "pt-BR-FabioNeural"
+  ]
+ },
+ "parou": null
+}
