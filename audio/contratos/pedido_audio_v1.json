@@ -1,0 +1,13 @@
+{
+  "$comment": "Pedido de episódio v1 (consumido pela fila). Departamentos consumidores: PND, Radar, Questões, Marketing. Mesmo pedido = mesmo job (idempotente).",
+  "versao_contrato": "audio-pedido-1.0",
+  "departamento": "PND | Radar | Questoes | Editorial | Marketing",
+  "modalidade": "ouvir_noticia | ouvir_resumo | radar_concurso | aula | bizu | revisao | questao_comentada",
+  "linha": "Probatux Notícias",
+  "disciplina": "...", "assunto": "...",
+  "origem_dados": "ex.: noticia-diaria 2.1.0 #id | radar_publico_v1.json#id",
+  "autorizacao": "aprovado_automatico | quarentena | teste_interno_nao_publicar",
+  "roteiro": [{"locutor": "A", "texto": "..."}],
+  "fonte": "texto da fonte e data de atualização, preservados do departamento de origem",
+  "regras": {"nao_inventar_dados": true, "distinguir_confirmado_estimado_nao_divulgado": true, "respeitar_quarentena_e_retificacao": true}
+}

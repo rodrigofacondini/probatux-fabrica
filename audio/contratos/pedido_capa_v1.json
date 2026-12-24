@@ -1,0 +1,8 @@
+{
+  "$comment": "Solicitação à Fábrica Visual no contrato solicitacao_v1 dela (tipo podcast; capa 3000², quadrado, vertical, miniatura 1280x720).",
+  "id": "AUDIO-<episodio_id>", "departamento": "Audio", "tipo": "podcast",
+  "formato": ["capa_podcast", "quadrado", "story", "miniatura"], "variantes": ["padrao"],
+  "dados": {"titulo": "...", "linha": "...", "disciplina": "...", "duracao": "mm:ss", "fonte": "Probatux Academy", "conferido_em": "dd/mm/aaaa"},
+  "origem_dados": "PROBATUX-AUDIO-CATALOGO#episodio_id", "autorizacao": "teste_interno_nao_publicar",
+  "sintetico": false, "prioridade": "baixa", "alt": "Capa do episódio ..."
+}

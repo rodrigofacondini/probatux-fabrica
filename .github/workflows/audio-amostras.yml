@@ -1,0 +1,61 @@
+# Amostras do benchmark às cegas com motores em nuvem (Azure Speech F0 e Gemini), com trava de franquia.
+# Segredos: AZURE_SPEECH_KEY, AZURE_SPEECH_REGION, GEMINI_API_KEY (motores) e R2_AUDIO_* (estado de consumo e amostras).
+# Só texto autoral de teste (artigo 5º da CF). Nada é publicado: as amostras vão ao R2 privado (audio/_benchmark/) e como artefato do run.
+# Não ativa plano pago, não cria recurso, para no limite interno de consumo ou no primeiro 429.
+name: audio-amostras
+on:
+  workflow_dispatch:
+    inputs:
+      motor:
+        description: "Motor: azure, gemini ou ambos"
+        required: true
+        default: "azure"
+        type: choice
+        options: [azure, gemini, ambos]
+jobs:
+  amostras:
+    runs-on: ubuntu-latest
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_AUDIO_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_AUDIO_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      ENDPOINT: https://${{ secrets.R2_AUDIO_ACCOUNT_ID }}.r2.cloudflarestorage.com
+      BUCKET: ${{ secrets.R2_AUDIO_BUCKET }}
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Dependências
+        run: |
+          pip install numpy num2words
+          ffmpeg -version | head -1
+      - name: Restaurar contador de consumo (R2 privado)
+        run: |
+          mkdir -p estado saida
+          aws s3 cp "s3://$BUCKET/audio/_estado/franquias.sqlite" estado/franquias.sqlite --endpoint-url "$ENDPOINT" || echo "sem contador anterior (primeira execução)"
+      - name: Gerar amostras
+        working-directory: audio
+        run: |
+          rc=0
+          for m in $( [ "${{ inputs.motor }}" = "ambos" ] && echo "azure gemini" || echo "${{ inputs.motor }}" ); do
+            python -m fabrica_audio.amostras --motor "$m" --saida "../saida/$m" --estado ../estado/franquias.sqlite --dados dados || rc=$?
+          done
+          exit 0
+      - name: Guardar contador e amostras no R2 (privado)
+        if: always()
+        run: |
+          aws s3 cp estado/franquias.sqlite "s3://$BUCKET/audio/_estado/franquias.sqlite" --endpoint-url "$ENDPOINT" || true
+          aws s3 cp saida "s3://$BUCKET/audio/_benchmark/${{ github.run_id }}/" --recursive --endpoint-url "$ENDPOINT" || true
+      - name: Resumo (sem segredos)
+        if: always()
+        run: |
+          for f in saida/*/relatorio.json; do echo "== $f"; python3 -c "import json,sys; d=json.load(open('$f')); print('parou:', d['parou']); print(json.dumps(d['franquias'],ensure_ascii=False))"; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: amostras-${{ github.run_id }}
+          path: saida/
+          retention-days: 7

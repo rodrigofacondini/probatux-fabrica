@@ -1,0 +1,10 @@
+{
+ "em5min": {"principal": "gemini-3.8-flash-tts", "secundario": "azure-f0", "contingencia": null},
+ "aulas": {"principal": "gemini-3.8-flash-tts", "secundario": "azure-f0", "contingencia": null},
+ "bizu": {"principal": "gemini-3.8-flash-tts", "secundario": "azure-f0", "contingencia": null},
+ "noticias": {"principal": "azure-f0", "secundario": "gemini-3.8-flash-tts", "contingencia": null},
+ "radar": {"principal": "azure-f0", "secundario": "gemini-3.8-flash-tts", "contingencia": null},
+ "marketing": {"principal": "gemini-3.8-flash-tts", "secundario": null, "contingencia": null},
+ "leitura": {"principal": "kokoro-local", "secundario": "piper-local", "contingencia": null},
+ "_obs": "PROPOSTA inicial de perfis; nada homologado. Só vale após dados/homologacao_linhas.json marcar o motor para a linha."
+}

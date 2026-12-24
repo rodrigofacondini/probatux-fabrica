@@ -1,0 +1,237 @@
+{
+ "versao": "1.0.0",
+ "atualizado": "2026-12-24",
+ "regras": "Grafia correta nos textos escritos; adaptação só na camada de síntese. status: homologada (pelo fundador/Direção-Geral) | candidata (aguarda avaliação do fundador) | tecnica (regra mecânica, sem juízo de pronúncia).",
+ "marca": [
+  {
+   "texto": "PROBATUX",
+   "fala": "Probátus",
+   "status": "homologada",
+   "origem": "PA-DG-CLAUDE-AUDIO-001/A02"
+  }
+ ],
+ "bancas": [
+  {
+   "texto": "Cebraspe",
+   "fala": "Cebráspe",
+   "alternativas": [
+    "Cebrás-pe",
+    "Cê-brás-pe"
+   ],
+   "status": "homologada",
+   "origem": "Fundador, 24/12/2026 (amostras A/B/C; variante exata não especificada, mantida \"Cebráspe\")"
+  },
+  {
+   "texto": "CESPE/Cebraspe",
+   "fala": "Cespe Cebráspe",
+   "status": "candidata"
+  },
+  {
+   "texto": "CESPE",
+   "fala": "Cespê",
+   "status": "candidata"
+  },
+  {
+   "texto": "VUNESP",
+   "fala": "Vunéspi",
+   "status": "homologada",
+   "alternativas": [
+    "Vunéspi",
+    "Vu-nés-pi"
+   ],
+   "obs": "Fundador 24/12: escolheu A (Vunéspi).",
+   "origem": "Fundador, 24/12/2026: variantes A e C melhores; adotada A (Vunéspi). Motor local, uso satisfatório sem custo."
+  },
+  {
+   "texto": "FGV",
+   "fala": "éfe-gê-vê",
+   "status": "aceita_com_ressalva",
+   "obs": "Fundador 24/12: soa \"F...GV\" no motor local, aceito por ora (custo zero). Reavaliar com Gemini/Azure."
+  },
+  {
+   "texto": "FCC",
+   "fala": "éfe cê cê",
+   "status": "candidata"
+  },
+  {
+   "texto": "IBFC",
+   "fala": "i bê éfe cê",
+   "status": "candidata"
+  },
+  {
+   "texto": "AOCP",
+   "fala": "a ó cê pê",
+   "status": "candidata"
+  },
+  {
+   "texto": "Cesgranrio",
+   "fala": "Cesgranrio",
+   "status": "candidata"
+  },
+  {
+   "texto": "Quadrix",
+   "fala": "Quádrix",
+   "status": "candidata"
+  },
+  {
+   "texto": "Fundatec",
+   "fala": "Fundatéc",
+   "status": "candidata"
+  }
+ ],
+ "siglas": [
+  {
+   "texto": "STF",
+   "fala": "S T F",
+   "status": "tecnica"
+  },
+  {
+   "texto": "STJ",
+   "fala": "S T J",
+   "status": "tecnica"
+  },
+  {
+   "texto": "TST",
+   "fala": "T S T",
+   "status": "tecnica"
+  },
+  {
+   "texto": "TSE",
+   "fala": "T S E",
+   "status": "tecnica"
+  },
+  {
+   "texto": "CF/88",
+   "fala": "Constituição Federal de 1988",
+   "status": "tecnica"
+  },
+  {
+   "texto": "CF",
+   "fala": "Constituição Federal",
+   "status": "tecnica"
+  },
+  {
+   "texto": "CP",
+   "fala": "Código Penal",
+   "status": "tecnica"
+  },
+  {
+   "texto": "CPP",
+   "fala": "Código de Processo Penal",
+   "status": "tecnica"
+  },
+  {
+   "texto": "CC",
+   "fala": "Código Civil",
+   "status": "tecnica"
+  },
+  {
+   "texto": "ECA",
+   "fala": "Estatuto da Criança e do Adolescente",
+   "status": "tecnica"
+  },
+  {
+   "texto": "LAI",
+   "fala": "Lei de Acesso à Informação",
+   "status": "tecnica"
+  },
+  {
+   "texto": "PM-SP",
+   "fala": "P M São Paulo",
+   "status": "tecnica"
+  },
+  {
+   "texto": "PM",
+   "fala": "P M",
+   "status": "tecnica"
+  },
+  {
+   "texto": "DOU",
+   "fala": "Diário Oficial da União",
+   "status": "tecnica"
+  },
+  {
+   "texto": "OAB",
+   "fala": "O A B",
+   "status": "tecnica"
+  },
+  {
+   "texto": "MP",
+   "fala": "Ministério Público",
+   "status": "tecnica"
+  },
+  {
+   "texto": "CNJ",
+   "fala": "C N J",
+   "status": "tecnica"
+  },
+  {
+   "texto": "ADI",
+   "fala": "A D I",
+   "status": "tecnica"
+  },
+  {
+   "texto": "ADPF",
+   "fala": "A D P F",
+   "status": "tecnica"
+  },
+  {
+   "texto": "HC",
+   "fala": "H C",
+   "status": "tecnica"
+  },
+  {
+   "texto": "PCD",
+   "fala": "P C D",
+   "status": "tecnica"
+  },
+  {
+   "texto": "INSS",
+   "fala": "I N S S",
+   "status": "tecnica"
+  },
+  {
+   "texto": "IBGE",
+   "fala": "I B G E",
+   "status": "tecnica"
+  },
+  {
+   "texto": "PNCP",
+   "fala": "P N C P",
+   "status": "tecnica"
+  },
+  {
+   "texto": "PE",
+   "fala": "Pernambuco",
+   "status": "tecnica"
+  },
+  {
+   "texto": "SP",
+   "fala": "São Paulo",
+   "status": "tecnica"
+  }
+ ],
+ "orgaos_localidades": [],
+ "termos_estrangeiros": [
+  {
+   "texto": "podcast",
+   "fala": "pódcast",
+   "status": "tecnica"
+  },
+  {
+   "texto": "online",
+   "fala": "onláin",
+   "status": "tecnica"
+  }
+ ],
+ "formatos": {
+  "moeda": "R$ 1.234,56 -> mil duzentos e trinta e quatro reais e cinquenta e seis centavos",
+  "data": "24/12/2026 -> vinte e quatro de dezembro de dois mil e vinte e seis",
+  "hora": "14h30 -> catorze e trinta",
+  "percentual": "N% -> N por cento",
+  "artigo": "art. 5º -> artigo quinto; art. 12 -> artigo doze",
+  "paragrafo": "§ 2º -> parágrafo segundo",
+  "inciso": "inciso IV -> inciso quatro",
+  "lei": "Lei 8.112/1990 -> Lei oito mil cento e doze de mil novecentos e noventa"
+ }
+}

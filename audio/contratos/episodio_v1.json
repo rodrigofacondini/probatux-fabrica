@@ -1,0 +1,21 @@
+{
+  "$comment": "Contrato de episódio v1 para o site (probatux.academy), Área do Aluno, Radares e Marketing. Emitido pela Fábrica de Áudio; o site só lê. A Fábrica nunca publica: estado_publicacao muda por autorização vigente.",
+  "versao_contrato": "audio-episodio-1.0",
+  "episodio_id": "uuid5 estável (nunca muda, mesmo que o arquivo seja substituído)",
+  "titulo": "...", "descricao": "...",
+  "linha": "Probatux em 5 Minutos | Probatux Aula | Probatux Bizu | Probatux Notícias | Probatux Radar | Probatux Revisão | Probatux Questões",
+  "disciplina": "...", "assunto": "...",
+  "duracao_s": 0, "formato": "mp3", "bitrate_kbps": 128, "loudness_lufs": -16,
+  "audio_url": "URL estável (R2) — vazio até haver autorização de publicação",
+  "audio_origem": {"drive_id": "...", "sha256": "...", "bytes": 0},
+  "capa": {"url": null, "solicitacao_fabrica_visual": "id do pedido", "quadrada": null, "vertical": null},
+  "transcricao": "não obrigatória; campo opcional apenas para uso interno ou legenda de vídeo",
+  "referencias": [{"tipo": "noticia_pnd | edital_radar | material_kit", "id": "...", "url": "..."}],
+  "voz_ia": true, "aviso_ia": "Voz gerada por inteligência artificial",
+  "motor": "nome do motor de voz homologado ou 'nlm' (acervo NotebookLM)",
+  "produzido_em": "ISO-8601", "atualizado_em": "ISO-8601",
+  "acesso": "livre | aluno | pro",
+  "estado_editorial": "finalizado | em_processamento | quarentena | reprovado | substituido",
+  "estado_publicacao": "nao_publicado | publicado",
+  "substitui": null, "substituido_por": null
+}

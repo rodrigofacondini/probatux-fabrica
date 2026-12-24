@@ -1,0 +1,8 @@
+{
+ "gemini-3.8-flash-tts": {"unidade": "segundos", "periodo": "dia", "franquia": null, "margem": 0.8, "obs": "Limites do plano grátis só aparecem no painel da conta; usar o teto interno definido pelo Rodrigo e parar no primeiro 429."},
+ "azure-f0": {"unidade": "caracteres", "periodo": "mes", "franquia": 500000, "margem": 0.8, "obs": "F0 neural 0,5 M caracteres/mês (conferir ao criar o recurso)."},
+ "gcp-chirp3hd": {"unidade": "caracteres", "periodo": "mes", "franquia": 1000000, "margem": 0.8, "obs": "Exige conta de faturamento; só com teto de consumo e decisão da DG."},
+ "gcp-wavenet": {"unidade": "caracteres", "periodo": "mes", "franquia": 4000000, "margem": 0.8, "obs": "idem"},
+ "kokoro-local": {"unidade": "caracteres", "periodo": "mes", "franquia": null},
+ "piper-local": {"unidade": "caracteres", "periodo": "mes", "franquia": null}
+}
