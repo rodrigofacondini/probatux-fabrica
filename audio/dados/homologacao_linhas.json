@@ -1,1 +1,45 @@
-{"_obs": "Homologação por finalidade. Vazio: nada homologado ainda. Formato: {motor: {linha: {homologado: true, nota: 0-100, voz: ..., data: ..., por: fundador}}}. Só o fundador homologa."}
+{
+ "_obs": "Homologação por finalidade. Formato: {motor: {linha: {homologado, voz, data, por, validade, obs}}}. Só o fundador homologa.",
+ "azure-f0": {
+  "aulas": {
+   "homologado": true,
+   "data": "2026-12-24",
+   "por": "Rodrigo Facondini (escuta de amostras curtas, sim em 24/12/2026)",
+   "validade": "enquanto o Azure F0 estiver ativo (conta grátis até ~2027-01-23; sem migração para plano pago)",
+   "obs": "Preferência de escuta em amostras curtas; reavaliar com textos reais no lote piloto. Erros de nomenclatura/legais bloqueiam.",
+   "voz": "pt-BR-ThalitaNeural"
+  },
+  "bizu": {
+   "homologado": true,
+   "data": "2026-12-24",
+   "por": "Rodrigo Facondini (escuta de amostras curtas, sim em 24/12/2026)",
+   "validade": "enquanto o Azure F0 estiver ativo (conta grátis até ~2027-01-23; sem migração para plano pago)",
+   "obs": "Preferência de escuta em amostras curtas; reavaliar com textos reais no lote piloto. Erros de nomenclatura/legais bloqueiam.",
+   "voz": "pt-BR-ThalitaNeural"
+  },
+  "noticias": {
+   "homologado": true,
+   "data": "2026-12-24",
+   "por": "Rodrigo Facondini (escuta de amostras curtas, sim em 24/12/2026)",
+   "validade": "enquanto o Azure F0 estiver ativo (conta grátis até ~2027-01-23; sem migração para plano pago)",
+   "obs": "Preferência de escuta em amostras curtas; reavaliar com textos reais no lote piloto. Erros de nomenclatura/legais bloqueiam.",
+   "voz": "pt-BR-ThalitaNeural"
+  },
+  "radar": {
+   "homologado": true,
+   "data": "2026-12-24",
+   "por": "Rodrigo Facondini (escuta de amostras curtas, sim em 24/12/2026)",
+   "validade": "enquanto o Azure F0 estiver ativo (conta grátis até ~2027-01-23; sem migração para plano pago)",
+   "obs": "Preferência de escuta em amostras curtas; reavaliar com textos reais no lote piloto. Erros de nomenclatura/legais bloqueiam.",
+   "voz": "pt-BR-ThalitaNeural"
+  },
+  "leitura": {
+   "homologado": true,
+   "data": "2026-12-24",
+   "por": "Rodrigo Facondini (escuta de amostras curtas, sim em 24/12/2026)",
+   "validade": "enquanto o Azure F0 estiver ativo (conta grátis até ~2027-01-23; sem migração para plano pago)",
+   "obs": "Preferência de escuta em amostras curtas; reavaliar com textos reais no lote piloto. Erros de nomenclatura/legais bloqueiam.",
+   "voz": "pt-BR-AntonioNeural"
+  }
+ }
+}
