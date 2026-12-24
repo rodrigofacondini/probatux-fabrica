@@ -1,0 +1,23 @@
+{
+ "versao_contrato": "audio-pedido-1.0",
+ "departamento": "Editorial",
+ "modalidade": "revisao",
+ "linha": "Probatux Revisão",
+ "linha_chave": "leitura",
+ "disciplina": "Administração Pública",
+ "assunto": "Lei seca: artigo 5º da CF, caput e incisos I a V",
+ "origem_dados": "Constituição Federal, art. 5º (texto de planalto.gov.br, base sem emendas posteriores, lido em 24/12/2026)",
+ "autorizacao": "teste_interno_nao_publicar",
+ "roteiro": [
+  {
+   "locutor": "A",
+   "texto": "Constituição Federal, artigo quinto. Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes. Inciso um. Homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição. Inciso dois. Ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei. Inciso três. Ninguém será submetido a tortura nem a tratamento desumano ou degradante. Inciso quatro. É livre a manifestação do pensamento, sendo vedado o anonimato. Inciso cinco. É assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem."
+  }
+ ],
+ "fonte": "CF/1988, art. 5º, caput e incisos I a V, texto oficial (planalto.gov.br). Conferência humana pendente antes de publicar.",
+ "regras": {
+  "nao_inventar_dados": true,
+  "distinguir_confirmado_estimado_nao_divulgado": true,
+  "respeitar_quarentena_e_retificacao": true
+ }
+}

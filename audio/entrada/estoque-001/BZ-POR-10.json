@@ -1,0 +1,23 @@
+{
+ "versao_contrato": "audio-pedido-1.0",
+ "departamento": "Editorial",
+ "modalidade": "bizu",
+ "linha": "Probatux Bizu",
+ "linha_chave": "bizu",
+ "disciplina": "Língua Portuguesa",
+ "assunto": "Pronome relativo e preposição",
+ "origem_dados": "Probatux Bizu ACP-P001 v1.2.2 #BZ-POR-10 (status VALIDADO)",
+ "autorizacao": "teste_interno_nao_publicar",
+ "roteiro": [
+  {
+   "locutor": "A",
+   "texto": "Bizu Probatux. Pronome relativo e preposição. Reconstrua a oração com o antecedente no lugar do relativo e veja qual preposição o verbo exige; ela vem antes do relativo. O pronome relativo exerce função dentro da oração que introduz. Exemplo. Os resultados de que a comissão gostou (gostar de). A decisão de que os servidores discordaram (discordar de). Errado: Os resultados que a comissão gostou.. Atenção. Teste uma alternativa de cada vez: entre com que, de que e em que, só serve a preposição que o verbo da oração do relativo exige. Guarde este bizu e revise antes da prova."
+  }
+ ],
+ "fonte": "Probatux Bizu ACP-P001 v1.2.2, BZ-POR-10; conteúdo autoral Probatux. Conferência humana pendente antes de publicar.",
+ "regras": {
+  "nao_inventar_dados": true,
+  "distinguir_confirmado_estimado_nao_divulgado": true,
+  "respeitar_quarentena_e_retificacao": true
+ }
+}

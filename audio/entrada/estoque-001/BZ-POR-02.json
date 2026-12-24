@@ -1,0 +1,23 @@
+{
+ "versao_contrato": "audio-pedido-1.0",
+ "departamento": "Editorial",
+ "modalidade": "bizu",
+ "linha": "Probatux Bizu",
+ "linha_chave": "bizu",
+ "disciplina": "Língua Portuguesa",
+ "assunto": "Oração adjetiva restritiva e explicativa",
+ "origem_dados": "Probatux Bizu ACP-P001 v1.2.2 #BZ-POR-02 (status VALIDADO)",
+ "autorizacao": "teste_interno_nao_publicar",
+ "roteiro": [
+  {
+   "locutor": "A",
+   "texto": "Bizu Probatux. Oração adjetiva restritiva e explicativa. Oração adjetiva sem vírgulas restringe (só alguns); entre vírgulas explica (todos). A pontuação muda o referente da oração adjetiva. Exemplo. Os alunos que faltaram justificarão a ausência: só os faltantes. Os alunos, que faltaram, justificarão: todos faltaram. Atenção. A questão pode pedir mudança de sentido, não só correção gramatical: as duas formas podem ser corretas com sentidos diferentes. Guarde este bizu e revise antes da prova."
+  }
+ ],
+ "fonte": "Probatux Bizu ACP-P001 v1.2.2, BZ-POR-02; conteúdo autoral Probatux. Conferência humana pendente antes de publicar.",
+ "regras": {
+  "nao_inventar_dados": true,
+  "distinguir_confirmado_estimado_nao_divulgado": true,
+  "respeitar_quarentena_e_retificacao": true
+ }
+}
