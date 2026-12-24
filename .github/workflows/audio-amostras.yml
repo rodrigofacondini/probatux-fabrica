@@ -12,6 +12,8 @@ on:
         default: "azure"
         type: choice
         options: [azure, gemini, ambos]
+permissions:
+  contents: write
 jobs:
   amostras:
     runs-on: ubuntu-latest
@@ -55,6 +57,14 @@ jobs:
         run: |
           shopt -s nullglob
           for f in saida/*/relatorio.json; do echo "== $f"; python3 -c "import json,sys; d=json.load(open('$f')); print('parou:', d['parou']); print(json.dumps(d['franquias'],ensure_ascii=False))"; done
+      - name: Publicar amostras na branch privada amostras-benchmark (repositório privado, só texto autoral de teste)
+        if: always()
+        run: |
+          git config user.name "fabrica-audio"; git config user.email "noreply@users.noreply.github.com"
+          git fetch origin amostras-benchmark || true
+          git checkout -B amostras-benchmark $(git rev-parse --verify -q origin/amostras-benchmark || echo HEAD)
+          d="benchmark/${{ github.run_id }}"; mkdir -p "$d"; cp -r saida/* "$d"/ 2>/dev/null || true
+          git add -f "$d" && git commit -m "amostras run ${{ github.run_id }}" && git push origin amostras-benchmark || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
