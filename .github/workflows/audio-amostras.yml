@@ -73,7 +73,7 @@ jobs:
         if: always()
         run: |
           shopt -s nullglob
-          for f in saida/*/relatorio.json; do echo "== $f"; python3 -c "import json,sys; d=json.load(open('$f')); print('parou:', d['parou']); print(json.dumps(d['franquias'],ensure_ascii=False))"; done
+          for f in saida/*/relatorio.json; do echo "== $f"; python3 -c "import json,sys; d=json.load(open('$f')); print('parou:', d.get('parou')); print(json.dumps(d['franquias'],ensure_ascii=False))"; done
       - name: Publicar amostras na branch privada amostras-benchmark (repositório privado, só texto autoral de teste)
         if: always()
         run: |
