@@ -1,0 +1,23 @@
+{
+ "versao_contrato": "audio-pedido-1.0",
+ "departamento": "Editorial",
+ "modalidade": "bizu",
+ "linha": "Probatux Bizu",
+ "linha_chave": "bizu",
+ "disciplina": "Administração Pública",
+ "assunto": "Os cinco direitos do caput do artigo quinto",
+ "origem_dados": "Probatux Bizu ACP-P001 v1.2.2 #BZ-ADM-01 (status VALIDADO)",
+ "autorizacao": "teste_interno_nao_publicar",
+ "roteiro": [
+  {
+   "locutor": "A",
+   "texto": "Bizu Probatux. Os cinco direitos do caput do artigo quinto. Vida, Liberdade, Igualdade, Segurança e Propriedade. São os cinco bens cuja inviolabilidade o caput do art. 5º garante a brasileiros e estrangeiros residentes no País. Exemplo. Distrator típico: o caput do art. 5º garante a inviolabilidade do direito à saúde. Saúde é direito social (art. 6º), não está no caput do art. 5º. Atenção. Não representa todos os direitos fundamentais. Guarde este bizu e revise antes da prova."
+  }
+ ],
+ "fonte": "Probatux Bizu ACP-P001 v1.2.2, BZ-ADM-01; conteúdo autoral Probatux. Conferência humana pendente antes de publicar.",
+ "regras": {
+  "nao_inventar_dados": true,
+  "distinguir_confirmado_estimado_nao_divulgado": true,
+  "respeitar_quarentena_e_retificacao": true
+ }
+}

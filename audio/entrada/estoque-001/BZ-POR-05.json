@@ -1,0 +1,23 @@
+{
+ "versao_contrato": "audio-pedido-1.0",
+ "departamento": "Editorial",
+ "modalidade": "bizu",
+ "linha": "Probatux Bizu",
+ "linha_chave": "bizu",
+ "disciplina": "Língua Portuguesa",
+ "assunto": "A palavra bastante",
+ "origem_dados": "Probatux Bizu ACP-P001 v1.2.2 #BZ-POR-05 (status VALIDADO)",
+ "autorizacao": "teste_interno_nao_publicar",
+ "roteiro": [
+  {
+   "locutor": "A",
+   "texto": "Bizu Probatux. A palavra bastante. Se bastante puder ser trocado por muitos/muitas, é adjetivo e varia. Se a troca for por muito, é advérbio e não varia. Adjetivo concorda com o substantivo; advérbio é invariável. Exemplo. Bastantes questões (muitas questões). Bastante cansadas (muito cansadas). Atenção. Menos é sempre invariável (menos pessoas). Meio varia quando é numeral (meia hora) e não varia quando é advérbio (meio cansada). Guarde este bizu e revise antes da prova."
+  }
+ ],
+ "fonte": "Probatux Bizu ACP-P001 v1.2.2, BZ-POR-05; conteúdo autoral Probatux. Conferência humana pendente antes de publicar.",
+ "regras": {
+  "nao_inventar_dados": true,
+  "distinguir_confirmado_estimado_nao_divulgado": true,
+  "respeitar_quarentena_e_retificacao": true
+ }
+}

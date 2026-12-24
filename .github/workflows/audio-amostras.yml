@@ -7,11 +7,11 @@ on:
   workflow_dispatch:
     inputs:
       motor:
-        description: "Motor: azure, gemini, ambos ou vozes (amostras de vozes candidatas por linha, Azure)"
+        description: "Motor: azure, gemini, ambos vozes (amostras de vozes) ou estoque (gera os pedidos de audio/entrada/estoque-001 com motor homologado)"
         required: true
         default: "azure"
         type: choice
-        options: [azure, gemini, ambos, vozes]
+        options: [azure, gemini, ambos, vozes, estoque]
 permissions:
   contents: write
 jobs:
@@ -39,9 +39,18 @@ jobs:
         run: |
           mkdir -p estado saida
           aws s3 cp "s3://$BUCKET/audio/_estado/franquias.sqlite" estado/franquias.sqlite --endpoint-url "$ENDPOINT" || echo "sem contador anterior (primeira execução)"
+      - name: Restaurar estoque já gerado (R2 privado)
+        if: ${{ inputs.motor == 'estoque' }}
+        run: |
+          mkdir -p saida/estoque
+          aws s3 sync "s3://$BUCKET/audio/_estoque/" saida/estoque/ --endpoint-url "$ENDPOINT" || true
       - name: Gerar amostras
         working-directory: audio
         run: |
+          if [ "${{ inputs.motor }}" = "estoque" ]; then
+            python -m fabrica_audio.estoque --entrada entrada/estoque-001 --saida ../saida/estoque --estado ../estado/franquias.sqlite --dados dados || true
+            exit 0
+          fi
           if [ "${{ inputs.motor }}" = "vozes" ]; then
             python -m fabrica_audio.vozes ../saida/vozes ../estado/franquias.sqlite dados || true
             exit 0
@@ -55,12 +64,16 @@ jobs:
         if: always()
         run: |
           aws s3 cp estado/franquias.sqlite "s3://$BUCKET/audio/_estado/franquias.sqlite" --endpoint-url "$ENDPOINT" || true
-          aws s3 cp saida "s3://$BUCKET/audio/_benchmark/${{ github.run_id }}/" --recursive --endpoint-url "$ENDPOINT" || true
+          if [ "${{ inputs.motor }}" = "estoque" ]; then
+            aws s3 sync saida/estoque/ "s3://$BUCKET/audio/_estoque/" --endpoint-url "$ENDPOINT" || true
+          else
+            aws s3 cp saida "s3://$BUCKET/audio/_benchmark/${{ github.run_id }}/" --recursive --endpoint-url "$ENDPOINT" || true
+          fi
       - name: Resumo (sem segredos)
         if: always()
         run: |
           shopt -s nullglob
-          for f in saida/*/relatorio.json; do echo "== $f"; python3 -c "import json,sys; d=json.load(open('$f')); print('parou:', d['parou']); print(json.dumps(d['franquias'],ensure_ascii=False))"; done
+          for f in saida/*/relatorio.json; do echo "== $f"; python3 -c "import json,sys; d=json.load(open('$f')); print('parou:', d.get('parou')); print(json.dumps(d['franquias'],ensure_ascii=False))"; done
       - name: Publicar amostras na branch privada amostras-benchmark (repositório privado, só texto autoral de teste)
         if: always()
         run: |

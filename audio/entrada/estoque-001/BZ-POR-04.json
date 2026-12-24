@@ -1,0 +1,23 @@
+{
+ "versao_contrato": "audio-pedido-1.0",
+ "departamento": "Editorial",
+ "modalidade": "bizu",
+ "linha": "Probatux Bizu",
+ "linha_chave": "bizu",
+ "disciplina": "Língua Portuguesa",
+ "assunto": "Haver e fazer, verbos impessoais",
+ "origem_dados": "Probatux Bizu ACP-P001 v1.2.2 #BZ-POR-04 (status VALIDADO)",
+ "autorizacao": "teste_interno_nao_publicar",
+ "roteiro": [
+  {
+   "locutor": "A",
+   "texto": "Bizu Probatux. Haver e fazer, verbos impessoais. Haver no sentido de existir ou acontecer e fazer indicando tempo decorrido são impessoais: singular. O auxiliar da locução também fica no singular. Verbos impessoais não têm sujeito com que concordar. Exemplo. Havia muitos candidatos. Faz dois anos. Deve haver erros. Errado: Devem haver erros.. Atenção. Existir tem sujeito e concorda: Existem erros. Guarde este bizu e revise antes da prova."
+  }
+ ],
+ "fonte": "Probatux Bizu ACP-P001 v1.2.2, BZ-POR-04; conteúdo autoral Probatux. Conferência humana pendente antes de publicar.",
+ "regras": {
+  "nao_inventar_dados": true,
+  "distinguir_confirmado_estimado_nao_divulgado": true,
+  "respeitar_quarentena_e_retificacao": true
+ }
+}
