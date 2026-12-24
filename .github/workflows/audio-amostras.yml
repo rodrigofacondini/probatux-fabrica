@@ -31,6 +31,7 @@ jobs:
       - name: Dependências
         run: |
           pip install numpy num2words
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           ffmpeg -version | head -1
       - name: Restaurar contador de consumo (R2 privado)
         run: |
@@ -52,6 +53,7 @@ jobs:
       - name: Resumo (sem segredos)
         if: always()
         run: |
+          shopt -s nullglob
           for f in saida/*/relatorio.json; do echo "== $f"; python3 -c "import json,sys; d=json.load(open('$f')); print('parou:', d['parou']); print(json.dumps(d['franquias'],ensure_ascii=False))"; done
       - uses: actions/upload-artifact@v4
         if: always()
