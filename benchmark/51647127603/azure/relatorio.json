@@ -1,0 +1,79 @@
+{
+ "resultado": {
+  "1-narracao-solo": {
+   "arquivo": "../saida/azure/azure-f0__1-narracao-solo.mp3",
+   "duracao_s": 38.4,
+   "ok": true,
+   "falhas": [],
+   "lufs": -16.4
+  },
+  "2-conversa-dois-apresentadores": {
+   "arquivo": "../saida/azure/azure-f0__2-conversa-dois-apresentadores.mp3",
+   "duracao_s": 52.0,
+   "ok": true,
+   "falhas": [],
+   "lufs": -16.5
+  },
+  "3-explicacao-juridica": {
+   "arquivo": "../saida/azure/azure-f0__3-explicacao-juridica.mp3",
+   "duracao_s": 25.8,
+   "ok": true,
+   "falhas": [],
+   "lufs": -16.4
+  },
+  "4-revisao-rapida": {
+   "arquivo": "../saida/azure/azure-f0__4-revisao-rapida.mp3",
+   "duracao_s": 32.8,
+   "ok": true,
+   "falhas": [],
+   "lufs": -16.4
+  },
+  "5-pegadinha-de-concurso": {
+   "arquivo": "../saida/azure/azure-f0__5-pegadinha-de-concurso.mp3",
+   "duracao_s": 25.6,
+   "ok": true,
+   "falhas": [],
+   "lufs": -16.4
+  },
+  "6-pronuncia-terminologia": {
+   "arquivo": "../saida/azure/azure-f0__6-pronuncia-terminologia.mp3",
+   "duracao_s": 20.3,
+   "ok": true,
+   "falhas": [],
+   "lufs": -16.4
+  }
+ },
+ "parou": null,
+ "franquias": {
+  "gemini-3.8-flash-tts": {
+   "usado": 0.0,
+   "limite_interno": Infinity,
+   "unidade": "segundos"
+  },
+  "azure-f0": {
+   "usado": 6544.0,
+   "limite_interno": 400000.0,
+   "unidade": "caracteres"
+  },
+  "gcp-chirp3hd": {
+   "usado": 0.0,
+   "limite_interno": 800000.0,
+   "unidade": "caracteres"
+  },
+  "gcp-wavenet": {
+   "usado": 0.0,
+   "limite_interno": 3200000.0,
+   "unidade": "caracteres"
+  },
+  "kokoro-local": {
+   "usado": 0.0,
+   "limite_interno": Infinity,
+   "unidade": "caracteres"
+  },
+  "piper-local": {
+   "usado": 0.0,
+   "limite_interno": Infinity,
+   "unidade": "caracteres"
+  }
+ }
+}
