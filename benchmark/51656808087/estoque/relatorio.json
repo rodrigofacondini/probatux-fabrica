@@ -1,0 +1,94 @@
+{
+ "relatorio": [
+  {
+   "pedido": "BZ-ADM-01",
+   "estado": "aprovado",
+   "duracao_s": 36.25,
+   "falhas_qc": [],
+   "motor": "azure-f0",
+   "voz": "pt-BR-ThalitaNeural"
+  },
+  {
+   "pedido": "BZ-POR-01",
+   "estado": "aprovado",
+   "duracao_s": 41.775011,
+   "falhas_qc": [],
+   "motor": "azure-f0",
+   "voz": "pt-BR-ThalitaNeural"
+  },
+  {
+   "pedido": "BZ-POR-02",
+   "estado": "aprovado",
+   "duracao_s": 37.187506,
+   "falhas_qc": [],
+   "motor": "azure-f0",
+   "voz": "pt-BR-ThalitaNeural"
+  },
+  {
+   "pedido": "BZ-POR-04",
+   "estado": "aprovado",
+   "duracao_s": 33.775011,
+   "falhas_qc": [],
+   "motor": "azure-f0",
+   "voz": "pt-BR-ThalitaNeural"
+  },
+  {
+   "pedido": "BZ-POR-05",
+   "estado": "aprovado",
+   "duracao_s": 37.125011,
+   "falhas_qc": [],
+   "motor": "azure-f0",
+   "voz": "pt-BR-ThalitaNeural"
+  },
+  {
+   "pedido": "BZ-POR-10",
+   "estado": "aprovado",
+   "duracao_s": 40.525011,
+   "falhas_qc": [],
+   "motor": "azure-f0",
+   "voz": "pt-BR-ThalitaNeural"
+  },
+  {
+   "pedido": "LEI-CF88-ART5-I-V",
+   "estado": "quarentena",
+   "duracao_s": 56.95,
+   "falhas_qc": [
+    "duração 57s abaixo do mínimo 60s"
+   ],
+   "motor": "azure-f0",
+   "voz": "pt-BR-AntonioNeural"
+  }
+ ],
+ "franquias": {
+  "gemini-3.8-flash-tts": {
+   "usado": 0.0,
+   "limite_interno": Infinity,
+   "unidade": "segundos"
+  },
+  "azure-f0": {
+   "usado": 14457.0,
+   "limite_interno": 400000.0,
+   "unidade": "caracteres"
+  },
+  "gcp-chirp3hd": {
+   "usado": 0.0,
+   "limite_interno": 800000.0,
+   "unidade": "caracteres"
+  },
+  "gcp-wavenet": {
+   "usado": 0.0,
+   "limite_interno": 3200000.0,
+   "unidade": "caracteres"
+  },
+  "kokoro-local": {
+   "usado": 0.0,
+   "limite_interno": Infinity,
+   "unidade": "caracteres"
+  },
+  "piper-local": {
+   "usado": 0.0,
+   "limite_interno": Infinity,
+   "unidade": "caracteres"
+  }
+ }
+}
