@@ -11,6 +11,10 @@ on:
         description: "Caminho do manifesto JSON (episodios a enviar) dentro do repo"
         required: true
         default: "audio-entrada/manifesto.json"
+      teste:
+        description: "Só gravar e ler audio/_teste/ping.txt (prova de acesso; sem episódio)"
+        type: boolean
+        default: false
 jobs:
   enviar:
     runs-on: ubuntu-latest
@@ -22,7 +26,14 @@ jobs:
       BUCKET: ${{ secrets.R2_AUDIO_BUCKET }}
     steps:
       - uses: actions/checkout@v4
+      - name: Teste de acesso (sem episódio)
+        if: ${{ inputs.teste }}
+        run: |
+          echo "ping audio $(date -u +%FT%TZ)" > ping.txt
+          aws s3 cp ping.txt "s3://$BUCKET/audio/_teste/ping.txt" --endpoint-url "$ENDPOINT"
+          aws s3 cp "s3://$BUCKET/audio/_teste/ping.txt" - --endpoint-url "$ENDPOINT"
       - name: Enviar episódios aprovados para audio/
+        if: ${{ !inputs.teste }}
         run: |
           python3 - <<'PY'
           import json, os, subprocess, sys
