@@ -1,0 +1,27 @@
+{
+  "contrato": "midia_conteudo_v1",
+  "descricao": "Associação entre um conteúdo do portal (notícia, concurso, podcast, aula, bizu, produto) e as imagens produzidas pela Fábrica Visual. A Fábrica nunca decide publicação editorial.",
+  "pedido_de_imagem": {
+    "id_conteudo": "obrigatório e estável (ex.: noticia:2026-12-24:abc123, concurso:40fca28ccf0958f9, podcast:ep-017)",
+    "tipo": "noticia | concurso | podcast | aula | bizu | produto | institucional | area_aluno",
+    "tema": "um dos temas da biblioteca (ex.: tribunais, seguranca-publica)",
+    "slots": ["noticia_destaque", "noticia_card", "noticia_og"],
+    "estado_editorial": "autorizado | pendente (PND: só 'autorizado' recebe imagem pública)",
+    "fato_real": "true se a imagem deve representar o acontecimento (então só foto real licenciada; nunca sintética)"
+  },
+  "retorno": {
+    "id_conteudo": "...",
+    "id_midia": "IM-<hash12>",
+    "ilustrativa": "true quando a imagem não representa o fato real (o portal exibe 'Imagem ilustrativa')",
+    "variantes": {"noticia_destaque": {"url": "https://<base-publica>/m/portal/<tema>/IM-...__noticia_destaque.webp", "dimensoes": [1200, 675]}},
+    "substitui": "id_midia anterior (troca automática por imagem específica), ou null",
+    "estado": "aprovada | pendente"
+  },
+  "regras": [
+    "Sem imagem específica, usar biblioteca temática (ilustrativa=true) para não travar a publicação.",
+    "URL imutável (hash no nome): para trocar, publicar nova mídia e atualizar a associação; nunca sobrescrever.",
+    "Imagem pendente ou rejeitada nunca vai ao armazenamento público.",
+    "Nada de imagem sintética que simule registro jornalístico; fato_real=true exige foto real licenciada.",
+    "Prefixos do armazenamento: m/ (imagens), audio/ (Fábrica de Áudio)."
+  ]
+}

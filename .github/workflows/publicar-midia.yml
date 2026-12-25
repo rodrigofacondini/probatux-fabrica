@@ -1,0 +1,30 @@
+name: Publicar mídia aprovada (R2)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["midia/entrada/**"]
+permissions:
+  contents: write
+concurrency: { group: publicar-midia, cancel-in-progress: false }
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow
+      - name: Validar, otimizar e enviar só as aprovadas
+        run: python3 -m fabrica.portal
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_PUBLIC_BASE_URL: ${{ secrets.R2_PUBLIC_BASE_URL }}
+      - name: Gravar catálogo
+        run: |
+          git config user.name "fabrica-visual"; git config user.email "noreply@users.noreply.github.com"
+          git add midia/catalogo.json && (git diff --cached --quiet || git commit -m "catálogo de mídia atualizado" && git push) || true
