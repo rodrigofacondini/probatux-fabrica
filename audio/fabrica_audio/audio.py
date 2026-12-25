@@ -67,7 +67,8 @@ def qc(path, linha=None, roteiro_texto=None, conhecidos_sha=()):
     if dec.returncode or dec.stderr.strip():
         falhas.append("decodificação com erros")
     lo, hi = LIMITES.get(linha, (20, 7200))
-    if dur < lo: falhas.append(f"duração {dur:.0f}s abaixo do mínimo {lo}s")
+    # Ordem DG 24/12: duração mínima não é motivo exclusivo de rejeição; vira aviso (a razão duração/roteiro abaixo continua barrando cortes).
+    if dur < lo: avisos.append(f"duração {dur:.0f}s abaixo do esperado {lo}s")
     if dur > hi: avisos.append(f"duração {dur:.0f}s acima do esperado {hi}s")
     vd = _run(["ffmpeg", "-nostats", "-i", path, "-af", "volumedetect", "-f", "null", "-"]).stderr
     mean = re.findall(r"mean_volume:\s+(-?\d+\.?\d*) dB", vd); mx = re.findall(r"max_volume:\s+(-?\d+\.?\d*) dB", vd)

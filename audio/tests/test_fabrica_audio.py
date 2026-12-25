@@ -33,7 +33,8 @@ class QC(unittest.TestCase):
             self.assertAlmostEqual(r["metricas"]["lufs"], -16, delta=1.0)
     def test_curto(self):
         with tempfile.TemporaryDirectory() as d:
-            r = audio.qc(self.mp3(d, "c", dur=20), "Probatux em 5 Minutos"); self.assertFalse(r["ok"])
+            r = audio.qc(self.mp3(d, "c", dur=20), "Probatux em 5 Minutos")  # duração curta é aviso (ordem DG 24/12), não rejeição
+            self.assertTrue(any("abaixo do esperado" in a for a in r["avisos"]))
     def test_silencio(self):
         with tempfile.TemporaryDirectory() as d:
             r = audio.qc(self.mp3(d, "s", dur=150, sil=(20, 80)), "Probatux em 5 Minutos"); self.assertFalse(r["ok"]); self.assertTrue(any("silêncio" in f for f in r["falhas"]))
