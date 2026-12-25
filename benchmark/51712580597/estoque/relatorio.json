@@ -1,0 +1,69 @@
+{
+ "relatorio": [
+  {
+   "pedido": "BZ-ADM-01",
+   "estado": "ja_existia"
+  },
+  {
+   "pedido": "BZ-POR-01",
+   "estado": "ja_existia"
+  },
+  {
+   "pedido": "BZ-POR-02",
+   "estado": "ja_existia"
+  },
+  {
+   "pedido": "BZ-POR-04",
+   "estado": "ja_existia"
+  },
+  {
+   "pedido": "BZ-POR-05",
+   "estado": "ja_existia"
+  },
+  {
+   "pedido": "BZ-POR-10",
+   "estado": "ja_existia"
+  },
+  {
+   "pedido": "LEI-CF88-ART5-I-V",
+   "estado": "aprovado",
+   "reavaliado": true,
+   "falhas_qc": [],
+   "avisos_qc": [
+    "duração 57s abaixo do esperado 60s"
+   ]
+  }
+ ],
+ "franquias": {
+  "gemini-3.8-flash-tts": {
+   "usado": 0.0,
+   "limite_interno": Infinity,
+   "unidade": "segundos"
+  },
+  "azure-f0": {
+   "usado": 14457.0,
+   "limite_interno": 400000.0,
+   "unidade": "caracteres"
+  },
+  "gcp-chirp3hd": {
+   "usado": 0.0,
+   "limite_interno": 800000.0,
+   "unidade": "caracteres"
+  },
+  "gcp-wavenet": {
+   "usado": 0.0,
+   "limite_interno": 3200000.0,
+   "unidade": "caracteres"
+  },
+  "kokoro-local": {
+   "usado": 0.0,
+   "limite_interno": Infinity,
+   "unidade": "caracteres"
+  },
+  "piper-local": {
+   "usado": 0.0,
+   "limite_interno": Infinity,
+   "unidade": "caracteres"
+  }
+ }
+}

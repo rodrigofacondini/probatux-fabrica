@@ -1,0 +1,27 @@
+{
+ "episodio_id": "0bda22cb-da1d-5ab8-aa7b-9cc9d707e00c",
+ "titulo": "Lei seca: artigo 5º da CF, caput e incisos I a V",
+ "linha": "Probatux Revisão",
+ "disciplina": "Administração Pública",
+ "assunto": "Lei seca: artigo 5º da CF, caput e incisos I a V",
+ "duracao_s": 56.95,
+ "formato": "mp3",
+ "arquivo": "0bda22cb-da1d-5ab8-aa7b-9cc9d707e00c.mp3",
+ "origem": "sintese:azure-f0",
+ "sha256": "9d8fd2cbe8d674464b167e9ada317df2e99cf81f33d13ac86ec6c4ee63296363",
+ "estado_editorial": "aguardando_conferencia_humana",
+ "estado_publicacao": "nao_publicado",
+ "publicavel": false,
+ "capa": null,
+ "voz_ia": true,
+ "fonte": "CF/1988, art. 5º, caput e incisos I a V, texto oficial (planalto.gov.br). Conferência humana pendente antes de publicar.",
+ "motor": "azure-f0",
+ "voz": "pt-BR-AntonioNeural",
+ "papel_motor": "principal",
+ "qc_automatico": "aprovado",
+ "falhas_qc": [],
+ "origem_dados": "Constituição Federal, art. 5º (texto de planalto.gov.br, base sem emendas posteriores, lido em 24/12/2026)",
+ "avisos_qc": [
+  "duração 57s abaixo do esperado 60s"
+ ]
+}
