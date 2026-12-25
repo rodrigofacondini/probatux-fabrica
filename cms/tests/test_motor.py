@@ -24,6 +24,10 @@ class T(unittest.TestCase):
         F.cms(self.e, 'podcast', 'podcast-piloto-001', titulo='Episódio piloto do CMS (corrigido)', midia={'capa': 'capa-ep.png', 'audio': 'ep-piloto.wav'}, dados={'materia': 'Direito Constitucional', 'duracao_s': 1})
         r = self.cms().processar(); pod = self.cat('data/podcast.json')
         self.assertEqual(len(pod['itens']), 1); self.assertIn('corrigido', pod['itens'][0]['titulo']); self.assertEqual(self.cms().ledger['podcast/podcast-piloto-001']['versao'], 2)
+    def test_indice_estavel_sem_mudanca(self):
+        F.piloto(self.e); self.cms().processar(); a = open(os.path.join(self.s, 'publico/catalogo/indice.json')).read()
+        self.now = datetime.datetime(2026,12,25,13,0,tzinfo=datetime.timezone.utc); self.cms().processar()
+        self.assertEqual(open(os.path.join(self.s, 'publico/catalogo/indice.json')).read(), a)
     def test_reversao(self):
         F.piloto(self.e); self.cms().processar()
         F.cms(self.e, 'podcast', 'podcast-piloto-001', titulo='Versão dois do episódio', midia={'capa': 'capa-ep.png', 'audio': 'ep-piloto.wav'}, dados={'materia': 'X'}); c = self.cms(); c.processar()
