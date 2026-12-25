@@ -1,0 +1,54 @@
+name: cms-publicar
+# CMS Probatux (PA-DG-CMS-001). Somente execução manual até a homologação ser aprovada.
+# Sem chave permanente do Google (Workload Identity Federation, leitura do Drive).
+# Repositório público: os logs trazem só contagens; detalhes ficam no bucket de estado (privado).
+on:
+  workflow_dispatch:
+    inputs:
+      piloto:
+        description: "Piloto: grava em cms-piloto/ e estado-piloto/ (nunca no catálogo real)"
+        type: boolean
+        default: true
+permissions:
+  contents: read
+  id-token: write
+concurrency: { group: cms, cancel-in-progress: false }
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CMS_PILOTO: ${{ inputs.piloto && '1' || '0' }}
+      R2_ACCOUNT_ID: ${{ secrets.CMS_R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.CMS_R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.CMS_R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET_PUBLICO: probatux-cms-publico
+      R2_BUCKET_ESTADO: probatux-cms-estado
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Testes do CMS (contratos, motor, sync, R2 simulado)
+        run: python3 -m unittest discover -s cms/tests
+      - id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/203955083274/locations/global/workloadIdentityPools/probatux-cms-pool/providers/github
+          service_account: probatux-cms@probatux-academy-cms.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/drive.readonly
+      - name: Restaurar estado do R2 (se existir)
+        run: python3 cms/r2_estado.py baixar saida/estado
+      - name: Sincronizar entradas do Drive (somente leitura)
+        run: python3 cms/sync_drive.py --pastas cms/pastas-drive.json --saida entrada --cache saida/estado/sync-cache.json
+        env: { GOOGLE_ACCESS_TOKEN: "${{ steps.auth.outputs.access_token }}" }
+      - name: Processar
+        run: python3 cms/motor.py entrada saida /cms
+      - name: Idempotência (segunda passada não pode publicar nada de novo)
+        run: |
+          python3 cms/motor.py entrada saida /cms | tee /tmp/p2.txt
+          python3 -c "import json;d=json.loads(open('/tmp/p2.txt').read().strip().splitlines()[-1]);assert d['publicado']==0,d"
+      - name: Enviar ao R2
+        run: python3 cms/r2_estado.py subir saida
+      - name: Verificar (baixa de volta e compara sha256)
+        run: python3 cms/r2_estado.py verificar saida
