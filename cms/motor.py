@@ -171,7 +171,7 @@ class CMS:
         for cat in sorted(cats):
             regra = self.pol['categorias'][cat]; itens = por.get(cat, [])
             if regra.get('privado'): jsave(os.path.join(self.priv, regra['destino'].split('/',1)[1]), {'versao_contrato':'cms-catalogo 1.0','itens': priv.get(cat, []) + itens}); continue
-            if not itens and not os.path.exists(os.path.join(self.pub, regra['destino'])) and cat not in ('podcast','noticia'): continue
+            if not itens and cat not in ('podcast','noticia') and not any(r['categoria'] == cat for r in self.ledger.values()): continue   # categoria que já teve item grava catálogo vazio (retirada tem de apagar da vitrine)
             dest = os.path.join(self.pub, regra['destino'])
             ad = regra.get('adaptador')
             if ad == 'podcast': obj = {'versao': 'podcast 0.1', 'itens': [self._pod(i) for i in itens]}
