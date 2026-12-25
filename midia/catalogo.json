@@ -9,7 +9,7 @@
   "credito": null,
   "ilustrativa": true,
   "id_conteudo": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "aula_capa": {
@@ -19,7 +19,8 @@
     "dimensoes": [
      1280,
      720
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/aulas-bizus/IM-b5d2f6c87e68__aula_capa.webp"
    },
    "bizu_capa": {
     "arquivo": "IM-b5d2f6c87e68__bizu_capa.webp",
@@ -28,7 +29,8 @@
     "dimensoes": [
      1080,
      1080
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/aulas-bizus/IM-b5d2f6c87e68__bizu_capa.webp"
    },
    "home_hero": {
     "arquivo": "IM-b5d2f6c87e68__home_hero.webp",
@@ -37,11 +39,12 @@
     "dimensoes": [
      1920,
      800
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/aulas-bizus/IM-b5d2f6c87e68__home_hero.webp"
    }
   },
-  "publicada": false,
-  "processada_em": "2026-12-25T03:00:34.630340Z"
+  "publicada": true,
+  "processada_em": "2026-12-25T03:08:24.893732Z"
  },
  "IM-7f6e4818a484": {
   "id_midia": "IM-7f6e4818a484",
@@ -53,7 +56,7 @@
   "credito": null,
   "ilustrativa": true,
   "id_conteudo": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "concurso_card": {
@@ -63,7 +66,8 @@
     "dimensoes": [
      640,
      360
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/concursos-provas/IM-7f6e4818a484__concurso_card.webp"
    },
    "concurso_topo": {
     "arquivo": "IM-7f6e4818a484__concurso_topo.webp",
@@ -72,7 +76,8 @@
     "dimensoes": [
      1600,
      500
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/concursos-provas/IM-7f6e4818a484__concurso_topo.webp"
    },
    "noticia_card": {
     "arquivo": "IM-7f6e4818a484__noticia_card.webp",
@@ -81,11 +86,12 @@
     "dimensoes": [
      640,
      360
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/concursos-provas/IM-7f6e4818a484__noticia_card.webp"
    }
   },
-  "publicada": false,
-  "processada_em": "2026-12-25T03:00:35.116203Z"
+  "publicada": true,
+  "processada_em": "2026-12-25T03:08:26.341565Z"
  },
  "IM-87f7602ab6b4": {
   "id_midia": "IM-87f7602ab6b4",
@@ -138,7 +144,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2026-12-25T03:00:35.337370Z"
+  "processada_em": "2026-12-25T03:08:27.333020Z"
  },
  "IM-55842773ced0": {
   "id_midia": "IM-55842773ced0",
@@ -150,7 +156,7 @@
   "credito": null,
   "ilustrativa": true,
   "id_conteudo": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "aula_capa": {
@@ -160,7 +166,8 @@
     "dimensoes": [
      1280,
      720
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/educacao/IM-55842773ced0__aula_capa.webp"
    },
    "area_aluno_topo": {
     "arquivo": "IM-55842773ced0__area_aluno_topo.webp",
@@ -169,7 +176,8 @@
     "dimensoes": [
      1600,
      400
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/educacao/IM-55842773ced0__area_aluno_topo.webp"
    },
    "home_hero": {
     "arquivo": "IM-55842773ced0__home_hero.webp",
@@ -178,7 +186,8 @@
     "dimensoes": [
      1920,
      800
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/educacao/IM-55842773ced0__home_hero.webp"
    },
    "noticia_card": {
     "arquivo": "IM-55842773ced0__noticia_card.webp",
@@ -187,11 +196,12 @@
     "dimensoes": [
      640,
      360
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/educacao/IM-55842773ced0__noticia_card.webp"
    }
   },
-  "publicada": false,
-  "processada_em": "2026-12-25T03:00:35.924211Z"
+  "publicada": true,
+  "processada_em": "2026-12-25T03:08:27.881115Z"
  },
  "IM-e611faa9f027": {
   "id_midia": "IM-e611faa9f027",
@@ -203,7 +213,7 @@
   "credito": null,
   "ilustrativa": true,
   "id_conteudo": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "podcast_capa": {
@@ -213,7 +223,8 @@
     "dimensoes": [
      1400,
      1400
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/podcast/IM-e611faa9f027__podcast_capa.webp"
    },
    "banner_largo": {
     "arquivo": "IM-e611faa9f027__banner_largo.webp",
@@ -222,11 +233,12 @@
     "dimensoes": [
      1920,
      600
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/podcast/IM-e611faa9f027__banner_largo.webp"
    }
   },
-  "publicada": false,
-  "processada_em": "2026-12-25T03:00:36.544388Z"
+  "publicada": true,
+  "processada_em": "2026-12-25T03:08:29.280950Z"
  },
  "IM-b85998fb4114": {
   "id_midia": "IM-b85998fb4114",
@@ -238,7 +250,7 @@
   "credito": null,
   "ilustrativa": true,
   "id_conteudo": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -248,7 +260,8 @@
     "dimensoes": [
      1200,
      675
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/prefeituras/IM-b85998fb4114__noticia_destaque.webp"
    },
    "noticia_card": {
     "arquivo": "IM-b85998fb4114__noticia_card.webp",
@@ -257,7 +270,8 @@
     "dimensoes": [
      640,
      360
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/prefeituras/IM-b85998fb4114__noticia_card.webp"
    },
    "noticia_og": {
     "arquivo": "IM-b85998fb4114__noticia_og.webp",
@@ -266,11 +280,12 @@
     "dimensoes": [
      1200,
      630
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/prefeituras/IM-b85998fb4114__noticia_og.webp"
    }
   },
-  "publicada": false,
-  "processada_em": "2026-12-25T03:00:36.911271Z"
+  "publicada": true,
+  "processada_em": "2026-12-25T03:08:30.159821Z"
  },
  "IM-dd3a6f43d9c7": {
   "id_midia": "IM-dd3a6f43d9c7",
@@ -282,7 +297,7 @@
   "credito": null,
   "ilustrativa": true,
   "id_conteudo": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -292,7 +307,8 @@
     "dimensoes": [
      1200,
      675
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/policia-militar-civil/IM-dd3a6f43d9c7__noticia_destaque.webp"
    },
    "noticia_card": {
     "arquivo": "IM-dd3a6f43d9c7__noticia_card.webp",
@@ -301,7 +317,8 @@
     "dimensoes": [
      640,
      360
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/policia-militar-civil/IM-dd3a6f43d9c7__noticia_card.webp"
    },
    "noticia_og": {
     "arquivo": "IM-dd3a6f43d9c7__noticia_og.webp",
@@ -310,11 +327,12 @@
     "dimensoes": [
      1200,
      630
-    ]
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/policia-militar-civil/IM-dd3a6f43d9c7__noticia_og.webp"
    }
   },
-  "publicada": false,
-  "processada_em": "2026-12-25T03:00:37.410219Z"
+  "publicada": true,
+  "processada_em": "2026-12-25T03:08:31.512865Z"
  },
  "IM-730dbc62c4d5": {
   "id_midia": "IM-730dbc62c4d5",
@@ -326,7 +344,7 @@
   "credito": null,
   "ilustrativa": true,
   "id_conteudo": null,
-  "estado": "pendente",
+  "estado": "rejeitada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -358,6 +376,6 @@
    }
   },
   "publicada": false,
-  "processada_em": "2026-12-25T03:00:37.686068Z"
+  "processada_em": "2026-12-25T03:08:32.512244Z"
  }
 }
