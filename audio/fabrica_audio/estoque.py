@@ -2,7 +2,7 @@
 com trava de franquia. Nada é publicado: publicavel=false e estado 'aguardando conferência humana'.
 Uso: python -m fabrica_audio.estoque --entrada entrada/estoque-001 --saida ../saida/estoque --estado ../estado/franquias.sqlite --dados dados"""
 import argparse, glob, hashlib, json, os, sys
-from . import motores, pipeline
+from . import audio, motores, pipeline
 from .multimotor import Franquias, Guardado, LimiteInterno, escolher
 
 def main(a=None):
@@ -19,6 +19,12 @@ def main(a=None):
         ped = json.load(open(f)); chave = os.path.splitext(os.path.basename(f))[0]
         fim = os.path.join(x.saida, chave + ".episodio.json")
         if os.path.exists(fim):
+            ep0 = json.load(open(fim)); mp3 = os.path.join(x.saida, ep0.get("arquivo", ""))
+            if ep0.get("qc_automatico") == "quarentena" and os.path.exists(mp3):  # reavalia sem sintetizar (custo zero) com a regra atual de QC
+                r = audio.qc(mp3, ep0["linha"], " ".join(t["texto"] for t in ped["roteiro"]))
+                ep0.update({"qc_automatico": "aprovado" if r["ok"] else "quarentena", "falhas_qc": r["falhas"], "avisos_qc": r["avisos"]})
+                json.dump(ep0, open(fim, "w"), ensure_ascii=False, indent=1)
+                relatorio.append({"pedido": chave, "estado": ep0["qc_automatico"], "reavaliado": True, "falhas_qc": r["falhas"], "avisos_qc": r["avisos"]}); continue
             relatorio.append({"pedido": chave, "estado": "ja_existia"}); continue
         texto = " ".join(t["texto"] for t in ped["roteiro"])
         esc = escolher(ped["linha_chave"], perfis, hom, fr, texto, disponiveis={"azure-f0"})
