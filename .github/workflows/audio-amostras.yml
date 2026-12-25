@@ -7,11 +7,11 @@ on:
   workflow_dispatch:
     inputs:
       motor:
-        description: "Motor: azure, gemini, ambos vozes (amostras de vozes) ou estoque (gera os pedidos de audio/entrada/estoque-001 com motor homologado)"
+        description: "Motor: azure, gemini, ambos vozes (amostras de vozes) estoque (gera os pedidos de audio/entrada/estoque-001 com motor homologado) ou podcasts (copia os podcasts originais aprovados da branch privada podcasts-originais para o R2 privado, sem regenerar)"
         required: true
         default: "azure"
         type: choice
-        options: [azure, gemini, ambos, vozes, estoque]
+        options: [azure, gemini, ambos, vozes, estoque, podcasts]
 permissions:
   contents: write
 jobs:
@@ -35,7 +35,21 @@ jobs:
           pip install numpy num2words
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           ffmpeg -version | head -1
+      - name: Podcasts originais aprovados para o R2 privado (sem regenerar, sem publicar)
+        if: ${{ inputs.motor == 'podcasts' }}
+        run: |
+          git fetch origin podcasts-originais
+          git checkout -q origin/podcasts-originais -- podcasts
+          cd podcasts
+          (cd raw && sha256sum *.m4a) > /tmp/sha_local.txt
+          aws s3 sync raw/ "s3://$BUCKET/audio/podcasts/aprovados/" --endpoint-url "$ENDPOINT" --no-progress
+          aws s3 cp manifesto.json "s3://$BUCKET/audio/podcasts/manifesto.json" --endpoint-url "$ENDPOINT"
+          aws s3 ls "s3://$BUCKET/audio/podcasts/aprovados/" --endpoint-url "$ENDPOINT" | wc -l
+          # confere que cada objeto no R2 tem o mesmo conteúdo do original
+          mkdir -p /tmp/conf && aws s3 sync "s3://$BUCKET/audio/podcasts/aprovados/" /tmp/conf --endpoint-url "$ENDPOINT" --no-progress
+          (cd /tmp/conf && sha256sum *.m4a) | diff - /tmp/sha_local.txt && echo "R2 confere com os originais"
       - name: Restaurar contador de consumo (R2 privado)
+        if: ${{ inputs.motor != 'podcasts' }}
         run: |
           mkdir -p estado saida
           aws s3 cp "s3://$BUCKET/audio/_estado/franquias.sqlite" estado/franquias.sqlite --endpoint-url "$ENDPOINT" || echo "sem contador anterior (primeira execução)"
@@ -45,6 +59,7 @@ jobs:
           mkdir -p saida/estoque
           aws s3 sync "s3://$BUCKET/audio/_estoque/" saida/estoque/ --endpoint-url "$ENDPOINT" || true
       - name: Gerar amostras
+        if: ${{ inputs.motor != 'podcasts' }}
         working-directory: audio
         run: |
           if [ "${{ inputs.motor }}" = "estoque" ]; then
@@ -61,7 +76,7 @@ jobs:
           done
           exit 0
       - name: Guardar contador e amostras no R2 (privado)
-        if: always()
+        if: ${{ always() && inputs.motor != 'podcasts' }}
         run: |
           aws s3 cp estado/franquias.sqlite "s3://$BUCKET/audio/_estado/franquias.sqlite" --endpoint-url "$ENDPOINT" || true
           if [ "${{ inputs.motor }}" = "estoque" ]; then
@@ -75,7 +90,7 @@ jobs:
           shopt -s nullglob
           for f in saida/*/relatorio.json; do echo "== $f"; python3 -c "import json,sys; d=json.load(open('$f')); print('parou:', d.get('parou')); print(json.dumps(d['franquias'],ensure_ascii=False))"; done
       - name: Publicar amostras na branch privada amostras-benchmark (repositório privado, só texto autoral de teste)
-        if: always()
+        if: ${{ always() && inputs.motor != 'podcasts' }}
         run: |
           git config user.name "fabrica-audio"; git config user.email "noreply@users.noreply.github.com"
           git fetch origin amostras-benchmark || true
