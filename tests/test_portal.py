@@ -37,3 +37,12 @@ class T(unittest.TestCase):
     def test_ilustrativa_por_padrao(self):
         d = tempfile.mkdtemp(); self.assertTrue(portal.processar(img(d, "a.png", OK), d + "/o", None, {})["ilustrativa"])
 if __name__ == "__main__": unittest.main()
+
+
+class TIndice(unittest.TestCase):
+    def test_indice_publico_so_aprovadas(self):
+        from fabrica import portal
+        cat = {"A": {"id_midia": "A", "publicada": True, "estado": "aprovada", "tema": "x", "variantes": {"s": {"url": "u"}}},
+               "B": {"id_midia": "B", "publicada": False, "estado": "pendente", "tema": "x", "variantes": {"s": {"url": "v"}}}}
+        ids = [i["id_midia"] for i in portal.indice_publico(cat)["itens"]]
+        self.assertEqual(ids, ["A"])

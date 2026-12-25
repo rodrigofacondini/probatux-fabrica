@@ -1,0 +1,22 @@
+name: buscar-bancos
+# Busca candidatas em bancos gratuitos (licença comercial) e grava em midia/candidatas como PENDENTE. Nada é publicado.
+on:
+  workflow_dispatch:
+    inputs:
+      tema: {description: "tema (ex.: tribunais)", required: true}
+      consulta: {description: "busca (ex.: Supremo Tribunal Federal Brasília fachada)", required: true}
+      baixar: {description: "quantas baixar (0 = só listar)", default: "3"}
+permissions: {contents: write}
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m fabrica.bancos_cli "${{ inputs.tema }}" "${{ inputs.consulta }}" "${{ inputs.baixar }}"
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
+          OPENVERSE_TOKEN: ${{ secrets.OPENVERSE_TOKEN }}
+      - run: |
+          git config user.name "fabrica-visual"; git config user.email "fabrica-visual@users.noreply.github.com"
+          git add midia/candidatas midia/fila 2>/dev/null; (git diff --cached --quiet || (git commit -m "Candidatas de bancos" && git push))

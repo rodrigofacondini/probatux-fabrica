@@ -75,7 +75,26 @@ def rodada(entrada, saida, r2=None, arq_catalogo="midia/catalogo.json"):
             print(r["id_midia"], r["estado"], "publicada" if r["publicada"] else "NÃO publicada", r["problemas"] or "")
     os.makedirs(os.path.dirname(arq_catalogo), exist_ok=True)
     json.dump(cat, open(arq_catalogo, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if r2: publicar_indices(cat, r2, saida)
     return cat
+
+def indice_publico(cat):
+    """Visão pública do catálogo: SÓ aprovadas e publicadas, sem metadados internos. Consumida por Engenharia, Radar, Concursos e Áudio."""
+    itens = []
+    for r in cat.values():
+        if r.get("publicada") and r.get("estado") == "aprovada":
+            itens.append({k: r.get(k) for k in ("id_midia", "tema", "finalidade", "ilustrativa", "licenca", "credito", "id_conteudo")}
+                         | {"variantes": {s: v["url"] for s, v in r["variantes"].items() if v.get("url")}})
+    return {"versao": 1, "gerado_em": datetime.datetime.utcnow().isoformat() + "Z", "itens": sorted(itens, key=lambda x: x["id_midia"])}
+
+def publicar_indices(cat, r2, saida):
+    """Índices são os únicos objetos mutáveis (cache curto); imagens seguem imutáveis."""
+    pub = indice_publico(cat); os.makedirs(saida, exist_ok=True)
+    por_tema = {}
+    for i in pub["itens"]: por_tema.setdefault(i["tema"], []).append(i)
+    arqs = {"m/catalogo-publico.json": pub} | {f"m/indice/{t}.json": {"versao": 1, "tema": t, "itens": v} for t, v in por_tema.items()}
+    for chave, doc in arqs.items():
+        f = os.path.join(saida, chave.replace("/", "__")); json.dump(doc, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1); r2.put(chave, f)
 
 if __name__ == "__main__":
     import sys
