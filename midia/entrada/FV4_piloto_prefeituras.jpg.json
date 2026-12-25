@@ -4,12 +4,13 @@
  "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
  "licenca": "gerada_gratis",
  "ilustrativa": true,
- "estado": "pendente",
+ "estado": "aprovada",
  "descricao": "Prédio público municipal genérico com praça de calçadão",
  "slots": [
   "noticia_destaque",
   "noticia_card",
   "noticia_og"
  ],
- "prompt_resumo": "foto editorial realista, sem texto/logos/rostos"
+ "prompt_resumo": "foto editorial realista, sem texto/logos/rostos",
+ "observacao": "termos vidIQ (25/12): uso comercial permitido, sujeito a direitos de terceiros; rodrigo autorizou 25/12"
 }

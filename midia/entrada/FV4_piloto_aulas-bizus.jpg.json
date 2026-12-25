@@ -4,12 +4,13 @@
  "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
  "licenca": "gerada_gratis",
  "ilustrativa": true,
- "estado": "pendente",
+ "estado": "aprovada",
  "descricao": "Mesa de estudos com cadernos, marca-texto e café",
  "slots": [
   "aula_capa",
   "bizu_capa",
   "home_hero"
  ],
- "prompt_resumo": "foto editorial realista, sem texto/logos/rostos"
+ "prompt_resumo": "foto editorial realista, sem texto/logos/rostos",
+ "observacao": "termos vidIQ (25/12): uso comercial permitido, sujeito a direitos de terceiros; rodrigo autorizou 25/12"
 }
