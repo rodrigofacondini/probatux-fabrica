@@ -1,0 +1,381 @@
+{
+ "IM-b5d2f6c87e68": {
+  "id_midia": "IM-b5d2f6c87e68",
+  "arquivo_origem": "FV4_piloto_aulas-bizus.jpg",
+  "tema": "aulas-bizus",
+  "finalidade": "biblioteca_tematica",
+  "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+  "licenca": "gerada_gratis",
+  "credito": null,
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "aula_capa": {
+    "arquivo": "IM-b5d2f6c87e68__aula_capa.webp",
+    "chave": "m/portal/aulas-bizus/IM-b5d2f6c87e68__aula_capa.webp",
+    "bytes": 61140,
+    "dimensoes": [
+     1280,
+     720
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/aulas-bizus/IM-b5d2f6c87e68__aula_capa.webp"
+   },
+   "bizu_capa": {
+    "arquivo": "IM-b5d2f6c87e68__bizu_capa.webp",
+    "chave": "m/portal/aulas-bizus/IM-b5d2f6c87e68__bizu_capa.webp",
+    "bytes": 44886,
+    "dimensoes": [
+     1080,
+     1080
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/aulas-bizus/IM-b5d2f6c87e68__bizu_capa.webp"
+   },
+   "home_hero": {
+    "arquivo": "IM-b5d2f6c87e68__home_hero.webp",
+    "chave": "m/portal/aulas-bizus/IM-b5d2f6c87e68__home_hero.webp",
+    "bytes": 79810,
+    "dimensoes": [
+     1920,
+     800
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/aulas-bizus/IM-b5d2f6c87e68__home_hero.webp"
+   }
+  },
+  "publicada": true,
+  "processada_em": "2026-12-25T03:08:24.893732Z"
+ },
+ "IM-7f6e4818a484": {
+  "id_midia": "IM-7f6e4818a484",
+  "arquivo_origem": "FV4_piloto_concursos-provas.jpg",
+  "tema": "concursos-provas",
+  "finalidade": "biblioteca_tematica",
+  "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+  "licenca": "gerada_gratis",
+  "credito": null,
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "concurso_card": {
+    "arquivo": "IM-7f6e4818a484__concurso_card.webp",
+    "chave": "m/portal/concursos-provas/IM-7f6e4818a484__concurso_card.webp",
+    "bytes": 16302,
+    "dimensoes": [
+     640,
+     360
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/concursos-provas/IM-7f6e4818a484__concurso_card.webp"
+   },
+   "concurso_topo": {
+    "arquivo": "IM-7f6e4818a484__concurso_topo.webp",
+    "chave": "m/portal/concursos-provas/IM-7f6e4818a484__concurso_topo.webp",
+    "bytes": 26382,
+    "dimensoes": [
+     1600,
+     500
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/concursos-provas/IM-7f6e4818a484__concurso_topo.webp"
+   },
+   "noticia_card": {
+    "arquivo": "IM-7f6e4818a484__noticia_card.webp",
+    "chave": "m/portal/concursos-provas/IM-7f6e4818a484__noticia_card.webp",
+    "bytes": 16302,
+    "dimensoes": [
+     640,
+     360
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/concursos-provas/IM-7f6e4818a484__noticia_card.webp"
+   }
+  },
+  "publicada": true,
+  "processada_em": "2026-12-25T03:08:26.341565Z"
+ },
+ "IM-87f7602ab6b4": {
+  "id_midia": "IM-87f7602ab6b4",
+  "arquivo_origem": "FV4_piloto_congresso-legislacao.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+  "licenca": "gerada_gratis",
+  "credito": null,
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-87f7602ab6b4__noticia_destaque.webp",
+    "chave": "m/portal/congresso-legislacao/IM-87f7602ab6b4__noticia_destaque.webp",
+    "bytes": 75406,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-87f7602ab6b4__noticia_card.webp",
+    "chave": "m/portal/congresso-legislacao/IM-87f7602ab6b4__noticia_card.webp",
+    "bytes": 27096,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-87f7602ab6b4__noticia_og.webp",
+    "chave": "m/portal/congresso-legislacao/IM-87f7602ab6b4__noticia_og.webp",
+    "bytes": 70244,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   },
+   "home_hero": {
+    "arquivo": "IM-87f7602ab6b4__home_hero.webp",
+    "chave": "m/portal/congresso-legislacao/IM-87f7602ab6b4__home_hero.webp",
+    "bytes": 110350,
+    "dimensoes": [
+     1920,
+     800
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-25T03:08:27.333020Z"
+ },
+ "IM-55842773ced0": {
+  "id_midia": "IM-55842773ced0",
+  "arquivo_origem": "FV4_piloto_educacao.jpg",
+  "tema": "educacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+  "licenca": "gerada_gratis",
+  "credito": null,
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "aula_capa": {
+    "arquivo": "IM-55842773ced0__aula_capa.webp",
+    "chave": "m/portal/educacao/IM-55842773ced0__aula_capa.webp",
+    "bytes": 80022,
+    "dimensoes": [
+     1280,
+     720
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/educacao/IM-55842773ced0__aula_capa.webp"
+   },
+   "area_aluno_topo": {
+    "arquivo": "IM-55842773ced0__area_aluno_topo.webp",
+    "chave": "m/portal/educacao/IM-55842773ced0__area_aluno_topo.webp",
+    "bytes": 57676,
+    "dimensoes": [
+     1600,
+     400
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/educacao/IM-55842773ced0__area_aluno_topo.webp"
+   },
+   "home_hero": {
+    "arquivo": "IM-55842773ced0__home_hero.webp",
+    "chave": "m/portal/educacao/IM-55842773ced0__home_hero.webp",
+    "bytes": 113856,
+    "dimensoes": [
+     1920,
+     800
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/educacao/IM-55842773ced0__home_hero.webp"
+   },
+   "noticia_card": {
+    "arquivo": "IM-55842773ced0__noticia_card.webp",
+    "chave": "m/portal/educacao/IM-55842773ced0__noticia_card.webp",
+    "bytes": 30392,
+    "dimensoes": [
+     640,
+     360
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/educacao/IM-55842773ced0__noticia_card.webp"
+   }
+  },
+  "publicada": true,
+  "processada_em": "2026-12-25T03:08:27.881115Z"
+ },
+ "IM-e611faa9f027": {
+  "id_midia": "IM-e611faa9f027",
+  "arquivo_origem": "FV4_piloto_podcast.jpg",
+  "tema": "podcast",
+  "finalidade": "biblioteca_tematica",
+  "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+  "licenca": "gerada_gratis",
+  "credito": null,
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "podcast_capa": {
+    "arquivo": "IM-e611faa9f027__podcast_capa.webp",
+    "chave": "m/portal/podcast/IM-e611faa9f027__podcast_capa.webp",
+    "bytes": 89808,
+    "dimensoes": [
+     1400,
+     1400
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/podcast/IM-e611faa9f027__podcast_capa.webp"
+   },
+   "banner_largo": {
+    "arquivo": "IM-e611faa9f027__banner_largo.webp",
+    "chave": "m/portal/podcast/IM-e611faa9f027__banner_largo.webp",
+    "bytes": 58180,
+    "dimensoes": [
+     1920,
+     600
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/podcast/IM-e611faa9f027__banner_largo.webp"
+   }
+  },
+  "publicada": true,
+  "processada_em": "2026-12-25T03:08:29.280950Z"
+ },
+ "IM-b85998fb4114": {
+  "id_midia": "IM-b85998fb4114",
+  "arquivo_origem": "FV4_piloto_prefeituras.jpg",
+  "tema": "prefeituras",
+  "finalidade": "biblioteca_tematica",
+  "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+  "licenca": "gerada_gratis",
+  "credito": null,
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-b85998fb4114__noticia_destaque.webp",
+    "chave": "m/portal/prefeituras/IM-b85998fb4114__noticia_destaque.webp",
+    "bytes": 139276,
+    "dimensoes": [
+     1200,
+     675
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/prefeituras/IM-b85998fb4114__noticia_destaque.webp"
+   },
+   "noticia_card": {
+    "arquivo": "IM-b85998fb4114__noticia_card.webp",
+    "chave": "m/portal/prefeituras/IM-b85998fb4114__noticia_card.webp",
+    "bytes": 43742,
+    "dimensoes": [
+     640,
+     360
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/prefeituras/IM-b85998fb4114__noticia_card.webp"
+   },
+   "noticia_og": {
+    "arquivo": "IM-b85998fb4114__noticia_og.webp",
+    "chave": "m/portal/prefeituras/IM-b85998fb4114__noticia_og.webp",
+    "bytes": 132152,
+    "dimensoes": [
+     1200,
+     630
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/prefeituras/IM-b85998fb4114__noticia_og.webp"
+   }
+  },
+  "publicada": true,
+  "processada_em": "2026-12-25T03:08:30.159821Z"
+ },
+ "IM-dd3a6f43d9c7": {
+  "id_midia": "IM-dd3a6f43d9c7",
+  "arquivo_origem": "FV4_piloto_seguranca-publica.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+  "licenca": "gerada_gratis",
+  "credito": null,
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-dd3a6f43d9c7__noticia_destaque.webp",
+    "chave": "m/portal/policia-militar-civil/IM-dd3a6f43d9c7__noticia_destaque.webp",
+    "bytes": 34712,
+    "dimensoes": [
+     1200,
+     675
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/policia-militar-civil/IM-dd3a6f43d9c7__noticia_destaque.webp"
+   },
+   "noticia_card": {
+    "arquivo": "IM-dd3a6f43d9c7__noticia_card.webp",
+    "chave": "m/portal/policia-militar-civil/IM-dd3a6f43d9c7__noticia_card.webp",
+    "bytes": 16030,
+    "dimensoes": [
+     640,
+     360
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/policia-militar-civil/IM-dd3a6f43d9c7__noticia_card.webp"
+   },
+   "noticia_og": {
+    "arquivo": "IM-dd3a6f43d9c7__noticia_og.webp",
+    "chave": "m/portal/policia-militar-civil/IM-dd3a6f43d9c7__noticia_og.webp",
+    "bytes": 33162,
+    "dimensoes": [
+     1200,
+     630
+    ],
+    "url": "https://pub-c91e177b902c4573a45412bf4f0785fe.r2.dev/m/portal/policia-militar-civil/IM-dd3a6f43d9c7__noticia_og.webp"
+   }
+  },
+  "publicada": true,
+  "processada_em": "2026-12-25T03:08:31.512865Z"
+ },
+ "IM-730dbc62c4d5": {
+  "id_midia": "IM-730dbc62c4d5",
+  "arquivo_origem": "FV4_piloto_tribunais.jpg",
+  "tema": "tribunais",
+  "finalidade": "biblioteca_tematica",
+  "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+  "licenca": "gerada_gratis",
+  "credito": null,
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "estado": "rejeitada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-730dbc62c4d5__noticia_destaque.webp",
+    "chave": "m/portal/tribunais/IM-730dbc62c4d5__noticia_destaque.webp",
+    "bytes": 103454,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-730dbc62c4d5__noticia_card.webp",
+    "chave": "m/portal/tribunais/IM-730dbc62c4d5__noticia_card.webp",
+    "bytes": 36574,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-730dbc62c4d5__noticia_og.webp",
+    "chave": "m/portal/tribunais/IM-730dbc62c4d5__noticia_og.webp",
+    "bytes": 98396,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-25T03:08:32.512244Z"
+ }
+}

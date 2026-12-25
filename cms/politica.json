@@ -1,0 +1,265 @@
+{
+ "versao": "1.0",
+ "estados": [
+  "em_producao",
+  "pendente_validacao",
+  "aprovado",
+  "programado",
+  "publicado",
+  "em_quarentena",
+  "arquivado"
+ ],
+ "estados_publicaveis": [
+  "aprovado",
+  "programado",
+  "publicado"
+ ],
+ "categorias": {
+  "noticia": {
+   "destino": "feed/noticias.json",
+   "adaptador": "noticia-diaria",
+   "fluxos_autorizados": [
+    "pnd-publicacao-liberada",
+    "manual-fundador"
+   ],
+   "midia": [
+    "capa"
+   ]
+  },
+  "podcast": {
+   "destino": "data/podcast.json",
+   "adaptador": "podcast",
+   "fluxos_autorizados": [
+    "fabrica-audio-homologada",
+    "manual-fundador"
+   ],
+   "midia": [
+    "capa",
+    "audio",
+    "transcricao"
+   ],
+   "exige": [
+    "audio"
+   ]
+  },
+  "material_gratuito": {
+   "destino": "catalogo/material_gratuito.json",
+   "fluxos_autorizados": [
+    "editorial-aprovado",
+    "manual-fundador"
+   ],
+   "midia": [
+    "capa",
+    "documento"
+   ],
+   "exige": [
+    "documento"
+   ]
+  },
+  "preparatorio": {
+   "destino": "catalogo/preparatorio.json",
+   "fluxos_autorizados": [
+    "comercial-aprovado",
+    "manual-fundador"
+   ],
+   "midia": [
+    "capa",
+    "banner",
+    "amostra"
+   ]
+  },
+  "radar": {
+   "destino": "catalogo/radar.json",
+   "fluxos_autorizados": [
+    "radar-worker"
+   ],
+   "midia": [
+    "capa"
+   ],
+   "nota": "Radar segue no Worker probatux-radar-api; o CMS só referencia"
+  },
+  "aula": {
+   "destino": "catalogo/aula.json",
+   "fluxos_autorizados": [
+    "editorial-aprovado",
+    "manual-fundador"
+   ],
+   "midia": [
+    "capa",
+    "audio",
+    "video",
+    "documento"
+   ]
+  },
+  "bizu": {
+   "destino": "catalogo/bizu.json",
+   "fluxos_autorizados": [
+    "editorial-aprovado",
+    "manual-fundador"
+   ],
+   "midia": [
+    "capa"
+   ]
+  },
+  "questao_lote": {
+   "destino": "catalogo/questao_lote.json",
+   "fluxos_autorizados": [
+    "questoes-mestre-aprovadas"
+   ],
+   "midia": [],
+   "nota": "questões vão ao D1 da Área do Aluno; o CMS só registra o lote"
+  },
+  "flashcard": {
+   "destino": "catalogo/flashcard.json",
+   "fluxos_autorizados": [
+    "editorial-aprovado"
+   ],
+   "midia": [
+    "documento"
+   ]
+  },
+  "imagem": {
+   "destino": "catalogo/imagem.json",
+   "fluxos_autorizados": [
+    "fabrica-visual",
+    "manual-fundador"
+   ],
+   "midia": [
+    "arquivo"
+   ],
+   "exige": [
+    "arquivo"
+   ]
+  },
+  "institucional": {
+   "destino": "catalogo/institucional.json",
+   "fluxos_autorizados": [
+    "manual-fundador"
+   ],
+   "midia": [
+    "capa"
+   ]
+  },
+  "area_aluno": {
+   "destino": "privado/area_aluno.json",
+   "fluxos_autorizados": [
+    "editorial-aprovado"
+   ],
+   "midia": [
+    "documento"
+   ],
+   "privado": true
+  },
+  "simulado": {
+   "destino": "catalogo/simulado.json",
+   "fluxos_autorizados": [
+    "editorial-aprovado",
+    "manual-fundador"
+   ],
+   "midia": [
+    "capa",
+    "documento"
+   ]
+  },
+  "video": {
+   "destino": "catalogo/video.json",
+   "fluxos_autorizados": [
+    "fabrica-visual",
+    "editorial-aprovado",
+    "manual-fundador"
+   ],
+   "midia": [
+    "capa",
+    "video"
+   ],
+   "exige": [
+    "video"
+   ]
+  }
+ },
+ "categorias_extensiveis": "Uma categoria nova entra acrescentando uma entrada em 'categorias' (destino, fluxos_autorizados, midia, exige); nenhum código muda.",
+ "midia": {
+  "tipos_permitidos": {
+   "capa": [
+    "png",
+    "jpg",
+    "jpeg",
+    "webp",
+    "svg"
+   ],
+   "banner": [
+    "png",
+    "jpg",
+    "jpeg",
+    "webp",
+    "svg"
+   ],
+   "arquivo": [
+    "png",
+    "jpg",
+    "jpeg",
+    "webp",
+    "svg"
+   ],
+   "audio": [
+    "mp3",
+    "m4a",
+    "wav",
+    "ogg"
+   ],
+   "video": [
+    "mp4",
+    "webm"
+   ],
+   "documento": [
+    "pdf"
+   ],
+   "amostra": [
+    "pdf"
+   ],
+   "transcricao": [
+    "txt",
+    "vtt",
+    "srt",
+    "md"
+   ]
+  },
+  "max_bytes": {
+   "capa": 3000000,
+   "banner": 3000000,
+   "arquivo": 3000000,
+   "audio": 40000000,
+   "video": 200000000,
+   "documento": 30000000,
+   "amostra": 30000000,
+   "transcricao": 2000000
+  }
+ },
+ "comercial": {
+  "checkout_hosts_permitidos": [
+   "pay.hotmart.com"
+  ],
+  "precos_aprovados_centavos": {
+   "kit": [
+    5990,
+    4990
+   ],
+   "pro_mensal": [
+    1990
+   ],
+   "pro_anual": [
+    17880
+   ]
+  },
+  "nota": "Preparatório só é 'publicado à venda' com checkout permitido e preço aprovado; estado 'teste' nunca mostra botão de compra"
+ },
+ "pnd": {
+  "respeitar_etapa_silenciosa": true,
+  "nota": "Notícia só entra com autorizacao.fluxo=pnd-publicacao-liberada, e isso só quando o PND liberar; hoje todo item PND chega com publicavel=false e fica em quarentena/bloqueado"
+ },
+ "limites_gratuitos": {
+  "r2_gb_armazenamento_alerta": 8,
+  "r2_operacoes_classe_a_mes_alerta": 800000,
+  "actions_minutos_mes_alerta": 1500
+ }
+}

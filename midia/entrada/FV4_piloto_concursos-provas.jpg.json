@@ -1,0 +1,16 @@
+{
+ "tema": "concursos-provas",
+ "finalidade": "biblioteca_tematica",
+ "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+ "licenca": "gerada_gratis",
+ "ilustrativa": true,
+ "estado": "aprovada",
+ "descricao": "Sala de prova com cartão-resposta e lápis",
+ "slots": [
+  "concurso_card",
+  "concurso_topo",
+  "noticia_card"
+ ],
+ "prompt_resumo": "foto editorial realista, sem texto/logos/rostos",
+ "observacao": "termos vidIQ (25/12): uso comercial permitido, sujeito a direitos de terceiros; rodrigo autorizou 25/12"
+}

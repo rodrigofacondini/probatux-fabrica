@@ -1,0 +1,15 @@
+{
+ "nota": "Somente LEITURA. Pastas compartilhadas com probatux-cms@probatux-academy-cms.iam.gserviceaccount.com. Categoria vem da pasta; o .cms.json precisa repetir a mesma categoria.",
+ "pastas": [
+  {"id": "1YRIVL0B2NeAsYy2gjX8IPHu1RL9ddJq7", "categoria": "preparatorio",      "rotulo": "13/01 Preparatórios"},
+  {"id": "15YfTjaIONqUpSGZbgYBTV-AIkttHO7Wf", "categoria": "noticia",           "rotulo": "13/02 Notícias"},
+  {"id": "1Jmeim5h_JgtA8Ifj1ZGB8IBlOy5M9pUq", "categoria": "podcast",           "rotulo": "13/03 Podcasts"},
+  {"id": "1i37hBgwUN6eyuErOYq0jMmYzgleqYaka", "categoria": "bizu",              "rotulo": "13/04 Bizus"},
+  {"id": "1Lw_BErwIsNFI5W_7IBNwbZIGzaMShNbj", "categoria": "material_gratuito", "rotulo": "13/05 Materiais Gratuitos"},
+  {"id": "1dB7fFJ3yOagnuSLaQsNfwFiMEdpsjgvb", "categoria": "simulado",          "rotulo": "13/06 Simulados"},
+  {"id": "1uKfiwpDHQUf9bGVkgjH6FMOF4UBzKvBb", "categoria": "imagem",            "rotulo": "13/07 Imagens e Banners"},
+  {"id": "1eSODgxMhyHoGhdOa_2kQkAXR1puQ-mha", "categoria": "video",             "rotulo": "13/08 Vídeos"},
+  {"id": "1iRwk_Qho__VhfjiGdmbT2qYHyLI9Kp1n", "categoria": "podcast",           "rotulo": "Probatux em 5 Minutos/00 ENTRADA (existente)"},
+  {"id": "1Qqw1d7m1rdxKFE_w4HfIhJ7lqC8CiBZx", "categoria": "podcast",           "rotulo": "14 Áudio e Podcasts / Fábrica de Áudio (existente)"}
+ ]
+}

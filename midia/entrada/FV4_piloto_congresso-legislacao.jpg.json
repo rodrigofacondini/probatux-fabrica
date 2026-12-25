@@ -1,0 +1,17 @@
+{
+ "tema": "congresso-legislacao",
+ "finalidade": "biblioteca_tematica",
+ "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+ "licenca": "gerada_gratis",
+ "ilustrativa": true,
+ "estado": "pendente",
+ "descricao": "Arquitetura modernista de edifício legislativo ao pôr do sol (evoca o Congresso Nacional)",
+ "slots": [
+  "noticia_destaque",
+  "noticia_card",
+  "noticia_og",
+  "home_hero"
+ ],
+ "prompt_resumo": "foto editorial realista, sem texto/logos/rostos",
+ "observacao": "semelhante ao Congresso real; aguardando decisão (usar só como ilustrativa, nunca em notícia do Congresso)"
+}
