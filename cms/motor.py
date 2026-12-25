@@ -118,7 +118,7 @@ class CMS:
             base = os.path.dirname(caminho)
             midias = {t: n for t, n in (c.get('midia') or {}).items()}
             hmid = {t: sha(open(os.path.join(base,n),'rb').read()) for t, n in midias.items()}
-            h = sha(raw + json.dumps(hmid, sort_keys=True).encode())
+            h = sha(raw + json.dumps(hmid, sort_keys=True).encode() + self.base_url.encode())
             acao, motivo = self.decidir(c)
             if dup and acao == 'publicar': acao, motivo = 'quarentena', 'título duplicado de %s' % dup[0]
             k = '%s/%s' % chave; ant = self.ledger.get(k)
