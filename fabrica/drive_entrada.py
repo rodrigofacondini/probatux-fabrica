@@ -3,7 +3,7 @@ O Actions se autentica no Google por Workload Identity Federation (token OIDC de
 Pastas no Drive (ids em variáveis do Actions, não segredos):
   DRIVE_ENTRADA_ID    = fundador solta aqui   -> ficha 'pendente' (revisão antes de publicar)
   DRIVE_APROVADAS_ID  = fundador solta aqui   -> ficha 'aprovada' (autoriza publicar)
-  DRIVE_PROCESSADAS_ID= arquivos já tratados são movidos para cá (nunca apaga nada)
+  DRIVE_PROCESSADAS_ID= OPCIONAL (exige permissão de edição). Sem ela: acesso SOMENTE LEITURA, nada é movido nem apagado
 Nome do arquivo: FV4_<tema>_<NN>.<ext> (o mesmo da fila de prompts). Tema vem do nome; sem tema reconhecido = fica na pasta e entra no relatório."""
 import os, json, re, urllib.request, urllib.parse
 API = "https://www.googleapis.com/drive/v3/"
@@ -31,7 +31,7 @@ def mover(fid, de, para):
 
 def rodada(destino="midia/entrada"):
     os.makedirs(destino, exist_ok=True); rel = {"copiadas": [], "ignoradas": []}
-    pr = os.environ["DRIVE_PROCESSADAS_ID"]
+    pr = os.environ.get("DRIVE_PROCESSADAS_ID")  # opcional: sem ela a leitura é só-leitura e a deduplicação é pelo nome já existente em midia/entrada
     for var, aprov in (("DRIVE_ENTRADA_ID", False), ("DRIVE_APROVADAS_ID", True)):
         pasta = os.environ.get(var)
         if not pasta: continue
@@ -41,6 +41,6 @@ def rodada(destino="midia/entrada"):
             if os.path.exists(os.path.join(destino, n)): rel["ignoradas"].append(n + " (já existe: não sobrescreve)"); continue
             open(os.path.join(destino, n), "wb").write(_req(f"{API}files/{f['id']}?alt=media&supportsAllDrives=true", bruto=True))
             json.dump(ficha(n, aprov), open(os.path.join(destino, n + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-            mover(f["id"], pasta, pr); rel["copiadas"].append(n)
+            (mover(f["id"], pasta, pr) if pr else None); rel["copiadas"].append(n)
     print(json.dumps(rel, ensure_ascii=False, indent=1)); return rel
 if __name__ == "__main__": rodada()

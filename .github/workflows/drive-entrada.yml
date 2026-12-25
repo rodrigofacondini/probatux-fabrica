@@ -16,13 +16,12 @@ jobs:
           workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
           service_account: ${{ vars.GCP_SERVICE_ACCOUNT }}
           token_format: access_token
-          access_token_scopes: https://www.googleapis.com/auth/drive
+          access_token_scopes: https://www.googleapis.com/auth/drive.readonly
       - run: python3 -m fabrica.drive_entrada
         env:
           GOOGLE_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
           DRIVE_ENTRADA_ID: ${{ vars.DRIVE_ENTRADA_ID }}
           DRIVE_APROVADAS_ID: ${{ vars.DRIVE_APROVADAS_ID }}
-          DRIVE_PROCESSADAS_ID: ${{ vars.DRIVE_PROCESSADAS_ID }}
       - name: commitar entrada (dispara publicar-midia)
         run: |
           git config user.name "fabrica-visual"; git config user.email "fabrica-visual@users.noreply.github.com"

@@ -2,18 +2,12 @@
 
 Custo de tudo abaixo: R$ 0. Cada passo diz em qual conta fazer. Eu já deixei prontos o código e os workflows; faltam só estes cliques.
 
-## 1. Drive → repositório, sem senha nem chave guardada
-Como funciona: o GitHub Actions pede ao Google um token que dura ~1 hora, provando que é o repositório `probatux-fabrica` (Workload Identity Federation). Não existe arquivo de chave para vazar.
-Conta: a que é **dona da pasta de entrada no Drive** (trabalho, contato@probatux.academy, se a pasta estiver lá).
-1. https://console.cloud.google.com/projectcreate → nome `probatux-midia` → Criar. (Não pede cartão; não ative faturamento.)
-2. Ative as APIs: https://console.cloud.google.com/apis/library/drive.googleapis.com e https://console.cloud.google.com/apis/library/iamcredentials.googleapis.com → Ativar.
-3. https://console.cloud.google.com/iam-admin/serviceaccounts → Criar conta de serviço `midia-leitor`. **Não crie chave.** Anote o e-mail dela (`midia-leitor@probatux-midia.iam.gserviceaccount.com`).
-4. https://console.cloud.google.com/iam-admin/workload-identity-pools → Criar pool `github` → provedor OpenID Connect, nome `github`, emissor `https://token.actions.githubusercontent.com`, público padrão. Mapeamento: `google.subject = assertion.sub` e `attribute.repository = assertion.repository`. Condição: `assertion.repository == "rodrigofacondini/probatux-fabrica"`.
-5. No pool, "Conceder acesso" à conta `midia-leitor` com o filtro `attribute.repository/rodrigofacondini/probatux-fabrica`.
-6. No Drive, dentro da pasta Biblioteca Visual > 00, crie 3 subpastas: **Entrada (pendentes)**, **Aprovadas**, **Processadas**. Compartilhe as 3 com o e-mail da conta de serviço como Editor.
-7. No GitHub, https://github.com/rodrigofacondini/probatux-fabrica/settings/variables/actions → New repository variable (são variáveis, não segredos): `GCP_WIF_PROVIDER` (copie o nome completo do provedor, `projects/…/providers/github`), `GCP_SERVICE_ACCOUNT` (e-mail do passo 3), `DRIVE_ENTRADA_ID`, `DRIVE_APROVADAS_ID`, `DRIVE_PROCESSADAS_ID` (o trecho final da URL de cada pasta).
-Uso depois disso: você solta `FV4_tribunais_01.jpg` em **Entrada** (vira "pendente") ou em **Aprovadas** (vira "aprovada" e já publica). A cada 3 h o arquivo é trazido, tratado em 15 formatos, publicado se aprovado e movido para Processadas. Nada é apagado.
-Alternativa mais curta, sem Google Cloud: eu copio do Drive a cada sessão (manual do meu lado, não é permanente).
+## 1. Drive → repositório (v2: reaproveita a conta de serviço do CMS, só leitura)
+Reaproveita `probatux-cms@probatux-academy-cms` (projeto Google Cloud já existente). Não cria projeto, não cria chave, não pede permissão de edição.
+1. Drive (conta rodrigofacondini@gmail.com, dona das pastas): compartilhe como **Leitor** com o e-mail da conta de serviço as duas pastas: [ENTRADA](https://drive.google.com/drive/folders/1lJemPlluR74nf5klHYH6v5ooHSm2rwCQ) e [APROVADAS](https://drive.google.com/drive/folders/1IjM0_G7YDpVfwpuYEPoEpv-yg8ZVgnRt) (Compartilhar → colar o e-mail → Leitor → desmarcar "notificar").
+2. Google Cloud, projeto probatux-academy-cms (https://console.cloud.google.com/iam-admin/workload-identity-pools): no provedor GitHub existente, incluir o repositório `rodrigofacondini/probatux-fabrica` na condição de atributo (ou, se não houver provedor, a Engenharia informa como o CMS autentica; não crio outro).
+3. GitHub https://github.com/rodrigofacondini/probatux-fabrica/settings/variables/actions: variáveis `GCP_WIF_PROVIDER`, `GCP_SERVICE_ACCOUNT`, `DRIVE_ENTRADA_ID` = 1lJemPlluR74nf5klHYH6v5ooHSm2rwCQ, `DRIVE_APROVADAS_ID` = 1IjM0_G7YDpVfwpuYEPoEpv-yg8ZVgnRt.
+Uso: solto em ENTRADA = pendente; em APROVADAS = publica. Os arquivos ficam onde estão no Drive (nada é movido ou apagado); o repositório lembra o que já trouxe.
 
 ## 2. midia.probatux.academy
 Conta: Cloudflare (probatux.academy@gmail.com), mesma do R2.
