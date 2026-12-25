@@ -178,6 +178,7 @@ class CMS:
             elif ad == 'noticia-diaria': obj = {'versao_contrato': 'noticia-diaria 2.1.0', 'itens': [self._noticia(i) for i in itens]}
             else: obj = {'versao_contrato': 'cms-catalogo 1.0', 'categoria': cat, 'itens': itens}
             jsave(dest, obj); idx['categorias'][cat] = {'arquivo': '/' + regra['destino'], 'total': len(itens)}
+        idx['gerado_em'] = max([r['atualizado_em'] for r in self.ledger.values()] or [iso(self.agora())])   # determinístico: sem mudança, o arquivo não muda (poupa operações do R2)
         jsave(os.path.join(self.pub, 'catalogo', 'indice.json'), idx)
         jsave(os.path.join(self.est, 'ledger.json'), self.ledger)
     @staticmethod
