@@ -5,6 +5,10 @@ name: cms-publicar
 on:
   workflow_dispatch:
     inputs:
+      base_url:
+        description: "Prefixo das URLs de midia nos catalogos (homologacao: URL publica do bucket + /cms-piloto)"
+        required: false
+        default: "/cms"
       piloto:
         description: "Piloto: grava em cms-piloto/ e estado-piloto/ (nunca no catálogo real)"
         type: boolean
@@ -19,6 +23,7 @@ jobs:
     timeout-minutes: 10
     env:
       CMS_PILOTO: ${{ inputs.piloto && '1' || '0' }}
+      CMS_BASE_URL: ${{ inputs.base_url }}
       R2_ACCOUNT_ID: ${{ secrets.CMS_R2_ACCOUNT_ID }}
       R2_ACCESS_KEY_ID: ${{ secrets.CMS_R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.CMS_R2_SECRET_ACCESS_KEY }}
@@ -43,10 +48,10 @@ jobs:
         run: python3 cms/sync_drive.py --pastas cms/pastas-drive.json --saida entrada --cache saida/estado/sync-cache.json
         env: { GOOGLE_ACCESS_TOKEN: "${{ steps.auth.outputs.access_token }}" }
       - name: Processar
-        run: python3 cms/motor.py entrada saida /cms
+        run: python3 cms/motor.py entrada saida "$CMS_BASE_URL"
       - name: Idempotência (segunda passada não pode publicar nada de novo)
         run: |
-          python3 cms/motor.py entrada saida /cms | tee /tmp/p2.txt
+          python3 cms/motor.py entrada saida "$CMS_BASE_URL" | tee /tmp/p2.txt
           python3 -c "import json;d=json.loads(open('/tmp/p2.txt').read().strip().splitlines()[-1]);assert d['publicado']==0,d"
       - name: Enviar ao R2
         run: python3 cms/r2_estado.py subir saida
