@@ -46,3 +46,8 @@ class TIndice(unittest.TestCase):
                "B": {"id_midia": "B", "publicada": False, "estado": "pendente", "tema": "x", "variantes": {"s": {"url": "v"}}}}
         ids = [i["id_midia"] for i in portal.indice_publico(cat)["itens"]]
         self.assertEqual(ids, ["A"])
+
+    def test_indice_usa_base_atual(self):
+        from fabrica import portal
+        cat = {"A": {"id_midia": "A", "publicada": True, "estado": "aprovada", "tema": "x", "variantes": {"s": {"url": "https://velho/k", "chave": "m/k"}}}}
+        self.assertEqual(portal.indice_publico(cat, lambda k: "https://novo/" + k)["itens"][0]["variantes"]["s"], "https://novo/m/k")
