@@ -1,0 +1,32 @@
+name: verificar-midia
+# Testes de segurança/funcionamento da distribuição: o domínio midia entrega só o aprovado; objetos internos dão 404; r2.dev ainda aberto?
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: testes
+        env: {R2_DEV: "${{ secrets.R2_PUBLIC_BASE_URL }}"}
+        run: |
+          M=https://midia.probatux.academy; falha=0
+          code(){ curl -s -o /dev/null -w "%{http_code}" -m 30 "$@"; }
+          chk(){ r=$(code "${@:2}"); [ "$r" = "$1" ] && echo "OK   $1 ${@:2}" || { echo "FALHA esperado $1 veio $r: ${@:2}"; falha=1; }; }
+          curl -s -m 30 $M/m/catalogo-publico.json -o cat.json; echo "catalogo: $(wc -c <cat.json) bytes"; head -c 300 cat.json; echo
+          URLS=$(python3 -c "import json;[print(u) for i in json.load(open('cat.json'))['itens'] for u in i['variantes'].values()]")
+          echo "URLs no catalogo com r2.dev: $(echo "$URLS" | grep -c r2.dev)"
+          for u in $URLS; do chk 200 "$u"; done
+          chk 200 $M/m/catalogo-publico.json
+          for p in _teste/ping.txt audio/_teste/ping.txt audio/_estoque/x audio/_estado/x.json audio/_benchmark/x.mp3 audio/podcasts/x.m4a m/portal/tribunais/IM-000000000000__noticia_card.webp "m/portal/../_teste/ping.txt"; do chk 404 "$M/$p"; done
+          chk 405 -X PUT $M/x
+          if [ -f midia/entrada/FV4_piloto_tribunais.jpg ]; then python3 - <<'PY'
+          import json
+          c=json.load(open('midia/catalogo.json'))
+          for v in c.values():
+              if v['estado']!='aprovada':
+                  for s,x in v['variantes'].items(): print("pendente:",x['chave'])
+          PY
+          fi
+          echo "== r2.dev (deve ficar fechado apos desativar)"; echo "r2.dev _teste/ping.txt: $(code $R2_DEV/_teste/ping.txt)"
+          exit $falha
