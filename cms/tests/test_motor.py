@@ -60,7 +60,7 @@ class T(unittest.TestCase):
         r = self.cms().processar(); self.assertEqual(len(r['publicado']), 2)
         pubfiles = [f for _, _, fs in os.walk(os.path.join(self.s, 'publico')) for f in fs]
         self.assertFalse([f for f in pubfiles if f.endswith('.pdf')], pubfiles)
-        self.assertIsNone(self.cat('catalogo/aula.json') and self.cat('catalogo/aula.json')['itens'] and self.cat('catalogo/aula.json')['itens'][0])
+        self.assertFalse((self.cat('catalogo/aula.json') or {}).get('itens'))
         self.assertTrue(os.path.isdir(os.path.join(self.s, 'privado')))
     def test_validacao_midia_e_duplicidade(self):
         os.makedirs(os.path.join(self.e, 'podcast')); open(os.path.join(self.e, 'podcast', 'x.exe'), 'wb').write(b'MZ')
@@ -78,4 +78,10 @@ class T(unittest.TestCase):
         F.piloto(self.e); self.cms().processar()
         F.cms(self.e, 'material_gratuito', 'material-piloto-001', estado='arquivado', midia={'documento': 'resumo.pdf'}); self.cms().processar()
         self.assertEqual(self.cat('catalogo/material_gratuito.json')['itens'], [])
+    def test_retirada_em_execucao_limpa_grava_catalogo_vazio(self):
+        F.piloto(self.e); self.cms().processar()
+        F.cms(self.e, 'material_gratuito', 'material-piloto-001', estado='arquivado', midia={'documento': 'resumo.pdf'}); self.cms().processar()
+        import shutil; s2 = self.s + '2'; shutil.copytree(os.path.join(self.s, 'estado'), os.path.join(s2, 'estado'))   # CI: saída nova, só o estado restaurado
+        CMS(self.e, s2).processar()
+        self.assertEqual(json.load(open(os.path.join(s2, 'publico', 'catalogo', 'material_gratuito.json')))['itens'], [])
 if __name__ == '__main__': unittest.main()
