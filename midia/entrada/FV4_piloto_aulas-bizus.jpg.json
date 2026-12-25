@@ -1,0 +1,15 @@
+{
+ "tema": "aulas-bizus",
+ "finalidade": "biblioteca_tematica",
+ "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+ "licenca": "gerada_gratis",
+ "ilustrativa": true,
+ "estado": "pendente",
+ "descricao": "Mesa de estudos com cadernos, marca-texto e café",
+ "slots": [
+  "aula_capa",
+  "bizu_capa",
+  "home_hero"
+ ],
+ "prompt_resumo": "foto editorial realista, sem texto/logos/rostos"
+}

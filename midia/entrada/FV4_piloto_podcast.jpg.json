@@ -1,0 +1,14 @@
+{
+ "tema": "podcast",
+ "finalidade": "biblioteca_tematica",
+ "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+ "licenca": "gerada_gratis",
+ "ilustrativa": true,
+ "estado": "pendente",
+ "descricao": "Microfone e fones em estúdio escuro",
+ "slots": [
+  "podcast_capa",
+  "banner_largo"
+ ],
+ "prompt_resumo": "foto editorial realista, sem texto/logos/rostos"
+}

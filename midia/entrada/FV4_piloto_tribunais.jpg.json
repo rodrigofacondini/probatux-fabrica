@@ -1,0 +1,15 @@
+{
+ "tema": "tribunais",
+ "finalidade": "biblioteca_tematica",
+ "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+ "licenca": "gerada_gratis",
+ "ilustrativa": true,
+ "estado": "pendente",
+ "descricao": "Fachada neoclássica de tribunal (estilo genérico; lembra o prédio da Suprema Corte dos EUA — conferir antes de usar em notícia do Brasil)",
+ "slots": [
+  "noticia_destaque",
+  "noticia_card",
+  "noticia_og"
+ ],
+ "prompt_resumo": "foto editorial realista, sem texto/logos/rostos"
+}

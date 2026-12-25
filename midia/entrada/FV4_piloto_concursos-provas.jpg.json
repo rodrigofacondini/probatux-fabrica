@@ -1,0 +1,15 @@
+{
+ "tema": "concursos-provas",
+ "finalidade": "biblioteca_tematica",
+ "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+ "licenca": "gerada_gratis",
+ "ilustrativa": true,
+ "estado": "pendente",
+ "descricao": "Sala de prova com cartão-resposta e lápis",
+ "slots": [
+  "concurso_card",
+  "concurso_topo",
+  "noticia_card"
+ ],
+ "prompt_resumo": "foto editorial realista, sem texto/logos/rostos"
+}
