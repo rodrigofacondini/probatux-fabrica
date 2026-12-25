@@ -19,6 +19,9 @@ jobs:
           for u in $URLS; do chk 200 "$u"; done
           chk 200 $M/m/catalogo-publico.json
           for p in _teste/ping.txt audio/_teste/ping.txt audio/_estoque/x audio/_estado/x.json audio/_benchmark/x.mp3 audio/podcasts/x.m4a m/portal/tribunais/IM-000000000000__noticia_card.webp "m/portal/../_teste/ping.txt"; do chk 404 "$M/$p"; done
+          curl -s -m 30 $M/audio/catalogo-publico.json -o a.json; echo "catalogo audio: $(wc -c <a.json) bytes"
+          K=$(python3 -c "import json;print(json.load(open('a.json'))['itens'][0]['chave'])" 2>/dev/null)
+          if [ -n "$K" ]; then chk 200 $M/$K; chk 206 -H "Range: bytes=0-1023" $M/$K; echo "Content-Range: $(curl -s -m 30 -D - -o /dev/null -H 'Range: bytes=0-1023' $M/$K | grep -i content-range)"; fi
           chk 405 -X PUT $M/x
           if [ -f midia/entrada/FV4_piloto_tribunais.jpg ]; then python3 - <<'PY'
           import json
