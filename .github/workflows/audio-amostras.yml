@@ -14,6 +14,7 @@ on:
         options: [azure, gemini, ambos, vozes, estoque, podcasts]
 permissions:
   contents: write
+  id-token: write
 jobs:
   amostras:
     runs-on: ubuntu-latest
@@ -35,19 +36,64 @@ jobs:
           pip install numpy num2words
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           ffmpeg -version | head -1
-      - name: Podcasts originais aprovados para o R2 privado (sem regenerar, sem publicar)
+      - name: Podcasts aprovados - originais da branch privada (sem regenerar)
         if: ${{ inputs.motor == 'podcasts' }}
         run: |
           git fetch origin podcasts-originais
           git checkout -q origin/podcasts-originais -- podcasts
+      - id: gauth
+        name: Podcasts - leitura do Drive (conta de serviço do CMS, só leitura) para os 2 arquivos acima de 10 MB
+        if: ${{ inputs.motor == 'podcasts' }}
+        continue-on-error: true
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/203955083274/locations/global/workloadIdentityPools/probatux-cms-pool/providers/github
+          service_account: probatux-cms@probatux-academy-cms.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/drive.readonly
+      - name: Podcasts - baixar os 2 episódios grandes do Drive (se a conta de serviço tiver leitura)
+        if: ${{ inputs.motor == 'podcasts' }}
+        continue-on-error: true
+        env:
+          TOK: ${{ steps.gauth.outputs.access_token }}
+        run: |
           cd podcasts
-          (cd raw && sha256sum *.m4a) > /tmp/sha_local.txt
-          aws s3 sync raw/ "s3://$BUCKET/audio/podcasts/aprovados/" --endpoint-url "$ENDPOINT" --no-progress
-          aws s3 cp manifesto.json "s3://$BUCKET/audio/podcasts/manifesto.json" --endpoint-url "$ENDPOINT"
-          aws s3 ls "s3://$BUCKET/audio/podcasts/aprovados/" --endpoint-url "$ENDPOINT" | wc -l
+          for par in "con-02:1pBO3V9I0fh76jf-gv6DCMmwiBd3Rdbl5" "con-06:1EyjwlIPekevAzzvkJVK-mmb7T_kn-2qa"; do
+            id="${par%%:*}"; fid="${par##*:}"
+            [ -s "raw/$id.m4a" ] && continue
+            [ -n "$TOK" ] || { echo "sem token do Drive: $id pendente"; continue; }
+            curl -fsS -H "Authorization: Bearer $TOK" "https://www.googleapis.com/drive/v3/files/$fid?fields=md5Checksum,size" -o /tmp/m.json || { echo "Drive recusou metadados de $id"; continue; }
+            curl -fsS -H "Authorization: Bearer $TOK" "https://www.googleapis.com/drive/v3/files/$fid?alt=media&supportsAllDrives=true" -o "/tmp/$id.m4a" || { echo "Drive recusou o download de $id"; continue; }
+            python3 -c "import json,hashlib,sys; m=json.load(open('/tmp/m.json')); h=hashlib.md5(open('/tmp/$id.m4a','rb').read()).hexdigest(); assert h==m['md5Checksum'],(h,m); print('$id md5 ok', m['size'])" && cp "/tmp/$id.m4a" "raw/$id.m4a"
+          done
+      - name: Podcasts - catálogo público (só autorizados) e envio ao R2 com tipo de mídia correto
+        if: ${{ inputs.motor == 'podcasts' }}
+        run: |
+          cd podcasts
+          python3 - <<'PY'
+          import json, os, subprocess, hashlib
+          m = json.load(open('manifesto.json')); itens = []
+          for it in m['itens']:
+              p = 'raw/%s.m4a' % it['id']
+              if not os.path.isfile(p): continue
+              d = subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p],capture_output=True,text=True).stdout.strip()
+              it['arquivo'] = it['id'] + '.m4a'; it['bytes'] = os.path.getsize(p); it['duracao_s'] = round(float(d)) if d else it.get('duracao_s')
+              it['sha256'] = hashlib.sha256(open(p,'rb').read()).hexdigest(); it['estado_publicacao'] = 'autorizado_catalogo_publico'
+              itens.append({'chave': 'audio/podcasts/aprovados/' + it['arquivo'], 'id': it['id'], 'titulo': it['titulo'], 'disciplina': it['disciplina'],
+                            'duracao_s': it['duracao_s'], 'bytes': it['bytes'], 'sha256': it['sha256'], 'formato': 'audio/mp4'})
+          json.dump({'versao': 1, 'itens': itens}, open('catalogo-publico.json','w'), ensure_ascii=False, indent=1)
+          json.dump(m, open('manifesto.json','w'), ensure_ascii=False, indent=1)
+          print('catalogo: %d episodios' % len(itens))
+          PY
+          aws s3 cp raw/ "s3://$BUCKET/audio/podcasts/aprovados/" --recursive --exclude "*" --include "*.m4a" --content-type audio/mp4 --cache-control "public, max-age=86400" --endpoint-url "$ENDPOINT" --no-progress
+          aws s3 cp manifesto.json "s3://$BUCKET/audio/podcasts/manifesto.json" --content-type application/json --endpoint-url "$ENDPOINT"
           # confere que cada objeto no R2 tem o mesmo conteúdo do original
+          (cd raw && sha256sum *.m4a) > /tmp/sha_local.txt
           mkdir -p /tmp/conf && aws s3 sync "s3://$BUCKET/audio/podcasts/aprovados/" /tmp/conf --endpoint-url "$ENDPOINT" --no-progress
           (cd /tmp/conf && sha256sum *.m4a) | diff - /tmp/sha_local.txt && echo "R2 confere com os originais"
+          # o catálogo só é publicado depois da conferência
+          aws s3 cp catalogo-publico.json "s3://$BUCKET/audio/catalogo-publico.json" --content-type application/json --cache-control "public, max-age=300" --endpoint-url "$ENDPOINT"
+          mkdir -p /tmp/saida && cp catalogo-publico.json manifesto.json /tmp/saida/
       - name: Restaurar contador de consumo (R2 privado)
         if: ${{ inputs.motor != 'podcasts' }}
         run: |
