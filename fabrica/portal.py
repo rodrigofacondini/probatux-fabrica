@@ -50,7 +50,7 @@ def processar(caminho, saida, r2=None, catalogo=None):
     h = sha(open(caminho, "rb").read())[:12]
     reg = {"id_midia": "IM-" + h, "arquivo_origem": os.path.basename(caminho), "tema": meta.get("tema"), "finalidade": meta.get("finalidade"),
            "origem": meta.get("origem"), "licenca": meta.get("licenca"), "credito": meta.get("credito"), "ilustrativa": bool(meta.get("ilustrativa", True)),
-           "id_conteudo": meta.get("id_conteudo"), "estado": meta.get("estado"), "problemas": problemas, "variantes": {}, "publicada": False,
+           "id_conteudo": meta.get("id_conteudo"), "orgao": meta.get("orgao"), "carreira": meta.get("carreira"), "estado": meta.get("estado"), "problemas": problemas, "variantes": {}, "publicada": False,
            "processada_em": datetime.datetime.utcnow().isoformat() + "Z"}
     cat = catalogo if catalogo is not None else {}
     if reg["id_midia"] in cat and cat[reg["id_midia"]].get("publicada"):
@@ -83,7 +83,7 @@ def indice_publico(cat):
     itens = []
     for r in cat.values():
         if r.get("publicada") and r.get("estado") == "aprovada":
-            itens.append({k: r.get(k) for k in ("id_midia", "tema", "finalidade", "ilustrativa", "licenca", "credito", "id_conteudo")}
+            itens.append({k: r.get(k) for k in ("id_midia", "tema", "finalidade", "ilustrativa", "licenca", "credito", "id_conteudo", "orgao", "carreira")}
                          | {"variantes": {s: v["url"] for s, v in r["variantes"].items() if v.get("url")}})
     return {"versao": 1, "gerado_em": datetime.datetime.utcnow().isoformat() + "Z", "itens": sorted(itens, key=lambda x: x["id_midia"])}
 
@@ -92,7 +92,10 @@ def publicar_indices(cat, r2, saida):
     pub = indice_publico(cat); os.makedirs(saida, exist_ok=True)
     por_tema = {}
     for i in pub["itens"]: por_tema.setdefault(i["tema"], []).append(i)
-    arqs = {"m/catalogo-publico.json": pub} | {f"m/indice/{t}.json": {"versao": 1, "tema": t, "itens": v} for t, v in por_tema.items()}
+    por_orgao = {}
+    for i in pub["itens"]:
+        if i.get("orgao"): por_orgao.setdefault(i["orgao"], []).append(i)
+    arqs = {f"m/indice/orgao/{o}.json": {"versao": 1, "orgao": o, "itens": v} for o, v in por_orgao.items()} | {"m/catalogo-publico.json": pub} | {f"m/indice/{t}.json": {"versao": 1, "tema": t, "itens": v} for t, v in por_tema.items()}
     for chave, doc in arqs.items():
         f = os.path.join(saida, chave.replace("/", "__")); json.dump(doc, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1); r2.put(chave, f)
 
