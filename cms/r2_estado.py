@@ -41,6 +41,15 @@ class R2:
 def prefixos(env):
     pil = env.get('CMS_PILOTO') == '1'   # piloto grava em prefixos próprios; nunca toca o catálogo real
     return ('cms-piloto/', 'estado-piloto/') if pil else ('cms/', 'estado/')
+def limpar_piloto(env=os.environ):
+    # apaga SOMENTE os prefixos de piloto (cms-piloto/, estado-piloto/); recusa rodar fora do modo piloto
+    if env.get('CMS_PILOTO') != '1': raise SystemExit('recusado: limpeza só vale para o piloto (CMS_PILOTO=1)')
+    pp, pe = prefixos(env); n = 0
+    for bucket, pref in ((env['R2_BUCKET_PUBLICO'], pp), (env['R2_BUCKET_ESTADO'], pe)):
+        assert pref in ('cms-piloto/', 'estado-piloto/')
+        r = R2(bucket, env)
+        for k, _ in r.listar(pref): r._do('DELETE', k); n += 1
+    return {'apagados': n}
 def baixar(estado_dir, env=os.environ):
     r = R2(env['R2_BUCKET_ESTADO'], env); n = 0; _, pe = prefixos(env)
     for k, _ in r.listar(pe):
@@ -66,6 +75,7 @@ def subir(saida, env=os.environ):
             p = os.path.join(raiz, f); est.por(pe + os.path.relpath(p, os.path.join(saida, 'estado')).replace(os.sep, '/'), open(p, 'rb').read(), 'application/json')
     return {'enviados': up, 'inalterados': pul}
 if __name__ == '__main__':
+    if len(sys.argv) == 2 and sys.argv[1] == 'limpar-piloto': print(limpar_piloto()); sys.exit(0)
     if len(sys.argv) < 3 or sys.argv[1] not in ('baixar', 'subir', 'verificar'): sys.exit(__doc__)
     if sys.argv[1] == 'verificar':
         ok, n, div = verificar(sys.argv[2]); print({'ok': ok, 'objetos': n, 'divergentes': len(div)}); sys.exit(0 if ok else 1)
