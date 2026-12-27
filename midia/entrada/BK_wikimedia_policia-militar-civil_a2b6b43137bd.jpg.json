@@ -1,0 +1,20 @@
+{
+ "tema": "policia-militar-civil",
+ "finalidade": "biblioteca_tematica",
+ "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14194385655).jpg",
+ "licenca": "cc_by",
+ "licenca_original": "cc_by",
+ "credito": "Agência de Notícias do Acre",
+ "ilustrativa": true,
+ "estado": "pendente",
+ "banco": "wikimedia",
+ "fonte_url": "https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14194385655).jpg",
+ "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+ "slots": [
+  "noticia_destaque",
+  "noticia_card",
+  "noticia_og"
+ ],
+ "descricao": "File:Tião Viana entrega nova Delegacia de Polícia Civil de Assis Brasil (14194385655).jpg",
+ "observacao": "QUARENTENA: análise de rosto indisponível"
+}

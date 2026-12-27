@@ -1,0 +1,19 @@
+{
+ "tema": "policia-militar-civil",
+ "finalidade": "biblioteca_tematica",
+ "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Delegacia_Geral_de_Pol%C3%ADcia_Civil_do_Estado_do_Amazonas.jpg",
+ "licenca": "cc_by",
+ "licenca_original": "cc_by",
+ "credito": "TV Em Tempo Online",
+ "ilustrativa": true,
+ "estado": "pendente",
+ "banco": "wikimedia",
+ "fonte_url": "https://commons.wikimedia.org/wiki/File:Delegacia_Geral_de_Pol%C3%ADcia_Civil_do_Estado_do_Amazonas.jpg",
+ "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+ "slots": [
+  "noticia_card",
+  "noticia_og"
+ ],
+ "descricao": "File:Delegacia Geral de Polícia Civil do Estado do Amazonas.jpg",
+ "observacao": "QUARENTENA: análise de rosto indisponível"
+}

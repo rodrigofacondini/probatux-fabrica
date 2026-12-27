@@ -99,6 +99,8 @@
   "tema": "congresso-legislacao",
   "finalidade": "biblioteca_tematica",
   "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+  "fonte_url": null,
+  "licenca_url": null,
   "licenca": "gerada_gratis",
   "credito": null,
   "ilustrativa": true,
@@ -146,7 +148,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2026-12-25T06:37:58.813565Z"
+  "processada_em": "2026-12-27T22:02:01.119087Z"
  },
  "IM-55842773ced0": {
   "id_midia": "IM-55842773ced0",
@@ -342,6 +344,8 @@
   "tema": "tribunais",
   "finalidade": "biblioteca_tematica",
   "origem": "vidiq_imagem_gpt_image_2_6 (créditos grátis do plano)",
+  "fonte_url": null,
+  "licenca_url": null,
   "licenca": "gerada_gratis",
   "credito": null,
   "ilustrativa": true,
@@ -380,6 +384,1635 @@
    }
   },
   "publicada": false,
-  "processada_em": "2026-12-25T06:37:59.591874Z"
+  "processada_em": "2026-12-27T22:02:01.741789Z"
+ },
+ "IM-4718c46127f1": {
+  "id_midia": "IM-4718c46127f1",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_4718c46127f1.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/77855978@N03/7290070924",
+  "fonte_url": "https://www.flickr.com/photos/77855978@N03/7290070924",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Ben Tavener",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1023x685; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:49.902044Z"
+ },
+ "IM-515482541bce": {
+  "id_midia": "IM-515482541bce",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_515482541bce.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/49143546@N06/52420776757",
+  "fonte_url": "https://www.flickr.com/photos/49143546@N06/52420776757",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:49.902506Z"
+ },
+ "IM-5fd7cb3cfdf7": {
+  "id_midia": "IM-5fd7cb3cfdf7",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_5fd7cb3cfdf7.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/49143546@N06/52601108149",
+  "fonte_url": "https://www.flickr.com/photos/49143546@N06/52601108149",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:49.902961Z"
+ },
+ "IM-66e3f76555ed": {
+  "id_midia": "IM-66e3f76555ed",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_66e3f76555ed.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/49143546@N06/52520139685",
+  "fonte_url": "https://www.flickr.com/photos/49143546@N06/52520139685",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:49.903314Z"
+ },
+ "IM-6c252cd7a89d": {
+  "id_midia": "IM-6c252cd7a89d",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_6c252cd7a89d.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/77855978@N03/7290066968",
+  "fonte_url": "https://www.flickr.com/photos/77855978@N03/7290066968",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Ben Tavener",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1023x685; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:49.903569Z"
+ },
+ "IM-6c99a962f313": {
+  "id_midia": "IM-6c99a962f313",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_6c99a962f313.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/77855978@N03/7290087716",
+  "fonte_url": "https://www.flickr.com/photos/77855978@N03/7290087716",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Ben Tavener",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1023x685; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:49.903870Z"
+ },
+ "IM-700a8d626656": {
+  "id_midia": "IM-700a8d626656",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_700a8d626656.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://commons.wikimedia.org/w/index.php?curid=39989510",
+  "fonte_url": "https://commons.wikimedia.org/w/index.php?curid=39989510",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Dária Baísa",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-700a8d626656__noticia_destaque.webp",
+    "chave": "m/portal/congresso-legislacao/IM-700a8d626656__noticia_destaque.webp",
+    "bytes": 66992,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-700a8d626656__noticia_card.webp",
+    "chave": "m/portal/congresso-legislacao/IM-700a8d626656__noticia_card.webp",
+    "bytes": 23686,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-700a8d626656__noticia_og.webp",
+    "chave": "m/portal/congresso-legislacao/IM-700a8d626656__noticia_og.webp",
+    "bytes": 60612,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:49.904204Z"
+ },
+ "IM-7297461f9f63": {
+  "id_midia": "IM-7297461f9f63",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_7297461f9f63.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/49143546@N06/52421799733",
+  "fonte_url": "https://www.flickr.com/photos/49143546@N06/52421799733",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.367851Z"
+ },
+ "IM-83802f2b5998": {
+  "id_midia": "IM-83802f2b5998",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_83802f2b5998.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/77855978@N03/7290076856",
+  "fonte_url": "https://www.flickr.com/photos/77855978@N03/7290076856",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Ben Tavener",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1023x685; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.368375Z"
+ },
+ "IM-88d0417b804e": {
+  "id_midia": "IM-88d0417b804e",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_88d0417b804e.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/49143546@N06/52438412965",
+  "fonte_url": "https://www.flickr.com/photos/49143546@N06/52438412965",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.368758Z"
+ },
+ "IM-99e658f018ae": {
+  "id_midia": "IM-99e658f018ae",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_99e658f018ae.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/194388947@N08/52212566665",
+  "fonte_url": "https://www.flickr.com/photos/194388947@N08/52212566665",
+  "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "licenca": "cc0",
+  "credito": "Defensoria Pública da União - DPU",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x533; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.369062Z"
+ },
+ "IM-a478b3059845": {
+  "id_midia": "IM-a478b3059845",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_a478b3059845.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/49143546@N06/52519976005",
+  "fonte_url": "https://www.flickr.com/photos/49143546@N06/52519976005",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.369406Z"
+ },
+ "IM-ad93359dbd0d": {
+  "id_midia": "IM-ad93359dbd0d",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_ad93359dbd0d.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/77855978@N03/7290068492",
+  "fonte_url": "https://www.flickr.com/photos/77855978@N03/7290068492",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Ben Tavener",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.369657Z"
+ },
+ "IM-bb8373ad8f06": {
+  "id_midia": "IM-bb8373ad8f06",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_bb8373ad8f06.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/13960162@N03/9186842958",
+  "fonte_url": "https://www.flickr.com/photos/13960162@N03/9186842958",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "enagumo",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x575; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.370009Z"
+ },
+ "IM-c6c82df3baa5": {
+  "id_midia": "IM-c6c82df3baa5",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_c6c82df3baa5.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/49143546@N06/52438454173",
+  "fonte_url": "https://www.flickr.com/photos/49143546@N06/52438454173",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.370284Z"
+ },
+ "IM-cdedbf00e751": {
+  "id_midia": "IM-cdedbf00e751",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_cdedbf00e751.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/49143546@N06/52488946981",
+  "fonte_url": "https://www.flickr.com/photos/49143546@N06/52488946981",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.370565Z"
+ },
+ "IM-d21d0a4ebabb": {
+  "id_midia": "IM-d21d0a4ebabb",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_d21d0a4ebabb.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/77855978@N03/7290055942",
+  "fonte_url": "https://www.flickr.com/photos/77855978@N03/7290055942",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Ben Tavener",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1023x685; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.370859Z"
+ },
+ "IM-f0b4a6a4188e": {
+  "id_midia": "IM-f0b4a6a4188e",
+  "arquivo_origem": "BK_openverse_congresso-legislacao_f0b4a6a4188e.jpg",
+  "tema": "congresso-legislacao",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/49143546@N06/52519125037",
+  "fonte_url": "https://www.flickr.com/photos/49143546@N06/52519125037",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.371206Z"
+ },
+ "IM-214317a84843": {
+  "id_midia": "IM-214317a84843",
+  "arquivo_origem": "BK_openverse_policia-militar-civil_214317a84843.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/49143546@N06/48145763581",
+  "fonte_url": "https://www.flickr.com/photos/49143546@N06/48145763581",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.371556Z"
+ },
+ "IM-3910ef968ef9": {
+  "id_midia": "IM-3910ef968ef9",
+  "arquivo_origem": "BK_openverse_policia-militar-civil_3910ef968ef9.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/38014693@N04/47519948102",
+  "fonte_url": "https://www.flickr.com/photos/38014693@N04/47519948102",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Governo do Estado de São Paulo",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.371855Z"
+ },
+ "IM-435e46f42b95": {
+  "id_midia": "IM-435e46f42b95",
+  "arquivo_origem": "BK_openverse_policia-militar-civil_435e46f42b95.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/34145798@N00/12764690144",
+  "fonte_url": "https://www.flickr.com/photos/34145798@N00/12764690144",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "dfactory",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.372323Z"
+ },
+ "IM-4ae2edd1403c": {
+  "id_midia": "IM-4ae2edd1403c",
+  "arquivo_origem": "BK_openverse_policia-militar-civil_4ae2edd1403c.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/49143546@N06/52538084629",
+  "fonte_url": "https://www.flickr.com/photos/49143546@N06/52538084629",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.372630Z"
+ },
+ "IM-6607530ab41e": {
+  "id_midia": "IM-6607530ab41e",
+  "arquivo_origem": "BK_openverse_policia-militar-civil_6607530ab41e.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/49143546@N06/26626940538",
+  "fonte_url": "https://www.flickr.com/photos/49143546@N06/26626940538",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1023x681; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.372919Z"
+ },
+ "IM-ce4097450f03": {
+  "id_midia": "IM-ce4097450f03",
+  "arquivo_origem": "BK_openverse_policia-militar-civil_ce4097450f03.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/38014693@N04/33696003688",
+  "fonte_url": "https://www.flickr.com/photos/38014693@N04/33696003688",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Governo do Estado de São Paulo",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.373164Z"
+ },
+ "IM-e6fe9798a50e": {
+  "id_midia": "IM-e6fe9798a50e",
+  "arquivo_origem": "BK_openverse_policia-militar-civil_e6fe9798a50e.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/38014693@N04/47572925351",
+  "fonte_url": "https://www.flickr.com/photos/38014693@N04/47572925351",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Governo do Estado de São Paulo",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.373411Z"
+ },
+ "IM-ef65697a8cbe": {
+  "id_midia": "IM-ef65697a8cbe",
+  "arquivo_origem": "BK_openverse_policia-militar-civil_ef65697a8cbe.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/38014693@N04/47519946362",
+  "fonte_url": "https://www.flickr.com/photos/38014693@N04/47519946362",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Governo do Estado de São Paulo",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.373678Z"
+ },
+ "IM-f0e11d259e7c": {
+  "id_midia": "IM-f0e11d259e7c",
+  "arquivo_origem": "BK_openverse_policia-militar-civil_f0e11d259e7c.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/49143546@N06/52537328317",
+  "fonte_url": "https://www.flickr.com/photos/49143546@N06/52537328317",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x683; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.374017Z"
+ },
+ "IM-fd3503dc6cf7": {
+  "id_midia": "IM-fd3503dc6cf7",
+  "arquivo_origem": "BK_openverse_prefeituras_fd3503dc6cf7.jpg",
+  "tema": "prefeituras",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://commons.wikimedia.org/w/index.php?curid=61268711",
+  "fonte_url": "https://commons.wikimedia.org/w/index.php?curid=61268711",
+  "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "licenca": "cc0",
+  "credito": "Marcos Elias de Oliveira Júnior",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-fd3503dc6cf7__noticia_destaque.webp",
+    "chave": "m/portal/prefeituras/IM-fd3503dc6cf7__noticia_destaque.webp",
+    "bytes": 93276,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-fd3503dc6cf7__noticia_card.webp",
+    "chave": "m/portal/prefeituras/IM-fd3503dc6cf7__noticia_card.webp",
+    "bytes": 27032,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-fd3503dc6cf7__noticia_og.webp",
+    "chave": "m/portal/prefeituras/IM-fd3503dc6cf7__noticia_og.webp",
+    "bytes": 81276,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:50.375543Z"
+ },
+ "IM-2bd00a0bda06": {
+  "id_midia": "IM-2bd00a0bda06",
+  "arquivo_origem": "BK_openverse_tribunais_2bd00a0bda06.jpg",
+  "tema": "tribunais",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/194388947@N08/52212608575",
+  "fonte_url": "https://www.flickr.com/photos/194388947@N08/52212608575",
+  "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "licenca": "cc0",
+  "credito": "Defensoria Pública da União - DPU",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x591; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:51.019320Z"
+ },
+ "IM-4a1c1a8aa79a": {
+  "id_midia": "IM-4a1c1a8aa79a",
+  "arquivo_origem": "BK_openverse_tribunais_4a1c1a8aa79a.jpg",
+  "tema": "tribunais",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/194388947@N08/52212608040",
+  "fonte_url": "https://www.flickr.com/photos/194388947@N08/52212608040",
+  "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "licenca": "cc0",
+  "credito": "Defensoria Pública da União - DPU",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x535; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:51.019662Z"
+ },
+ "IM-5a363ad0d900": {
+  "id_midia": "IM-5a363ad0d900",
+  "arquivo_origem": "BK_openverse_tribunais_5a363ad0d900.jpg",
+  "tema": "tribunais",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/194388947@N08/52212396724",
+  "fonte_url": "https://www.flickr.com/photos/194388947@N08/52212396724",
+  "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "licenca": "cc0",
+  "credito": "Defensoria Pública da União - DPU",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x702; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:51.019974Z"
+ },
+ "IM-7e402df1c8f4": {
+  "id_midia": "IM-7e402df1c8f4",
+  "arquivo_origem": "BK_openverse_tribunais_7e402df1c8f4.jpg",
+  "tema": "tribunais",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/194388947@N08/52212397744",
+  "fonte_url": "https://www.flickr.com/photos/194388947@N08/52212397744",
+  "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "licenca": "cc0",
+  "credito": "Defensoria Pública da União - DPU",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1023x604; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:51.020381Z"
+ },
+ "IM-a83b1e86f6ae": {
+  "id_midia": "IM-a83b1e86f6ae",
+  "arquivo_origem": "BK_openverse_tribunais_a83b1e86f6ae.jpg",
+  "tema": "tribunais",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/194388947@N08/52211116392",
+  "fonte_url": "https://www.flickr.com/photos/194388947@N08/52211116392",
+  "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "licenca": "cc0",
+  "credito": "Defensoria Pública da União - DPU",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x640; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:51.020666Z"
+ },
+ "IM-a9e61b4144a2": {
+  "id_midia": "IM-a9e61b4144a2",
+  "arquivo_origem": "BK_openverse_tribunais_a9e61b4144a2.jpg",
+  "tema": "tribunais",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/194388947@N08/52212397629",
+  "fonte_url": "https://www.flickr.com/photos/194388947@N08/52212397629",
+  "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "licenca": "cc0",
+  "credito": "Defensoria Pública da União - DPU",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x467; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:51.021001Z"
+ },
+ "IM-e0c9455758df": {
+  "id_midia": "IM-e0c9455758df",
+  "arquivo_origem": "BK_openverse_tribunais_e0c9455758df.jpg",
+  "tema": "tribunais",
+  "finalidade": "biblioteca_tematica",
+  "origem": "openverse: https://www.flickr.com/photos/194388947@N08/52211117597",
+  "fonte_url": "https://www.flickr.com/photos/194388947@N08/52211117597",
+  "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "licenca": "cc0",
+  "credito": "Defensoria Pública da União - DPU",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [
+   "imagem pequena (1024x555; mínimo 800px no menor lado)"
+  ],
+  "variantes": {},
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:51.021285Z"
+ },
+ "IM-2fc1a338a194": {
+  "id_midia": "IM-2fc1a338a194",
+  "arquivo_origem": "BK_wikimedia_economia-atualidades_2fc1a338a194.jpg",
+  "tema": "economia-atualidades",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-2fc1a338a194__noticia_destaque.webp",
+    "chave": "m/portal/economia-atualidades/IM-2fc1a338a194__noticia_destaque.webp",
+    "bytes": 54736,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-2fc1a338a194__noticia_card.webp",
+    "chave": "m/portal/economia-atualidades/IM-2fc1a338a194__noticia_card.webp",
+    "bytes": 19782,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-2fc1a338a194__noticia_og.webp",
+    "chave": "m/portal/economia-atualidades/IM-2fc1a338a194__noticia_og.webp",
+    "bytes": 52020,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:51.022037Z"
+ },
+ "IM-36d4f7f3b1fa": {
+  "id_midia": "IM-36d4f7f3b1fa",
+  "arquivo_origem": "BK_wikimedia_economia-atualidades_36d4f7f3b1fa.jpg",
+  "tema": "economia-atualidades",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Edificio_Sede_del_Banco_Central_de_Brasil_en_S%C3%A3o_Paulo.jpg",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Edificio_Sede_del_Banco_Central_de_Brasil_en_S%C3%A3o_Paulo.jpg",
+  "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "licenca": "cc0",
+  "credito": "Wilfredo Rodríguez (Wilfredor)",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-36d4f7f3b1fa__noticia_destaque.webp",
+    "chave": "m/portal/economia-atualidades/IM-36d4f7f3b1fa__noticia_destaque.webp",
+    "bytes": 63444,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-36d4f7f3b1fa__noticia_card.webp",
+    "chave": "m/portal/economia-atualidades/IM-36d4f7f3b1fa__noticia_card.webp",
+    "bytes": 28076,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-36d4f7f3b1fa__noticia_og.webp",
+    "chave": "m/portal/economia-atualidades/IM-36d4f7f3b1fa__noticia_og.webp",
+    "bytes": 58538,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:51.405065Z"
+ },
+ "IM-589cf2f1a168": {
+  "id_midia": "IM-589cf2f1a168",
+  "arquivo_origem": "BK_wikimedia_economia-atualidades_589cf2f1a168.jpg",
+  "tema": "economia-atualidades",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia_(cropped).jpg",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia_(cropped).jpg",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "licenca": "cc_by",
+  "credito": "Banco Central do Brasil",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-589cf2f1a168__noticia_destaque.webp",
+    "chave": "m/portal/economia-atualidades/IM-589cf2f1a168__noticia_destaque.webp",
+    "bytes": 51518,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-589cf2f1a168__noticia_card.webp",
+    "chave": "m/portal/economia-atualidades/IM-589cf2f1a168__noticia_card.webp",
+    "bytes": 20048,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-589cf2f1a168__noticia_og.webp",
+    "chave": "m/portal/economia-atualidades/IM-589cf2f1a168__noticia_og.webp",
+    "bytes": 46632,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:52.900904Z"
+ },
+ "IM-ac633deae33a": {
+  "id_midia": "IM-ac633deae33a",
+  "arquivo_origem": "BK_wikimedia_economia-atualidades_ac633deae33a.jpg",
+  "tema": "economia-atualidades",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16011634694).jpg",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16011634694).jpg",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-ac633deae33a__noticia_destaque.webp",
+    "chave": "m/portal/economia-atualidades/IM-ac633deae33a__noticia_destaque.webp",
+    "bytes": 169304,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-ac633deae33a__noticia_card.webp",
+    "chave": "m/portal/economia-atualidades/IM-ac633deae33a__noticia_card.webp",
+    "bytes": 59076,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-ac633deae33a__noticia_og.webp",
+    "chave": "m/portal/economia-atualidades/IM-ac633deae33a__noticia_og.webp",
+    "bytes": 162482,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:53.480976Z"
+ },
+ "IM-c53ce4fa6357": {
+  "id_midia": "IM-c53ce4fa6357",
+  "arquivo_origem": "BK_wikimedia_economia-atualidades_c53ce4fa6357.jpg",
+  "tema": "economia-atualidades",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16011635094).jpg",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16011635094).jpg",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "licenca": "cc_by",
+  "credito": "Senado Federal",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-c53ce4fa6357__noticia_destaque.webp",
+    "chave": "m/portal/economia-atualidades/IM-c53ce4fa6357__noticia_destaque.webp",
+    "bytes": 103068,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-c53ce4fa6357__noticia_card.webp",
+    "chave": "m/portal/economia-atualidades/IM-c53ce4fa6357__noticia_card.webp",
+    "bytes": 36782,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-c53ce4fa6357__noticia_og.webp",
+    "chave": "m/portal/economia-atualidades/IM-c53ce4fa6357__noticia_og.webp",
+    "bytes": 94248,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:54.052236Z"
+ },
+ "IM-ce543900630c": {
+  "id_midia": "IM-ce543900630c",
+  "arquivo_origem": "BK_wikimedia_economia-atualidades_ce543900630c.jpg",
+  "tema": "economia-atualidades",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_%22Sede%22_do_Banco_Central_do_Brasil_em_Bras%C3%ADlia.jpg",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "licenca": "cc_by",
+  "credito": "Banco Central do Brasil",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-ce543900630c__noticia_destaque.webp",
+    "chave": "m/portal/economia-atualidades/IM-ce543900630c__noticia_destaque.webp",
+    "bytes": 51008,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-ce543900630c__noticia_card.webp",
+    "chave": "m/portal/economia-atualidades/IM-ce543900630c__noticia_card.webp",
+    "bytes": 18844,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-ce543900630c__noticia_og.webp",
+    "chave": "m/portal/economia-atualidades/IM-ce543900630c__noticia_og.webp",
+    "bytes": 46248,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:54.592785Z"
+ },
+ "IM-06c2f29a197b": {
+  "id_midia": "IM-06c2f29a197b",
+  "arquivo_origem": "BK_wikimedia_policia-militar-civil_06c2f29a197b.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14194317234).jpg",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14194317234).jpg",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "licenca": "cc_by",
+  "credito": "Agência de Notícias do Acre",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-06c2f29a197b__noticia_destaque.webp",
+    "chave": "m/portal/policia-militar-civil/IM-06c2f29a197b__noticia_destaque.webp",
+    "bytes": 98622,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-06c2f29a197b__noticia_card.webp",
+    "chave": "m/portal/policia-militar-civil/IM-06c2f29a197b__noticia_card.webp",
+    "bytes": 36006,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-06c2f29a197b__noticia_og.webp",
+    "chave": "m/portal/policia-militar-civil/IM-06c2f29a197b__noticia_og.webp",
+    "bytes": 92614,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:55.276640Z"
+ },
+ "IM-206f809f2a21": {
+  "id_midia": "IM-206f809f2a21",
+  "arquivo_origem": "BK_wikimedia_policia-militar-civil_206f809f2a21.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14191092561).jpg",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14191092561).jpg",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "licenca": "cc_by",
+  "credito": "Agência de Notícias do Acre",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-206f809f2a21__noticia_destaque.webp",
+    "chave": "m/portal/policia-militar-civil/IM-206f809f2a21__noticia_destaque.webp",
+    "bytes": 37828,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-206f809f2a21__noticia_card.webp",
+    "chave": "m/portal/policia-militar-civil/IM-206f809f2a21__noticia_card.webp",
+    "bytes": 15362,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-206f809f2a21__noticia_og.webp",
+    "chave": "m/portal/policia-militar-civil/IM-206f809f2a21__noticia_og.webp",
+    "bytes": 34918,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:56.037949Z"
+ },
+ "IM-71f09af695fe": {
+  "id_midia": "IM-71f09af695fe",
+  "arquivo_origem": "BK_wikimedia_policia-militar-civil_71f09af695fe.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14007740230).jpg",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14007740230).jpg",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "licenca": "cc_by",
+  "credito": "Agência de Notícias do Acre",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-71f09af695fe__noticia_destaque.webp",
+    "chave": "m/portal/policia-militar-civil/IM-71f09af695fe__noticia_destaque.webp",
+    "bytes": 68958,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-71f09af695fe__noticia_card.webp",
+    "chave": "m/portal/policia-militar-civil/IM-71f09af695fe__noticia_card.webp",
+    "bytes": 26982,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-71f09af695fe__noticia_og.webp",
+    "chave": "m/portal/policia-militar-civil/IM-71f09af695fe__noticia_og.webp",
+    "bytes": 66128,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:56.339697Z"
+ },
+ "IM-995257d0a372": {
+  "id_midia": "IM-995257d0a372",
+  "arquivo_origem": "BK_wikimedia_policia-militar-civil_995257d0a372.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Delegacia_Geral_de_Pol%C3%ADcia_Civil_do_Estado_do_Amazonas.jpg",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Delegacia_Geral_de_Pol%C3%ADcia_Civil_do_Estado_do_Amazonas.jpg",
+  "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+  "licenca": "cc_by",
+  "credito": "TV Em Tempo Online",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_card": {
+    "arquivo": "IM-995257d0a372__noticia_card.webp",
+    "chave": "m/portal/policia-militar-civil/IM-995257d0a372__noticia_card.webp",
+    "bytes": 32614,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-995257d0a372__noticia_og.webp",
+    "chave": "m/portal/policia-militar-civil/IM-995257d0a372__noticia_og.webp",
+    "bytes": 66366,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:56.718025Z"
+ },
+ "IM-9b64d4d13d15": {
+  "id_midia": "IM-9b64d4d13d15",
+  "arquivo_origem": "BK_wikimedia_policia-militar-civil_9b64d4d13d15.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14007711529).jpg",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14007711529).jpg",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "licenca": "cc_by",
+  "credito": "Agência de Notícias do Acre",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-9b64d4d13d15__noticia_destaque.webp",
+    "chave": "m/portal/policia-militar-civil/IM-9b64d4d13d15__noticia_destaque.webp",
+    "bytes": 91912,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-9b64d4d13d15__noticia_card.webp",
+    "chave": "m/portal/policia-militar-civil/IM-9b64d4d13d15__noticia_card.webp",
+    "bytes": 35274,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-9b64d4d13d15__noticia_og.webp",
+    "chave": "m/portal/policia-militar-civil/IM-9b64d4d13d15__noticia_og.webp",
+    "bytes": 86304,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:56.921732Z"
+ },
+ "IM-a2b6b43137bd": {
+  "id_midia": "IM-a2b6b43137bd",
+  "arquivo_origem": "BK_wikimedia_policia-militar-civil_a2b6b43137bd.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14194385655).jpg",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14194385655).jpg",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "licenca": "cc_by",
+  "credito": "Agência de Notícias do Acre",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-a2b6b43137bd__noticia_destaque.webp",
+    "chave": "m/portal/policia-militar-civil/IM-a2b6b43137bd__noticia_destaque.webp",
+    "bytes": 55036,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-a2b6b43137bd__noticia_card.webp",
+    "chave": "m/portal/policia-militar-civil/IM-a2b6b43137bd__noticia_card.webp",
+    "bytes": 23448,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-a2b6b43137bd__noticia_og.webp",
+    "chave": "m/portal/policia-militar-civil/IM-a2b6b43137bd__noticia_og.webp",
+    "bytes": 52294,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:57.352989Z"
+ },
+ "IM-d5aa2200d5a4": {
+  "id_midia": "IM-d5aa2200d5a4",
+  "arquivo_origem": "BK_wikimedia_policia-militar-civil_d5aa2200d5a4.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14171234776).jpg",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14171234776).jpg",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "licenca": "cc_by",
+  "credito": "Agência de Notícias do Acre",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-d5aa2200d5a4__noticia_destaque.webp",
+    "chave": "m/portal/policia-militar-civil/IM-d5aa2200d5a4__noticia_destaque.webp",
+    "bytes": 19198,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-d5aa2200d5a4__noticia_card.webp",
+    "chave": "m/portal/policia-militar-civil/IM-d5aa2200d5a4__noticia_card.webp",
+    "bytes": 7526,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-d5aa2200d5a4__noticia_og.webp",
+    "chave": "m/portal/policia-militar-civil/IM-d5aa2200d5a4__noticia_og.webp",
+    "bytes": 18154,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:57.698634Z"
+ },
+ "IM-d78e87724b25": {
+  "id_midia": "IM-d78e87724b25",
+  "arquivo_origem": "BK_wikimedia_policia-militar-civil_d78e87724b25.jpg",
+  "tema": "policia-militar-civil",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14007718368).jpg",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Ti%C3%A3o_Viana_entrega_nova_Delegacia_de_Pol%C3%ADcia_Civil_de_Assis_Brasil_(14007718368).jpg",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "licenca": "cc_by",
+  "credito": "Agência de Notícias do Acre",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-d78e87724b25__noticia_destaque.webp",
+    "chave": "m/portal/policia-militar-civil/IM-d78e87724b25__noticia_destaque.webp",
+    "bytes": 126312,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-d78e87724b25__noticia_card.webp",
+    "chave": "m/portal/policia-militar-civil/IM-d78e87724b25__noticia_card.webp",
+    "bytes": 43570,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-d78e87724b25__noticia_og.webp",
+    "chave": "m/portal/policia-militar-civil/IM-d78e87724b25__noticia_og.webp",
+    "bytes": 121330,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:57.959883Z"
+ },
+ "IM-4666c2c76fda": {
+  "id_midia": "IM-4666c2c76fda",
+  "arquivo_origem": "BK_wikimedia_prefeituras_4666c2c76fda.jpg",
+  "tema": "prefeituras",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_da_C%C3%A2mara_Municipal_de_Coronel_Fabriciano_MG3.JPG",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_da_C%C3%A2mara_Municipal_de_Coronel_Fabriciano_MG3.JPG",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+  "licenca": "cc_by",
+  "credito": "HVL",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-4666c2c76fda__noticia_destaque.webp",
+    "chave": "m/portal/prefeituras/IM-4666c2c76fda__noticia_destaque.webp",
+    "bytes": 153144,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-4666c2c76fda__noticia_card.webp",
+    "chave": "m/portal/prefeituras/IM-4666c2c76fda__noticia_card.webp",
+    "bytes": 47550,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-4666c2c76fda__noticia_og.webp",
+    "chave": "m/portal/prefeituras/IM-4666c2c76fda__noticia_og.webp",
+    "bytes": 144788,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:58.447399Z"
+ },
+ "IM-9d912cff4e88": {
+  "id_midia": "IM-9d912cff4e88",
+  "arquivo_origem": "BK_wikimedia_prefeituras_9d912cff4e88.jpg",
+  "tema": "prefeituras",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Vista_parcial_do_pr%C3%A9dio_da_C%C3%A2mara_Municipal_de_Juiz_de_Fora_MG.JPG",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Vista_parcial_do_pr%C3%A9dio_da_C%C3%A2mara_Municipal_de_Juiz_de_Fora_MG.JPG",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+  "licenca": "cc_by",
+  "credito": "HVL",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-9d912cff4e88__noticia_destaque.webp",
+    "chave": "m/portal/prefeituras/IM-9d912cff4e88__noticia_destaque.webp",
+    "bytes": 199006,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-9d912cff4e88__noticia_card.webp",
+    "chave": "m/portal/prefeituras/IM-9d912cff4e88__noticia_card.webp",
+    "bytes": 67410,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-9d912cff4e88__noticia_og.webp",
+    "chave": "m/portal/prefeituras/IM-9d912cff4e88__noticia_og.webp",
+    "bytes": 188370,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:01:59.345771Z"
+ },
+ "IM-aa18704c49ac": {
+  "id_midia": "IM-aa18704c49ac",
+  "arquivo_origem": "BK_wikimedia_prefeituras_aa18704c49ac.jpg",
+  "tema": "prefeituras",
+  "finalidade": "biblioteca_tematica",
+  "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_da_C%C3%A2mara_Municipal_de_Coronel_Fabriciano_MG2.JPG",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_da_C%C3%A2mara_Municipal_de_Coronel_Fabriciano_MG2.JPG",
+  "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+  "licenca": "cc_by",
+  "credito": "HVL",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "IM-aa18704c49ac__noticia_destaque.webp",
+    "chave": "m/portal/prefeituras/IM-aa18704c49ac__noticia_destaque.webp",
+    "bytes": 142940,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "IM-aa18704c49ac__noticia_card.webp",
+    "chave": "m/portal/prefeituras/IM-aa18704c49ac__noticia_card.webp",
+    "bytes": 46168,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "IM-aa18704c49ac__noticia_og.webp",
+    "chave": "m/portal/prefeituras/IM-aa18704c49ac__noticia_og.webp",
+    "bytes": 134138,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2026-12-27T22:02:00.309884Z"
  }
 }

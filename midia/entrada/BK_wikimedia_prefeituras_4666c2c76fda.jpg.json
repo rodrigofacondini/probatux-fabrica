@@ -1,0 +1,20 @@
+{
+ "tema": "prefeituras",
+ "finalidade": "biblioteca_tematica",
+ "origem": "wikimedia: https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_da_C%C3%A2mara_Municipal_de_Coronel_Fabriciano_MG3.JPG",
+ "licenca": "cc_by",
+ "licenca_original": "cc_by",
+ "credito": "HVL",
+ "ilustrativa": true,
+ "estado": "pendente",
+ "banco": "wikimedia",
+ "fonte_url": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_da_C%C3%A2mara_Municipal_de_Coronel_Fabriciano_MG3.JPG",
+ "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+ "slots": [
+  "noticia_destaque",
+  "noticia_card",
+  "noticia_og"
+ ],
+ "descricao": "File:Prédio da Câmara Municipal de Coronel Fabriciano MG3.JPG",
+ "observacao": "QUARENTENA: análise de rosto indisponível"
+}
