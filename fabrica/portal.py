@@ -28,6 +28,7 @@ def validar(caminho, meta):
     if meta.get("estado") not in ESTADOS: p.append("estado inválido")
     if meta.get("licenca") not in LICENCAS_OK: p.append("licença não aceita para uso comercial automático")
     if meta.get("licenca") == "cc_by" and not meta.get("credito"): p.append("CC BY exige crédito")
+    if meta.get("banco") and not meta.get("fonte_url"): p.append("foto de banco exige link da fonte")
     for s in meta.get("slots", []):
         if s not in SLOTS: p.append(f"slot desconhecido: {s}")
     try:
@@ -49,7 +50,7 @@ def processar(caminho, saida, r2=None, catalogo=None):
     problemas = validar(caminho, meta)
     h = sha(open(caminho, "rb").read())[:12]
     reg = {"id_midia": "IM-" + h, "arquivo_origem": os.path.basename(caminho), "tema": meta.get("tema"), "finalidade": meta.get("finalidade"),
-           "origem": meta.get("origem"), "licenca": meta.get("licenca"), "credito": meta.get("credito"), "ilustrativa": bool(meta.get("ilustrativa", True)),
+           "origem": meta.get("origem"), "fonte_url": meta.get("fonte_url"), "licenca_url": meta.get("licenca_url"), "licenca": meta.get("licenca"), "credito": meta.get("credito"), "ilustrativa": bool(meta.get("ilustrativa", True)),
            "id_conteudo": meta.get("id_conteudo"), "orgao": meta.get("orgao"), "carreira": meta.get("carreira"), "estado": meta.get("estado"), "problemas": problemas, "variantes": {}, "publicada": False,
            "processada_em": datetime.datetime.utcnow().isoformat() + "Z"}
     cat = catalogo if catalogo is not None else {}
@@ -83,7 +84,7 @@ def indice_publico(cat, url=None):
     itens = []
     for r in cat.values():
         if r.get("publicada") and r.get("estado") == "aprovada":
-            itens.append({k: r.get(k) for k in ("id_midia", "tema", "finalidade", "ilustrativa", "licenca", "credito", "id_conteudo", "orgao", "carreira")}
+            itens.append({k: r.get(k) for k in ("id_midia", "tema", "finalidade", "ilustrativa", "licenca", "licenca_url", "credito", "fonte_url", "id_conteudo", "orgao", "carreira")}
                          | {"variantes": {s: (url(v["chave"]) if url else v["url"]) for s, v in r["variantes"].items() if v.get("url")}})
     return {"versao": 1, "gerado_em": datetime.datetime.utcnow().isoformat() + "Z", "itens": sorted(itens, key=lambda x: x["id_midia"])}
 

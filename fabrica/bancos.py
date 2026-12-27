@@ -33,7 +33,7 @@ def _wikimedia(q, n):
         lic = licenca_aceita(m.get("LicenseShortName", {}).get("value", ""))
         if lic and "SA" not in m.get("LicenseShortName", {}).get("value", "").upper():
             out.append(dict(banco="wikimedia", id=str(p.get("pageid")), url=ii.get("thumburl") or ii.get("url"), pagina=ii.get("descriptionurl"),
-                            licenca=lic, credito=re.sub("<[^>]+>", "", m.get("Artist", {}).get("value", "")) or None,
+                            licenca=lic, licenca_url=m.get("LicenseUrl", {}).get("value"), credito=re.sub("<[^>]+>", "", m.get("Artist", {}).get("value", "")) or None,
                             titulo=p.get("title"), largura=ii.get("width"), altura=ii.get("height")))
     return out
 
@@ -44,7 +44,7 @@ def _openverse(q, n):
     out = []
     for r in _get(u, h).get("results", []):
         lic = licenca_aceita(r.get("license", "") if r.get("license") != "by" or not r.get("license_version") else "by")
-        if lic: out.append(dict(banco="openverse", id=r["id"], url=r["url"], pagina=r.get("foreign_landing_url"), licenca=lic,
+        if lic: out.append(dict(banco="openverse", id=r["id"], url=r["url"], pagina=r.get("foreign_landing_url"), licenca=lic, licenca_url=r.get("license_url"),
                                 credito=r.get("creator"), titulo=r.get("title"), largura=r.get("width"), altura=r.get("height")))
     return out
 
@@ -74,15 +74,15 @@ def buscar(tema, consulta, por_banco=5, bancos=None):
         chamadas += 1
     return [r for r in res if not r.get("erro") and (r.get("largura") or 0) >= 1000], [r for r in res if r.get("erro")]
 
-def baixar(c, tema, pasta="midia/candidatas", finalidade="noticia_real", fato_real=False):
+def baixar(c, tema, pasta="midia/candidatas", finalidade="noticia_real", fato_real=False, estado="pendente", slots=None, observacao=None):
     os.makedirs(pasta, exist_ok=True)
     b = _get(c["url"], binario=True)
     h = hashlib.sha256(b).hexdigest()[:12]
     nome = f"BK_{c['banco']}_{tema}_{h}.jpg"
     open(os.path.join(pasta, nome), "wb").write(b)
     meta = dict(tema=tema, finalidade=finalidade, origem=f"{c['banco']}: {c.get('pagina')}", licenca=LICENCA_PORTAL[c["licenca"]],
-                licenca_original=c["licenca"], credito=c.get("credito"), ilustrativa=not fato_real, estado="pendente",
-                descricao=c.get("titulo"), observacao="candidata de banco; aprovar só após conferir licença na página de origem e adequação ao fato")
+                licenca_original=c["licenca"], credito=c.get("credito"), ilustrativa=not fato_real, estado=estado, banco=c["banco"], fonte_url=c.get("pagina"), licenca_url=c.get("licenca_url"), slots=slots,
+                descricao=c.get("titulo"), observacao=observacao or "candidata de banco; aprovar só após conferir licença na página de origem e adequação ao fato")
     if meta["licenca"] == "cc_by" and not meta["credito"]: meta["credito"] = "(autor na página de origem)"
     json.dump(meta, open(os.path.join(pasta, nome + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return nome
