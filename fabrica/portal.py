@@ -16,7 +16,7 @@ SLOTS = {
 ESTADOS = ("pendente", "em_validacao", "aprovada", "rejeitada", "substituida")
 OBRIG = ("tema", "finalidade", "origem", "licenca", "estado")
 LICENCAS_OK = ("propria", "institucional", "cc0", "dominio_publico", "cc_by", "gerada_gratis", "autorizada_fundador")
-MIN_LADO = 800
+MIN_LADO = 540  # cobre slots de card 640x360 com upscale máximo ~18%
 
 def sha(b): return hashlib.sha256(b).hexdigest()
 
