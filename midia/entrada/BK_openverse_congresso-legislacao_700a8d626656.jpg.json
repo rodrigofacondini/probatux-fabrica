@@ -6,7 +6,7 @@
  "licenca_original": "cc_by",
  "credito": "Dária Baísa",
  "ilustrativa": true,
- "estado": "pendente",
+ "estado": "aprovada",
  "banco": "openverse",
  "fonte_url": "https://commons.wikimedia.org/w/index.php?curid=39989510",
  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
@@ -16,5 +16,5 @@
   "noticia_og"
  ],
  "descricao": "Congresso Nacional, Brasília-DF, Brasil",
- "observacao": "QUARENTENA: análise de rosto indisponível"
+ "observacao": "licença lida dos metadados do banco (API) em 27/12; sem rosto detectado (OpenCV); crédito e fonte registrados"
 }

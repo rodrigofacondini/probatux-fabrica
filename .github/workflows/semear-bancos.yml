@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install pillow opencv-python-headless
+      - run: pip install pillow "opencv-python-headless<5"
       - run: python3 -m fabrica.semear
         env: { OPENVERSE_TOKEN: "${{ secrets.OPENVERSE_TOKEN }}" }
       - run: python3 -m fabrica.portal
