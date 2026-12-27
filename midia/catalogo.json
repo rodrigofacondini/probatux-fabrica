@@ -148,7 +148,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2026-12-27T22:02:01.119087Z"
+  "processada_em": "2026-12-27T22:04:26.439114Z"
  },
  "IM-55842773ced0": {
   "id_midia": "IM-55842773ced0",
@@ -384,7 +384,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2026-12-27T22:02:01.741789Z"
+  "processada_em": "2026-12-27T22:04:27.169388Z"
  },
  "IM-4718c46127f1": {
   "id_midia": "IM-4718c46127f1",
@@ -400,13 +400,13 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "rejeitada",
   "problemas": [
    "imagem pequena (1023x685; mínimo 800px no menor lado)"
   ],
   "variantes": {},
   "publicada": false,
-  "processada_em": "2026-12-27T22:01:49.902044Z"
+  "processada_em": "2026-12-27T22:04:21.503544Z"
  },
  "IM-515482541bce": {
   "id_midia": "IM-515482541bce",
@@ -532,7 +532,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -542,7 +542,8 @@
     "dimensoes": [
      1200,
      675
-    ]
+    ],
+    "url": "https://midia.probatux.academy/m/portal/congresso-legislacao/IM-700a8d626656__noticia_destaque.webp"
    },
    "noticia_card": {
     "arquivo": "IM-700a8d626656__noticia_card.webp",
@@ -551,7 +552,8 @@
     "dimensoes": [
      640,
      360
-    ]
+    ],
+    "url": "https://midia.probatux.academy/m/portal/congresso-legislacao/IM-700a8d626656__noticia_card.webp"
    },
    "noticia_og": {
     "arquivo": "IM-700a8d626656__noticia_og.webp",
@@ -560,11 +562,12 @@
     "dimensoes": [
      1200,
      630
-    ]
+    ],
+    "url": "https://midia.probatux.academy/m/portal/congresso-legislacao/IM-700a8d626656__noticia_og.webp"
    }
   },
-  "publicada": false,
-  "processada_em": "2026-12-27T22:01:49.904204Z"
+  "publicada": true,
+  "processada_em": "2026-12-27T22:04:21.504213Z"
  },
  "IM-7297461f9f63": {
   "id_midia": "IM-7297461f9f63",
@@ -712,13 +715,13 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "rejeitada",
   "problemas": [
    "imagem pequena (1024x575; mínimo 800px no menor lado)"
   ],
   "variantes": {},
   "publicada": false,
-  "processada_em": "2026-12-27T22:01:50.370009Z"
+  "processada_em": "2026-12-27T22:04:23.394343Z"
  },
  "IM-c6c82df3baa5": {
   "id_midia": "IM-c6c82df3baa5",
@@ -954,13 +957,13 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "rejeitada",
   "problemas": [
    "imagem pequena (1024x683; mínimo 800px no menor lado)"
   ],
   "variantes": {},
   "publicada": false,
-  "processada_em": "2026-12-27T22:01:50.373411Z"
+  "processada_em": "2026-12-27T22:04:23.394758Z"
  },
  "IM-ef65697a8cbe": {
   "id_midia": "IM-ef65697a8cbe",
@@ -976,13 +979,13 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "rejeitada",
   "problemas": [
    "imagem pequena (1024x683; mínimo 800px no menor lado)"
   ],
   "variantes": {},
   "publicada": false,
-  "processada_em": "2026-12-27T22:01:50.373678Z"
+  "processada_em": "2026-12-27T22:04:23.395170Z"
  },
  "IM-f0e11d259e7c": {
   "id_midia": "IM-f0e11d259e7c",
@@ -1068,13 +1071,13 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "rejeitada",
   "problemas": [
    "imagem pequena (1024x591; mínimo 800px no menor lado)"
   ],
   "variantes": {},
   "publicada": false,
-  "processada_em": "2026-12-27T22:01:51.019320Z"
+  "processada_em": "2026-12-27T22:04:23.395620Z"
  },
  "IM-4a1c1a8aa79a": {
   "id_midia": "IM-4a1c1a8aa79a",
@@ -1134,13 +1137,13 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "rejeitada",
   "problemas": [
    "imagem pequena (1023x604; mínimo 800px no menor lado)"
   ],
   "variantes": {},
   "publicada": false,
-  "processada_em": "2026-12-27T22:01:51.020381Z"
+  "processada_em": "2026-12-27T22:04:23.396062Z"
  },
  "IM-a83b1e86f6ae": {
   "id_midia": "IM-a83b1e86f6ae",
@@ -1200,13 +1203,13 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "rejeitada",
   "problemas": [
    "imagem pequena (1024x555; mínimo 800px no menor lado)"
   ],
   "variantes": {},
   "publicada": false,
-  "processada_em": "2026-12-27T22:01:51.021285Z"
+  "processada_em": "2026-12-27T22:04:23.396480Z"
  },
  "IM-2fc1a338a194": {
   "id_midia": "IM-2fc1a338a194",
@@ -1366,7 +1369,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -1376,7 +1379,8 @@
     "dimensoes": [
      1200,
      675
-    ]
+    ],
+    "url": "https://midia.probatux.academy/m/portal/economia-atualidades/IM-ac633deae33a__noticia_destaque.webp"
    },
    "noticia_card": {
     "arquivo": "IM-ac633deae33a__noticia_card.webp",
@@ -1385,7 +1389,8 @@
     "dimensoes": [
      640,
      360
-    ]
+    ],
+    "url": "https://midia.probatux.academy/m/portal/economia-atualidades/IM-ac633deae33a__noticia_card.webp"
    },
    "noticia_og": {
     "arquivo": "IM-ac633deae33a__noticia_og.webp",
@@ -1394,11 +1399,12 @@
     "dimensoes": [
      1200,
      630
-    ]
+    ],
+    "url": "https://midia.probatux.academy/m/portal/economia-atualidades/IM-ac633deae33a__noticia_og.webp"
    }
   },
-  "publicada": false,
-  "processada_em": "2026-12-27T22:01:53.480976Z"
+  "publicada": true,
+  "processada_em": "2026-12-27T22:04:23.398235Z"
  },
  "IM-c53ce4fa6357": {
   "id_midia": "IM-c53ce4fa6357",
@@ -1789,7 +1795,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -1799,7 +1805,8 @@
     "dimensoes": [
      1200,
      675
-    ]
+    ],
+    "url": "https://midia.probatux.academy/m/portal/policia-militar-civil/IM-d5aa2200d5a4__noticia_destaque.webp"
    },
    "noticia_card": {
     "arquivo": "IM-d5aa2200d5a4__noticia_card.webp",
@@ -1808,7 +1815,8 @@
     "dimensoes": [
      640,
      360
-    ]
+    ],
+    "url": "https://midia.probatux.academy/m/portal/policia-militar-civil/IM-d5aa2200d5a4__noticia_card.webp"
    },
    "noticia_og": {
     "arquivo": "IM-d5aa2200d5a4__noticia_og.webp",
@@ -1817,11 +1825,12 @@
     "dimensoes": [
      1200,
      630
-    ]
+    ],
+    "url": "https://midia.probatux.academy/m/portal/policia-militar-civil/IM-d5aa2200d5a4__noticia_og.webp"
    }
   },
-  "publicada": false,
-  "processada_em": "2026-12-27T22:01:57.698634Z"
+  "publicada": true,
+  "processada_em": "2026-12-27T22:04:25.281617Z"
  },
  "IM-d78e87724b25": {
   "id_midia": "IM-d78e87724b25",
