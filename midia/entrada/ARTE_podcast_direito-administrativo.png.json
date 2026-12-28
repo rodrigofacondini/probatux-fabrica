@@ -1,0 +1,14 @@
+{
+ "tema": "podcast-direito-administrativo",
+ "finalidade": "podcast_disciplina",
+ "origem": "arte institucional própria da Fábrica Visual (vetorial, gerada por código)",
+ "licenca": "propria",
+ "ilustrativa": false,
+ "estado": "aprovada",
+ "disciplina": "Direito Administrativo",
+ "descricao": "Edifício público e engrenagens da máquina administrativa; sem texto, sem pessoas",
+ "slots": [
+  "podcast_disciplina"
+ ],
+ "observacao": "homologação; reutilizável nos episódios atuais e futuros"
+}

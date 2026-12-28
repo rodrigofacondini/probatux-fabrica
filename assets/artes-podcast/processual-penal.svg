@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c3556"/><stop offset=".55" stop-color="#14263D"/><stop offset="1" stop-color="#0b1626"/></linearGradient>
+<radialGradient id="glow" cx="0.6" cy="0.45" r=".55"><stop offset="0" stop-color="#D2B478" stop-opacity=".55"/><stop offset=".45" stop-color="#D2B478" stop-opacity=".12"/><stop offset="1" stop-color="#D2B478" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".12" cy=".95" r=".6"><stop offset="0" stop-color="#176C69" stop-opacity=".65"/><stop offset="1" stop-color="#176C69" stop-opacity="0"/></radialGradient>
+<linearGradient id="marble" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9c6ba"/><stop offset=".35" stop-color="#F5F4EF"/><stop offset=".7" stop-color="#dcd9cc"/><stop offset="1" stop-color="#a9a699"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0dcae"/><stop offset=".5" stop-color="#D2B478"/><stop offset="1" stop-color="#9b7f46"/></linearGradient>
+<linearGradient id="pet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23918d"/><stop offset="1" stop-color="#0e4543"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".5"/></filter>
+<filter id="bl"><feGaussianBlur stdDeviation="3"/></filter>
+<pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0H64M0 0V64" stroke="#D2B478" stroke-opacity=".07" stroke-width="1"/></pattern>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#bg)"/><rect width="1280" height="720" fill="url(#grid)"/>
+<rect width="1280" height="720" fill="url(#glow2)"/><rect width="1280" height="720" fill="url(#glow)"/>
+<circle cx="760" cy="330" r="280" fill="none" stroke="#D2B478" stroke-opacity=".3" stroke-width="2"/><circle cx="760" cy="330" r="250" fill="#176C69" fill-opacity=".16"/><g filter="url(#sh)"><rect x="120" y="560" width="360" height="44" rx="5" fill="url(#pet)"/><rect x="120" y="576" width="360" height="3" fill="url(#gold)"/><rect x="132" y="516" width="340" height="44" rx="5" fill="url(#marble)"/><rect x="132" y="532" width="340" height="3" fill="url(#gold)"/><rect x="120" y="472" width="350" height="44" rx="5" fill="url(#pet)"/><rect x="120" y="488" width="350" height="3" fill="url(#gold)"/><rect x="132" y="428" width="330" height="44" rx="5" fill="url(#marble)"/><rect x="132" y="444" width="330" height="3" fill="url(#gold)"/><rect x="150" y="410" width="90" height="22" rx="5" fill="url(#gold)"/><ellipse cx="780" cy="590" rx="250" ry="34" fill="#26313D"/><rect x="530" y="540" width="500" height="50" fill="#26313D"/><ellipse cx="780" cy="540" rx="250" ry="34" fill="url(#gold)"/><ellipse cx="780" cy="536" rx="200" ry="22" fill="#f0dcae" fill-opacity=".55"/><g transform="rotate(-34 800 330)"><rect x="745" y="300" width="300" height="34" rx="16" fill="url(#gold)" transform="translate(-60 80) rotate(55 745 300) translate(-190 -250)" opacity="0"/><rect x="770" y="170" width="190" height="96" rx="14" fill="url(#gold)"/><rect x="760" y="186" width="16" height="64" rx="6" fill="#9b7f46"/><rect x="954" y="186" width="16" height="64" rx="6" fill="#9b7f46"/><rect x="852" y="262" width="26" height="320" rx="10" fill="url(#marble)"/></g></g>
+<rect width="1280" height="720" fill="url(#vig)"/>
+</svg>

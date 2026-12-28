@@ -10,7 +10,7 @@ SLOTS = {
  "home_hero": (1920, 800), "home_hero_mobile": (750, 900),
  "noticia_destaque": (1200, 675), "noticia_card": (640, 360), "noticia_og": (1200, 630),
  "concurso_card": (640, 360), "concurso_topo": (1600, 500),
- "podcast_capa": (1400, 1400), "aula_capa": (1280, 720), "bizu_capa": (1080, 1080),
+ "podcast_capa": (1400, 1400), "podcast_disciplina": (1280, 720), "aula_capa": (1280, 720), "bizu_capa": (1080, 1080),
  "produto_capa": (1200, 1200), "banner_largo": (1920, 600), "banner_mobile": (750, 600),
  "institucional_topo": (1920, 700), "area_aluno_topo": (1600, 400)}
 ESTADOS = ("pendente", "em_validacao", "aprovada", "rejeitada", "substituida")

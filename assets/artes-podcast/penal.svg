@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c3556"/><stop offset=".55" stop-color="#14263D"/><stop offset="1" stop-color="#0b1626"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r=".55"><stop offset="0" stop-color="#D2B478" stop-opacity=".55"/><stop offset=".45" stop-color="#D2B478" stop-opacity=".12"/><stop offset="1" stop-color="#D2B478" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".12" cy=".95" r=".6"><stop offset="0" stop-color="#176C69" stop-opacity=".65"/><stop offset="1" stop-color="#176C69" stop-opacity="0"/></radialGradient>
+<linearGradient id="marble" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9c6ba"/><stop offset=".35" stop-color="#F5F4EF"/><stop offset=".7" stop-color="#dcd9cc"/><stop offset="1" stop-color="#a9a699"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0dcae"/><stop offset=".5" stop-color="#D2B478"/><stop offset="1" stop-color="#9b7f46"/></linearGradient>
+<linearGradient id="pet" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#23918d"/><stop offset="1" stop-color="#0e4543"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".5"/></filter>
+<filter id="bl"><feGaussianBlur stdDeviation="3"/></filter>
+<pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0H64M0 0V64" stroke="#D2B478" stroke-opacity=".07" stroke-width="1"/></pattern>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+</defs>
+<rect width="1280" height="720" fill="url(#bg)"/><rect width="1280" height="720" fill="url(#grid)"/>
+<rect width="1280" height="720" fill="url(#glow2)"/><rect width="1280" height="720" fill="url(#glow)"/>
+<circle cx="640" cy="360" r="290" fill="#176C69" fill-opacity=".16"/><circle cx="640" cy="360" r="290" fill="none" stroke="#D2B478" stroke-opacity=".3" stroke-width="2"/><g filter="url(#sh)"><polygon points="628,170 652,170 660,570 620,570" fill="url(#gold)"/><rect x="520" y="570" width="240" height="30" rx="4" fill="url(#gold)"/><rect x="560" y="552" width="160" height="22" fill="url(#gold)"/><rect x="330" y="222" width="620" height="18" rx="9" fill="url(#gold)"/><circle cx="640" cy="196" r="34" fill="url(#gold)"/><circle cx="640" cy="196" r="14" fill="#14263D"/><line x1="350" y1="240" x2="260" y2="420" stroke="url(#gold)" stroke-width="4"/><line x1="350" y1="240" x2="440" y2="420" stroke="url(#gold)" stroke-width="4"/><line x1="350" y1="240" x2="350" y2="420" stroke="url(#gold)" stroke-width="3"/><path d="M230 420 Q350 520 470 420 Z" fill="url(#gold)"/><ellipse cx="350" cy="420" rx="120" ry="10" fill="#f0dcae"/><line x1="930" y1="240" x2="840" y2="420" stroke="url(#gold)" stroke-width="4"/><line x1="930" y1="240" x2="1020" y2="420" stroke="url(#gold)" stroke-width="4"/><line x1="930" y1="240" x2="930" y2="420" stroke="url(#gold)" stroke-width="3"/><path d="M810 420 Q930 520 1050 420 Z" fill="url(#gold)"/><ellipse cx="930" cy="420" rx="120" ry="10" fill="#f0dcae"/></g>
+<rect width="1280" height="720" fill="url(#vig)"/>
+</svg>

@@ -1,0 +1,14 @@
+{
+ "tema": "podcast-direito-processual-penal",
+ "finalidade": "podcast_disciplina",
+ "origem": "arte institucional própria da Fábrica Visual (vetorial, gerada por código)",
+ "licenca": "propria",
+ "ilustrativa": false,
+ "estado": "aprovada",
+ "disciplina": "Direito Processual Penal",
+ "descricao": "Martelo, bloco e pilha de autos; sem texto, sem pessoas",
+ "slots": [
+  "podcast_disciplina"
+ ],
+ "observacao": "homologação; reutilizável nos episódios atuais e futuros"
+}

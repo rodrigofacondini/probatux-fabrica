@@ -1,0 +1,14 @@
+{
+ "tema": "podcast-direito-constitucional",
+ "finalidade": "podcast_disciplina",
+ "origem": "arte institucional própria da Fábrica Visual (vetorial, gerada por código)",
+ "licenca": "propria",
+ "ilustrativa": false,
+ "estado": "aprovada",
+ "disciplina": "Direito Constitucional",
+ "descricao": "Templo clássico com colunas e arco de estrelas; sem texto, sem pessoas",
+ "slots": [
+  "podcast_disciplina"
+ ],
+ "observacao": "homologação; reutilizável nos episódios atuais e futuros"
+}
