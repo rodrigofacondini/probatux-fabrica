@@ -148,7 +148,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2026-12-27T22:06:30.434128Z"
+  "processada_em": "2026-12-28T17:13:30.556526Z"
  },
  "IM-55842773ced0": {
   "id_midia": "IM-55842773ced0",
@@ -384,7 +384,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2026-12-27T22:06:31.183240Z"
+  "processada_em": "2026-12-28T17:13:31.359087Z"
  },
  "IM-4718c46127f1": {
   "id_midia": "IM-4718c46127f1",
@@ -2086,5 +2086,129 @@
   },
   "publicada": false,
   "processada_em": "2026-12-27T22:02:00.309884Z"
+ },
+ "IM-3d5bc330cda5": {
+  "id_midia": "IM-3d5bc330cda5",
+  "arquivo_origem": "ARTE_podcast_direito-administrativo.png",
+  "tema": "podcast-direito-administrativo",
+  "finalidade": "podcast_disciplina",
+  "origem": "arte institucional própria da Fábrica Visual (vetorial, gerada por código)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": null,
+  "ilustrativa": false,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "podcast_disciplina": {
+    "arquivo": "IM-3d5bc330cda5__podcast_disciplina.webp",
+    "chave": "m/portal/podcast-direito-administrativo/IM-3d5bc330cda5__podcast_disciplina.webp",
+    "bytes": 19866,
+    "dimensoes": [
+     1280,
+     720
+    ],
+    "url": "https://midia.probatux.academy/m/portal/podcast-direito-administrativo/IM-3d5bc330cda5__podcast_disciplina.webp"
+   }
+  },
+  "publicada": true,
+  "processada_em": "2026-12-28T17:13:28.926995Z"
+ },
+ "IM-70abf43bcc44": {
+  "id_midia": "IM-70abf43bcc44",
+  "arquivo_origem": "ARTE_podcast_direito-constitucional.png",
+  "tema": "podcast-direito-constitucional",
+  "finalidade": "podcast_disciplina",
+  "origem": "arte institucional própria da Fábrica Visual (vetorial, gerada por código)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": null,
+  "ilustrativa": false,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "podcast_disciplina": {
+    "arquivo": "IM-70abf43bcc44__podcast_disciplina.webp",
+    "chave": "m/portal/podcast-direito-constitucional/IM-70abf43bcc44__podcast_disciplina.webp",
+    "bytes": 15330,
+    "dimensoes": [
+     1280,
+     720
+    ],
+    "url": "https://midia.probatux.academy/m/portal/podcast-direito-constitucional/IM-70abf43bcc44__podcast_disciplina.webp"
+   }
+  },
+  "publicada": true,
+  "processada_em": "2026-12-28T17:13:29.545743Z"
+ },
+ "IM-32e8e59ef7eb": {
+  "id_midia": "IM-32e8e59ef7eb",
+  "arquivo_origem": "ARTE_podcast_direito-penal.png",
+  "tema": "podcast-direito-penal",
+  "finalidade": "podcast_disciplina",
+  "origem": "arte institucional própria da Fábrica Visual (vetorial, gerada por código)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": null,
+  "ilustrativa": false,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "podcast_disciplina": {
+    "arquivo": "IM-32e8e59ef7eb__podcast_disciplina.webp",
+    "chave": "m/portal/podcast-direito-penal/IM-32e8e59ef7eb__podcast_disciplina.webp",
+    "bytes": 15806,
+    "dimensoes": [
+     1280,
+     720
+    ],
+    "url": "https://midia.probatux.academy/m/portal/podcast-direito-penal/IM-32e8e59ef7eb__podcast_disciplina.webp"
+   }
+  },
+  "publicada": true,
+  "processada_em": "2026-12-28T17:13:29.842932Z"
+ },
+ "IM-bff9ba898ee7": {
+  "id_midia": "IM-bff9ba898ee7",
+  "arquivo_origem": "ARTE_podcast_direito-processual-penal.png",
+  "tema": "podcast-direito-processual-penal",
+  "finalidade": "podcast_disciplina",
+  "origem": "arte institucional própria da Fábrica Visual (vetorial, gerada por código)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": null,
+  "ilustrativa": false,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "podcast_disciplina": {
+    "arquivo": "IM-bff9ba898ee7__podcast_disciplina.webp",
+    "chave": "m/portal/podcast-direito-processual-penal/IM-bff9ba898ee7__podcast_disciplina.webp",
+    "bytes": 15206,
+    "dimensoes": [
+     1280,
+     720
+    ],
+    "url": "https://midia.probatux.academy/m/portal/podcast-direito-processual-penal/IM-bff9ba898ee7__podcast_disciplina.webp"
+   }
+  },
+  "publicada": true,
+  "processada_em": "2026-12-28T17:13:30.131729Z"
  }
 }
