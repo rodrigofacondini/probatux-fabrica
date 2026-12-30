@@ -1,6 +1,6 @@
 # Sincroniza podcasts novos do Drive (pastas por disciplina em "Probatux em 5 Minutos/00 ENTRADA") para o R2 e o catálogo público.
 # Autorizado pelo fundador em 29/12/2026. Só lê o Drive (conta de serviço, somente leitura), nunca apaga nada, nunca gasta síntese.
-# Pastas "ÉTICA", "COM TEXTO" e "ARQUIVO DE TEXTO" ficam de fora (ver audio/dados/podcasts_pastas.json).
+# Ética liberada pelo fundador em 29/12/2026. Pastas "COM TEXTO" e "ARQUIVO DE TEXTO" ficam de fora (ver audio/dados/podcasts_pastas.json).
 name: podcasts-sync
 on:
   workflow_dispatch:
@@ -28,6 +28,8 @@ jobs:
       BUCKET: ${{ secrets.R2_AUDIO_BUCKET }}
     steps:
       - uses: actions/checkout@v4
+      - name: Instalar ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - id: gauth
         uses: google-github-actions/auth@v2
         with:
