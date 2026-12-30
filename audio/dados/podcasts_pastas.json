@@ -37,6 +37,58 @@
   "CTB": {
    "disciplina": "Código de Trânsito Brasileiro (CTB)",
    "prefixo": "ctb"
+  },
+  "Administração e Contabilidade": {
+   "disciplina": "Administração e Contabilidade",
+   "prefixo": "adc"
+  },
+  "Redação": {
+   "disciplina": "Redação",
+   "prefixo": "red"
+  },
+  "História e Geografia": {
+   "disciplina": "História e Geografia",
+   "prefixo": "hge"
+  },
+  "Atualidades": {
+   "disciplina": "Atualidades",
+   "prefixo": "atu"
+  },
+  "Legislação Específica e Especial": {
+   "disciplina": "Legislação Específica e Especial",
+   "prefixo": "leg"
+  },
+  "Direito Tributário": {
+   "disciplina": "Direito Tributário",
+   "prefixo": "trb"
+  },
+  "Direito do Trabalho": {
+   "disciplina": "Direito do Trabalho",
+   "prefixo": "dtr"
+  },
+  "Direito Processual Civil": {
+   "disciplina": "Direito Processual Civil",
+   "prefixo": "dpc"
+  },
+  "Direito Civil": {
+   "disciplina": "Direito Civil",
+   "prefixo": "civ"
+  },
+  "Informática": {
+   "disciplina": "Informática",
+   "prefixo": "inf"
+  },
+  "Raciocínio Lógico": {
+   "disciplina": "Raciocínio Lógico",
+   "prefixo": "rlg"
+  },
+  "Matemática": {
+   "disciplina": "Matemática",
+   "prefixo": "mat"
+  },
+  "Língua Portuguesa": {
+   "disciplina": "Língua Portuguesa",
+   "prefixo": "por"
   }
  },
  "ja_publicados_drive_ids": [
