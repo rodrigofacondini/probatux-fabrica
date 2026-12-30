@@ -4,8 +4,6 @@
  "profundidade_maxima": 3,
  "ignorar_pastas": [
   "COM TEXTO",
-  "ÉTICA",
-  "Ética no Serviço Público",
   "ARQUIVO DE TEXTO"
  ],
  "extensoes": [
@@ -89,6 +87,14 @@
   "Língua Portuguesa": {
    "disciplina": "Língua Portuguesa",
    "prefixo": "por"
+  },
+  "ÉTICA": {
+   "disciplina": "Ética no Serviço Público",
+   "prefixo": "eti"
+  },
+  "Ética no Serviço Público": {
+   "disciplina": "Ética no Serviço Público",
+   "prefixo": "eti"
   }
  },
  "ja_publicados_drive_ids": [
