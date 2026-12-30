@@ -1,0 +1,45 @@
+# Sincroniza podcasts novos do Drive (pastas por disciplina em "Probatux em 5 Minutos/00 ENTRADA") para o R2 e o catálogo público.
+# Autorizado pelo fundador em 29/12/2026. Só lê o Drive (conta de serviço, somente leitura), nunca apaga nada, nunca gasta síntese.
+# Pastas "ÉTICA", "COM TEXTO" e "ARQUIVO DE TEXTO" ficam de fora (ver audio/dados/podcasts_pastas.json).
+name: podcasts-sync
+on:
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: "Só listar o que é novo, sem publicar (true/false)"
+        default: "false"
+  schedule:
+    - cron: "17 */3 * * *"
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: podcasts-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.R2_AUDIO_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_AUDIO_SECRET_ACCESS_KEY }}
+      AWS_DEFAULT_REGION: auto
+      ENDPOINT: https://${{ secrets.R2_AUDIO_ACCOUNT_ID }}.r2.cloudflarestorage.com
+      BUCKET: ${{ secrets.R2_AUDIO_BUCKET }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: gauth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/203955083274/locations/global/workloadIdentityPools/probatux-cms-pool/providers/github
+          service_account: probatux-cms@probatux-academy-cms.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/drive.readonly
+      - name: Sincronizar
+        env:
+          GOOGLE_ACCESS_TOKEN: ${{ steps.gauth.outputs.access_token }}
+        run: |
+          cd audio
+          ARGS=""; if [ "${{ inputs.seco }}" = "true" ]; then ARGS="--seco"; fi
+          PYTHONPATH=. python3 -I -m fabrica_audio.podcasts_sync --dados dados --saida ../saida/podcasts $ARGS | tee ../resumo.txt
+          { echo "### Podcasts"; echo '```'; cat ../resumo.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
