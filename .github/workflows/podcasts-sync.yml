@@ -39,7 +39,7 @@ jobs:
         env:
           GOOGLE_ACCESS_TOKEN: ${{ steps.gauth.outputs.access_token }}
         run: |
-          cd audio
+          set -o pipefail; cd audio
           ARGS=""; if [ "${{ inputs.seco }}" = "true" ]; then ARGS="--seco"; fi
-          PYTHONPATH=. python3 -I -m fabrica_audio.podcasts_sync --dados dados --saida ../saida/podcasts $ARGS | tee ../resumo.txt
+          PYTHONPATH=. python3 -m fabrica_audio.podcasts_sync --dados dados --saida ../saida/podcasts $ARGS | tee ../resumo.txt
           { echo "### Podcasts"; echo '```'; cat ../resumo.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
