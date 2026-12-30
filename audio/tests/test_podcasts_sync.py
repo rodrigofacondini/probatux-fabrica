@@ -21,4 +21,4 @@ class T(unittest.TestCase):
         self.assertEqual(novos, [])
     def test_pasta_desconhecida_avisa(self):
         novos, av = P.planejar([({"id": "z", "name": "X.m4a", "size": "1", "createdTime": "1", "md5Checksum": "x"}, "Direito do Trabalho")], {"itens": []}, CFG)
-        self.assertEqual(novos[0]["id"], "direito-do-trabalho-01"); self.assertTrue(av)
+        self.assertEqual(novos, []); self.assertTrue(av)

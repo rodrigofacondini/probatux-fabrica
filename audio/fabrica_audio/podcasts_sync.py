@@ -72,7 +72,7 @@ def planejar(achados, catalogo, cfg):
         if f["id"] in conhecidos: continue
         d = cfg["disciplinas"].get(topo)
         if not d:
-            d = {"disciplina": topo, "prefixo": slug(topo)}; avisos.append("pasta sem mapeamento (usando o nome): " + topo)
+            avisos.append("pasta sem mapeamento, ignorada (não é podcast até ser listada em podcasts_pastas.json): " + topo); continue
         if int(f.get("size", 0)) > cfg["tamanho_maximo_bytes"]: avisos.append("grande demais: " + f["name"]); continue
         nid = proximo_id(d["prefixo"], ids); ids.append(nid)
         novos.append({"id": nid, "drive": f, "disciplina": d["disciplina"], "titulo": titulo_de(f["name"])})
