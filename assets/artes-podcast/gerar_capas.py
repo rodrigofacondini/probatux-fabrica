@@ -70,3 +70,66 @@ def svg_q(idep,texto):
         f'<g transform="translate(640 410) scale(1.55) translate(-910 -290)">{CAPAS[idep]()}</g>'+titulo_q(texto))
     s=s.replace('viewBox="0 0 1280 720" width="1280" height="720"','viewBox="0 0 1280 1280" width="1400" height="1400"')
     return s.replace('height="720"','height="1280"')
+
+# ================= v2 quadrada (1:1): motivos nativos, folga, titulo auto-ajustado =================
+RED="#c0504a"
+def _lin(x,y,w,n,gap=34,op=.4):
+    return "".join(f'<rect x="{x}" y="{y+i*gap}" width="{w-(i%3)*38}" height="11" rx="5" fill="{GRA}" fill-opacity="{op}"/>' for i in range(n))
+def m_adm11():
+    g=f'<g transform="rotate(-6 640 420)" filter="url(#sh)"><rect x="410" y="120" width="460" height="580" rx="12" fill="url(#marble)"/><rect x="410" y="120" width="460" height="18" rx="8" fill="url(#gold)"/>{_lin(450,190,380,10,36)}</g>'
+    g+=f'<g transform="rotate(-16 650 500)"><rect x="410" y="420" width="480" height="170" rx="16" fill="none" stroke="{RED}" stroke-width="14"/><text x="650" y="548" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="900" font-size="130" fill="{RED}">NULO</text></g>'
+    return g
+def m_adm19():
+    return (f'<g filter="url(#sh)"><rect x="390" y="110" width="500" height="590" rx="26" fill="url(#marble)"/><rect x="390" y="110" width="500" height="140" rx="26" fill="url(#pet)"/><rect x="390" y="200" width="500" height="50" fill="url(#pet)"/>'
+            f'<circle cx="500" cy="110" r="20" fill="{GRA}"/><circle cx="780" cy="110" r="20" fill="{GRA}"/>'
+            f'<text x="640" y="600" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="900" font-size="370" fill="{MAR}">5</text></g>')
+def m_adm29():
+    g=""; w=156; gp=20; x0=640-(4*w+3*gp)/2
+    for i,c in enumerate("COFIFOOB"):
+        x=x0+(i%4)*(w+gp); y=210+(i//4)*(w+gp+6)
+        f="url(#gold)" if i%2==0 else "url(#pet)"; t=MAR if i%2==0 else MARF
+        g+=f'<g filter="url(#sh)"><rect x="{x}" y="{y}" width="{w}" height="{w+6}" rx="20" fill="{f}"/><text x="{x+w/2}" y="{y+w-14}" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="900" font-size="124" fill="{t}">{c}</text></g>'
+    return g
+def m_adm14():
+    g=f'<g filter="url(#sh)"><rect x="400" y="120" width="440" height="560" rx="12" fill="url(#marble)"/><rect x="400" y="120" width="440" height="18" rx="8" fill="url(#gold)"/>{_lin(440,190,360,5,36)}{_lin(440,390,360,5,36,.12)}</g>'
+    g+=f'<g transform="rotate(-24 790 560)" filter="url(#sh)"><rect x="640" y="500" width="300" height="130" rx="20" fill="url(#pet)"/><rect x="640" y="500" width="130" height="130" rx="20" fill="url(#marble)"/></g>'
+    return g
+def m_adm20():
+    g=""
+    for k,(n,arrow) in enumerate(((1,False),(2,False),(2,True))):
+        x=210+k*290
+        g+=f'<g filter="url(#sh)"><rect x="{x}" y="190" width="250" height="400" rx="22" fill="url(#marble)"/><rect x="{x}" y="190" width="250" height="16" rx="8" fill="url(#gold)"/></g>'
+        if arrow:
+            g+=f'<circle cx="{x+125}" cy="310" r="42" fill="url(#pet)"/><circle cx="{x+125}" cy="470" r="42" fill="url(#gold)"/><path d="M{x+125} 360v60m-20-20l20 22 20-22" stroke="{MAR}" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+        else:
+            for j in range(n):
+                cx=x+125 if n==1 else x+78+j*94
+                g+=f'<circle cx="{cx}" cy="390" r="{52 if n==1 else 36}" fill="{"url(#gold)" if n==1 else "url(#pet)"}"/>'
+    return g
+def m_adm28():
+    g=f'<g filter="url(#sh)"><rect x="410" y="130" width="460" height="150" rx="22" fill="url(#pet)"/><rect x="410" y="520" width="460" height="150" rx="22" fill="url(#gold)"/>'
+    g+=f'<rect x="540" y="350" width="200" height="130" rx="14" fill="url(#marble)"/><rect x="540" y="338" width="90" height="26" rx="8" fill="url(#marble)"/></g>'
+    g+=f'<path d="M470 470V330m-26 24l26-28 26 28M810 330v140m-26-24l26 28 26-28" stroke="{OUR}" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+    return g
+M2={"adm-11":(m_adm11,(.62,.35),(520,380)),"adm-19":(m_adm19,(.4,.4),(760,420)),"adm-29":(m_adm29,(.5,.3),(640,400)),
+    "adm-14":(m_adm14,(.55,.45),(700,360)),"adm-20":(m_adm20,(.5,.4),(560,430)),"adm-28":(m_adm28,(.45,.5),(720,400))}
+
+def titulo_q2(txt):
+    for f in (124,108,94,84):
+        mc=int(1100/(f*0.66)); lin=[]; cur=""
+        for p in txt.split():
+            if len(cur)+len(p)+1>mc and cur: lin.append(cur); cur=p
+            else: cur=(cur+" "+p).strip()
+        lin.append(cur)
+        if len(lin)<=(2 if f>94 else 3) and max(map(len,lin))<=mc: break
+    o=f'<rect x="490" y="800" width="300" height="10" rx="5" fill="url(#gold)"/>'
+    for i,l in enumerate(lin):
+        o+=f'<text x="640" y="{890+f*0.8+i*(f+10)-f*0.6:.0f}" text-anchor="middle" font-family="Archivo,Inter,Arial,sans-serif" font-weight="800" font-size="{f}" fill="{MARF}">{html.escape(l)}</text>'
+    return o
+
+def svg_q2(idep,texto):
+    fn,ac,cg=M2[idep]
+    chao='<ellipse cx="640" cy="730" rx="300" ry="26" fill="#000" fill-opacity=".28" filter="url(#bl)"/>'
+    s=base(ac,cog(cg[0],cg[1],540,450,16,"url(#gold)",.16,idep.__hash__()%20)+cog(1120,1150,170,136,12,"url(#pet)",.5,0)+chao+fn()+titulo_q2(texto))
+    s=s.replace('viewBox="0 0 1280 720" width="1280" height="720"','viewBox="0 0 1280 1280" width="1400" height="1400"')
+    return s.replace('height="720"','height="1280"')
