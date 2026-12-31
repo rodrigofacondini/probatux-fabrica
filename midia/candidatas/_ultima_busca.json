@@ -1,50 +1,14 @@
 [
  {
   "banco": "openverse",
-  "id": "9604b60a-2b24-44bd-8df5-55c61c01e47a",
-  "url": "https://live.staticflickr.com/65535/52212566665_c1b906dc1b_b.jpg",
-  "pagina": "https://www.flickr.com/photos/194388947@N08/52212566665",
-  "licenca": "cc0",
-  "licenca_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "credito": "Defensoria Pública da União - DPU",
-  "titulo": "Congresso Nacional - Brasília/DF (Julho/2022)",
-  "largura": 1024,
-  "altura": 533
- },
- {
-  "banco": "openverse",
-  "id": "aae7fc1e-e9f1-464d-97dc-fed7a01b2d5d",
-  "url": "https://live.staticflickr.com/7090/7290087716_d863c8292a_b.jpg",
-  "pagina": "https://www.flickr.com/photos/77855978@N03/7290087716",
+  "id": "778ab2a4-6992-47b0-8228-0e6018788184",
+  "url": "https://live.staticflickr.com/6026/5944394217_71d3a34a6d_b.jpg",
+  "pagina": "https://www.flickr.com/photos/18115835@N00/5944394217",
   "licenca": "cc_by",
   "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
-  "credito": "Ben Tavener",
-  "titulo": "Congresso Nacional - Brasília",
+  "credito": "Leandro's World Tour",
+  "titulo": "Supremo Tribunal Federal",
   "largura": 1024,
-  "altura": 685
- },
- {
-  "banco": "openverse",
-  "id": "2028376b-5ee0-4b46-8e61-0ff13c114fb3",
-  "url": "https://live.staticflickr.com/7082/7290070924_257bf393ed_b.jpg",
-  "pagina": "https://www.flickr.com/photos/77855978@N03/7290070924",
-  "licenca": "cc_by",
-  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
-  "credito": "Ben Tavener",
-  "titulo": "Congresso Nacional - Brasília",
-  "largura": 1024,
-  "altura": 685
- },
- {
-  "banco": "openverse",
-  "id": "d1b86cb9-0418-48da-9488-7006b1fef2b9",
-  "url": "https://live.staticflickr.com/7213/7290055942_2b808c7d65_b.jpg",
-  "pagina": "https://www.flickr.com/photos/77855978@N03/7290055942",
-  "licenca": "cc_by",
-  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
-  "credito": "Ben Tavener",
-  "titulo": "Congresso Nacional - Brasília",
-  "largura": 1024,
-  "altura": 685
+  "altura": 687
  }
 ]
