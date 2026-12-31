@@ -51,3 +51,22 @@ if __name__=="__main__":
     for r in csv.DictReader(open(sys.argv[2],encoding="utf-8")):
         if r["id_episodio"] in CAPAS:
             open(f'{saida}/CAPA_{r["id_episodio"]}.svg',"w",encoding="utf-8").write(svg(r["id_episodio"],r["texto_curto_capa"]))
+
+# ---- versao quadrada 1:1 (miniatura do site e podcast_capa 1400x1400) ----
+def titulo_q(txt):
+    palavras=txt.split(); linhas=[]; cur=""
+    for p in palavras:
+        if len(cur)+len(p)+1>13 and cur: linhas.append(cur); cur=p
+        else: cur=(cur+" "+p).strip()
+    linhas.append(cur)
+    n=len(linhas); y=1010-(n-1)*60
+    o=f'<rect x="440" y="{y-150}" width="400" height="10" rx="5" fill="url(#gold)"/>'
+    for i,l in enumerate(linhas):
+        o+=f'<text x="640" y="{y+i*128}" text-anchor="middle" font-family="Archivo,Inter,Arial,sans-serif" font-weight="800" font-size="{118 if len(l)<=13 else 100}" fill="{MARF}">{html.escape(l)}</text>'
+    return o
+
+def svg_q(idep,texto):
+    s=base((.5,.4),cog(640,430,560,470,16,"url(#gold)",.18,5)+
+        f'<g transform="translate(640 410) scale(1.55) translate(-910 -290)">{CAPAS[idep]()}</g>'+titulo_q(texto))
+    s=s.replace('viewBox="0 0 1280 720" width="1280" height="720"','viewBox="0 0 1280 1280" width="1400" height="1400"')
+    return s.replace('height="720"','height="1280"')
