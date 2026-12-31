@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "banco": "openverse",
+  "id": "8bd1c1f1-9836-4f9d-94a5-7957ded00706",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Maria_da_Conceicao_Tavares.jpg",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=8674957",
+  "licenca": "cc_by",
+  "licenca_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en/",
+  "credito": "José Cruz/ABr",
+  "titulo": "Maria da Conceicao Tavares",
+  "largura": 2598,
+  "altura": 1721
+ },
+ {
+  "banco": "openverse",
+  "id": "42faffa8-ffec-4f80-85a6-95c8b2750a35",
+  "url": "https://live.staticflickr.com/7800/40195026503_6dd2225e75_b.jpg",
+  "pagina": "https://www.flickr.com/photos/38014693@N04/40195026503",
+  "licenca": "cc_by",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "credito": "Governo do Estado de São Paulo",
+  "titulo": "Reunião com o Ministro da Fazenda Paulo Guedes + Secretário Henrique Meirelles (Fazenda e Planejamento).",
+  "largura": 1024,
+  "altura": 703
+ }
+]
