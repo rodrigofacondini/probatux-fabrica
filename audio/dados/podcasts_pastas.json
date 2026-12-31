@@ -1,0 +1,144 @@
+{
+ "nota": "Sincronização Drive -> catálogo público de podcasts (R2). Fundador autorizou em 29/12/2026: o que cai nas pastas por disciplina sobe sozinho. Pastas em 'ignorar_pastas' ficam de fora até autorização expressa.",
+ "pasta_raiz_id": "1iRwk_Qho__VhfjiGdmbT2qYHyLI9Kp1n",
+ "profundidade_maxima": 3,
+ "ignorar_pastas": [
+  "COM TEXTO",
+  "ARQUIVO DE TEXTO"
+ ],
+ "extensoes": [
+  ".m4a",
+  ".mp3"
+ ],
+ "tamanho_maximo_bytes": 60000000,
+ "disciplinas": {
+  "Direito Constitucional": {
+   "disciplina": "Direito Constitucional",
+   "prefixo": "con"
+  },
+  "Direito Administrativo": {
+   "disciplina": "Direito Administrativo",
+   "prefixo": "adm"
+  },
+  "Direito Penal": {
+   "disciplina": "Direito Penal",
+   "prefixo": "pen"
+  },
+  "Direito Processual Penal": {
+   "disciplina": "Direito Processual Penal",
+   "prefixo": "pro"
+  },
+  "Direitos Humanos": {
+   "disciplina": "Direitos Humanos",
+   "prefixo": "dh"
+  },
+  "CTB": {
+   "disciplina": "Código de Trânsito Brasileiro (CTB)",
+   "prefixo": "ctb"
+  },
+  "Administração e Contabilidade": {
+   "disciplina": "Administração e Contabilidade",
+   "prefixo": "adc"
+  },
+  "Redação": {
+   "disciplina": "Redação",
+   "prefixo": "red"
+  },
+  "História e Geografia": {
+   "disciplina": "História e Geografia",
+   "prefixo": "hge"
+  },
+  "Atualidades": {
+   "disciplina": "Atualidades",
+   "prefixo": "atu"
+  },
+  "Legislação Específica e Especial": {
+   "disciplina": "Legislação Específica e Especial",
+   "prefixo": "leg"
+  },
+  "Direito Tributário": {
+   "disciplina": "Direito Tributário",
+   "prefixo": "trb"
+  },
+  "Direito do Trabalho": {
+   "disciplina": "Direito do Trabalho",
+   "prefixo": "dtr"
+  },
+  "Direito Processual Civil": {
+   "disciplina": "Direito Processual Civil",
+   "prefixo": "dpc"
+  },
+  "Direito Civil": {
+   "disciplina": "Direito Civil",
+   "prefixo": "civ"
+  },
+  "Informática": {
+   "disciplina": "Informática",
+   "prefixo": "inf"
+  },
+  "Raciocínio Lógico": {
+   "disciplina": "Raciocínio Lógico",
+   "prefixo": "rlg"
+  },
+  "Matemática": {
+   "disciplina": "Matemática",
+   "prefixo": "mat"
+  },
+  "Língua Portuguesa": {
+   "disciplina": "Língua Portuguesa",
+   "prefixo": "por"
+  },
+  "ÉTICA": {
+   "disciplina": "Ética no Serviço Público",
+   "prefixo": "eti"
+  },
+  "Ética no Serviço Público": {
+   "disciplina": "Ética no Serviço Público",
+   "prefixo": "eti"
+  }
+ },
+ "ja_publicados_drive_ids": [
+  "14QjsniXvKit3zkpOzHUHgyEAKoajWnsL",
+  "1C6zvDPbhvxtP26mm3eGpIii1DHZzx2qf",
+  "1k-bBpUc1DfjYZ9fATf_DSnj3rO_X4DTS",
+  "1xJltXebaFYkqTQB1KjBUP8z-rp_m5DgR",
+  "1iCGMJh19gmgmUMqQi3xOMq7v_wAdBYap",
+  "1aRTbUbdk8QF0g0pf8I8AOM3AZGR36ocg",
+  "1ovJ-EKvtQGrm2Cn1nhSAj6WTf-hNTXMz",
+  "1UR1_zsjK7-sBMmI4tJs_HpR02Lgus_CN",
+  "1DqxH-2034XcA8RALY2aldqfkcjYgni7h",
+  "1MzwfXo35S3M-dbdoTIdX8I66lB7rOc1Z",
+  "1NoFWlVocSh0sjmiT4EcP4Foz4RTBVR0t",
+  "1iEnOaedW8ySbU9mv3oTh4j8bhDLzVudp",
+  "17UrrY96mLPfhGCyOKlpfVuhjKGqK5uXl",
+  "1jVU51le2ht43exJTlqWCq6QbBJAytbhO",
+  "1sySwdI-rdIHLt9bLe4e99rEor0gAMsbl",
+  "18In7Uni3twRtAjUNB_MeYnhQQ-xt-TdH",
+  "1UQ66be0DkD6bc5njOWmspqndPC-SzCzd",
+  "1xHow2ZMyK2tJu8TD8C9jlXhqi-GcqVJ1",
+  "1mT0V8I04nurCIDCqPI_J7iUr_jB-lC6d",
+  "1oyy1o3uBOI-Fo2PmS3b-AkgUbGolzYvU",
+  "1mp223O5d1ugQF4oYcC9Q1w6jk64Lu3v7",
+  "1GwPNQlFVRkNUDYJ0PzJGZ_X26HrTel8g",
+  "1GrRyR3AV9_X663U4Op0Q06TahI_iLJrO",
+  "1dnFhDIiLKFdszGi4Ss9NpXuhNG2FfKMM",
+  "1DGzSExkvlr4nwwrM8xJrIemfeXL8DomN",
+  "1HDe-EXzp8kjxKh-e1sGVIvSCOvxu5Ayz",
+  "12ZeojknK25KZdxaIH8fWWXMKbA0tU4X3",
+  "1GGIMUWiWoax_Z3nTMZEcdeGy0yYT0exs",
+  "18TMcrCfduMrB7RrcxcxEDHKkwZsm433-",
+  "1VWulWKnkE-inH5ZuOgqcKaQe2TfkF01A",
+  "16QDUCglddK57Aay56MHLzz01CFpuR55J",
+  "1lkIpkt_IFzMePomlkHj0FMCAotylni4z",
+  "1Uom90nEGjNnJyKcWO1l2KUe_puYuWdMg",
+  "1bS3F1y2_Ek_xCMcHukJ4E0M9BroiGPti",
+  "1r9x3fg3iqYBiIZY2uNMr6eNmTueQIbXa",
+  "1kP5VY5XUPm9uQpduQnNqoo62Vr_MQ4gn",
+  "1TbHMfUui6DsHIRYYPRPLxdviKwC54J-Y",
+  "1nft4TMH5qUGtu7EL8kzmtdbUYABqz50f",
+  "1Thj6taBt6bvOvMdQQtE6GugW2mhYjlrb",
+  "1hKKtpt157i9SqN09xh1jAAUfTwEhR2Vd",
+  "1pBO3V9I0fh76jf-gv6DCMmwiBd3Rdbl5",
+  "1EyjwlIPekevAzzvkJVK-mmb7T_kn-2qa"
+ ]
+}
