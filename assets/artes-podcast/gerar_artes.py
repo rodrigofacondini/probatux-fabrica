@@ -84,6 +84,7 @@ def processual():
     g+=f'<rect x="770" y="170" width="190" height="96" rx="14" fill="url(#gold)"/><rect x="760" y="186" width="16" height="64" rx="6" fill="#9b7f46"/><rect x="954" y="186" width="16" height="64" rx="6" fill="#9b7f46"/><rect x="852" y="262" width="26" height="320" rx="10" fill="url(#marble)"/></g>'
     g+='</g>'
     return m+g
-for nome,motif,ac in (("constitucional",constitucional(),(.5,.45)),("administrativo",administrativo(),(.7,.45)),("penal",penal(),(.5,.5)),("processual-penal",processual(),(.6,.45))):
-    open(f"{nome}.svg","w").write(base(ac,motif))
-open("sheet.html","w").write("<body style='margin:0;display:grid;grid-template-columns:1fr 1fr;background:#222'>"+"".join(f"<img src='{n}.svg' style='width:100%'>" for n in ("constitucional","administrativo","penal","processual-penal"))+"</body>")
+if __name__=="__main__":
+    for nome,motif,ac in (("constitucional",constitucional(),(.5,.45)),("administrativo",administrativo(),(.7,.45)),("penal",penal(),(.5,.5)),("processual-penal",processual(),(.6,.45))):
+        open(f"{nome}.svg","w").write(base(ac,motif))
+    open("sheet.html","w").write("<body style='margin:0;display:grid;grid-template-columns:1fr 1fr;background:#222'>"+"".join(f"<img src='{n}.svg' style='width:100%'>" for n in ("constitucional","administrativo","penal","processual-penal"))+"</body>")
