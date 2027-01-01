@@ -1,0 +1,9 @@
+{
+ "_nota": "Acervos fotográficos institucionais com reutilização autorizada. Só entram com 'verificada': true e a URL da página oficial que declara a licença (evidencia_url). Nada é presumido: a licença também é lida na página de CADA foto (fabrica.fontes_externas.candidata_institucional).",
+ "fontes": [],
+ "a_conferir": [
+  {"nome": "Agência Brasil (EBC)", "dominio": "agenciabrasil.ebc.com.br", "licenca_esperada": "CC BY 3.0 BR (conferir rodapé e cada página)", "verificada": false},
+  {"nome": "Agência Senado", "dominio": "www12.senado.leg.br", "licenca_esperada": "a conferir nos termos de uso", "verificada": false},
+  {"nome": "Agência Câmara", "dominio": "www.camara.leg.br", "licenca_esperada": "a conferir nos termos de uso", "verificada": false}
+ ]
+}

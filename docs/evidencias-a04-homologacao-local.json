@@ -1,0 +1,303 @@
+{
+ "etapas": [
+  {
+   "etapa": "Lote 01 importado como PENDENTE",
+   "resumo": {
+    "importadas": 5,
+    "promovidas": 0,
+    "ja_importadas": 0,
+    "duplicadas": 0,
+    "conflitos": 0,
+    "invalidas": 0,
+    "arquivos_sem_manifesto": 0
+   },
+   "publicadas_no_r2": 0,
+   "armazenamento": {
+    "imagens_no_catalogo": 5,
+    "bytes_variantes": 108040,
+    "mb_variantes": 0.11,
+    "limite_gratuito_r2_gb": 10,
+    "uso_do_limite_pct": 0.0011
+   }
+  },
+  {
+   "etapa": "Lote 01 promovido a APROVADO (publica variantes)",
+   "resumo": {
+    "importadas": 0,
+    "promovidas": 5,
+    "ja_importadas": 0,
+    "duplicadas": 0,
+    "conflitos": 0,
+    "invalidas": 0,
+    "arquivos_sem_manifesto": 0
+   },
+   "armazenamento": {
+    "imagens_no_catalogo": 5,
+    "bytes_variantes": 108040,
+    "mb_variantes": 0.11,
+    "limite_gratuito_r2_gb": 10,
+    "uso_do_limite_pct": 0.0011
+   }
+  },
+  {
+   "etapa": "Mesmo lote de novo (idempotência)",
+   "resumo": {
+    "importadas": 0,
+    "promovidas": 0,
+    "ja_importadas": 5,
+    "duplicadas": 0,
+    "conflitos": 0,
+    "invalidas": 0,
+    "arquivos_sem_manifesto": 0
+   }
+  },
+  {
+   "etapa": "PND com o Lote 01 publicado",
+   "selecao": [
+    {
+     "id": "ND-01",
+     "titulo": "Copom mantém a taxa Selic e sinaliza juros estáveis",
+     "imagem": "BV-L01-001",
+     "nivel": 3,
+     "rotulo": "Imagem ilustrativa gerada por inteligência artificial",
+     "motivos": [
+      "entidade «Banco Central» em subtítulo/palavras-chave",
+      "entidade «Copom» em título",
+      "assunto «taxa Selic» em título"
+     ]
+    },
+    {
+     "id": "ND-02",
+     "titulo": "Desemprego cai e emprego formal avança",
+     "imagem": "BV-L01-002",
+     "nivel": 3,
+     "rotulo": "Imagem ilustrativa gerada por inteligência artificial",
+     "motivos": [
+      "entidade «IBGE» em subtítulo/palavras-chave",
+      "assunto «desemprego» em título",
+      "assunto «emprego formal» em título"
+     ]
+    },
+    {
+     "id": "ND-03",
+     "titulo": "Inflação de dezembro fecha o ano em alta moderada",
+     "imagem": "BV-L01-003",
+     "nivel": 3,
+     "rotulo": "Imagem ilustrativa gerada por inteligência artificial",
+     "motivos": [
+      "assunto «inflação» em título",
+      "assunto «IPCA» em subtítulo/palavras-chave",
+      "assunto «preços» em subtítulo/palavras-chave"
+     ]
+    },
+    {
+     "id": "ND-04",
+     "titulo": "Prefeitura anuncia concurso para guarda municipal",
+     "imagem": null,
+     "nivel": 5,
+     "rotulo": null,
+     "motivos": [
+      "nenhuma imagem pertinente e autorizada"
+     ]
+    },
+    {
+     "id": "ND-05",
+     "titulo": "Receita Federal abre consulta ao imposto de renda",
+     "imagem": "BV-L01-004",
+     "nivel": 3,
+     "rotulo": "Imagem ilustrativa gerada por inteligência artificial",
+     "motivos": [
+      "entidade «Receita Federal» em título",
+      "assunto «imposto de renda» em título",
+      "assunto «tributação» em subtítulo/palavras-chave"
+     ]
+    },
+    {
+     "id": "ND-06",
+     "titulo": "Senado debate reforma tributária",
+     "imagem": "BV-L01-005",
+     "nivel": 3,
+     "rotulo": "Imagem ilustrativa gerada por inteligência artificial",
+     "motivos": [
+      "assunto «reforma tributária» em título",
+      "assunto «IBS» em subtítulo/palavras-chave",
+      "assunto «CBS» em subtítulo/palavras-chave"
+     ]
+    },
+    {
+     "id": "ND-07",
+     "titulo": "Chuvas atingem o litoral e Defesa Civil emite alerta",
+     "imagem": null,
+     "nivel": 5,
+     "rotulo": null,
+     "motivos": [
+      "nenhuma imagem pertinente e autorizada"
+     ]
+    },
+    {
+     "id": "ND-08",
+     "titulo": "Nova taxa Selic leva mercado a rever projeções de juros",
+     "imagem": "BV-L01-001",
+     "nivel": 3,
+     "rotulo": "Imagem ilustrativa gerada por inteligência artificial",
+     "motivos": [
+      "entidade «Banco Central» em subtítulo/palavras-chave",
+      "entidade «Copom» em subtítulo/palavras-chave",
+      "assunto «taxa Selic» em título"
+     ]
+    }
+   ],
+   "home_igual_ao_card": true,
+   "usos": {
+    "BV-L01-005": 1,
+    "BV-L01-003": 1,
+    "BV-L01-001": 2,
+    "BV-L01-002": 1,
+    "BV-L01-004": 1
+   }
+  },
+  {
+   "etapa": "Lote 02 chega depois (sem mudar código); inclui 1 cópia proposital",
+   "resumo": {
+    "importadas": 3,
+    "promovidas": 0,
+    "ja_importadas": 0,
+    "duplicadas": 1,
+    "conflitos": 0,
+    "invalidas": 0,
+    "arquivos_sem_manifesto": 0
+   },
+   "duplicadas": [
+    {
+     "id": "L02-004",
+     "igual_a": "L01-001",
+     "tipo": "identica"
+    }
+   ],
+   "armazenamento": {
+    "imagens_no_catalogo": 8,
+    "bytes_variantes": 170280,
+    "mb_variantes": 0.17,
+    "limite_gratuito_r2_gb": 10,
+    "uso_do_limite_pct": 0.0017
+   }
+  },
+  {
+   "etapa": "PND depois do Lote 02",
+   "selecao": [
+    {
+     "id": "ND-01",
+     "titulo": "Copom mantém a taxa Selic e sinaliza juros estáveis",
+     "imagem": "BV-L01-001",
+     "nivel": 3,
+     "rotulo": "Imagem ilustrativa gerada por inteligência artificial",
+     "motivos": [
+      "entidade «Banco Central» em subtítulo/palavras-chave",
+      "entidade «Copom» em título",
+      "assunto «taxa Selic» em título"
+     ]
+    },
+    {
+     "id": "ND-02",
+     "titulo": "Desemprego cai e emprego formal avança",
+     "imagem": "BV-L01-002",
+     "nivel": 3,
+     "rotulo": "Imagem ilustrativa gerada por inteligência artificial",
+     "motivos": [
+      "entidade «IBGE» em subtítulo/palavras-chave",
+      "assunto «desemprego» em título",
+      "assunto «emprego formal» em título"
+     ]
+    },
+    {
+     "id": "ND-03",
+     "titulo": "Inflação de dezembro fecha o ano em alta moderada",
+     "imagem": "BV-L01-003",
+     "nivel": 3,
+     "rotulo": "Imagem ilustrativa gerada por inteligência artificial",
+     "motivos": [
+      "assunto «inflação» em título",
+      "assunto «IPCA» em subtítulo/palavras-chave",
+      "assunto «preços» em subtítulo/palavras-chave"
+     ]
+    },
+    {
+     "id": "ND-04",
+     "titulo": "Prefeitura anuncia concurso para guarda municipal",
+     "imagem": "BV-L02-002",
+     "nivel": 3,
+     "rotulo": "Imagem ilustrativa gerada por inteligência artificial",
+     "motivos": [
+      "assunto «edital» em subtítulo/palavras-chave",
+      "assunto «guarda municipal» em título"
+     ]
+    },
+    {
+     "id": "ND-05",
+     "titulo": "Receita Federal abre consulta ao imposto de renda",
+     "imagem": "BV-L01-004",
+     "nivel": 3,
+     "rotulo": "Imagem ilustrativa gerada por inteligência artificial",
+     "motivos": [
+      "entidade «Receita Federal» em título",
+      "assunto «imposto de renda» em título",
+      "assunto «tributação» em subtítulo/palavras-chave"
+     ]
+    },
+    {
+     "id": "ND-06",
+     "titulo": "Senado debate reforma tributária",
+     "imagem": "BV-L01-005",
+     "nivel": 3,
+     "rotulo": "Imagem ilustrativa gerada por inteligência artificial",
+     "motivos": [
+      "assunto «reforma tributária» em título",
+      "assunto «IBS» em subtítulo/palavras-chave",
+      "assunto «CBS» em subtítulo/palavras-chave"
+     ]
+    },
+    {
+     "id": "ND-07",
+     "titulo": "Chuvas atingem o litoral e Defesa Civil emite alerta",
+     "imagem": "BV-L02-003",
+     "nivel": 3,
+     "rotulo": "Imagem ilustrativa gerada por inteligência artificial",
+     "motivos": [
+      "entidade «Defesa Civil» em título",
+      "assunto «chuvas» em título",
+      "assunto «alerta» em título"
+     ]
+    },
+    {
+     "id": "ND-08",
+     "titulo": "Nova taxa Selic leva mercado a rever projeções de juros",
+     "imagem": "BV-L01-001",
+     "nivel": 3,
+     "rotulo": "Imagem ilustrativa gerada por inteligência artificial",
+     "motivos": [
+      "entidade «Banco Central» em subtítulo/palavras-chave",
+      "entidade «Copom» em subtítulo/palavras-chave",
+      "assunto «taxa Selic» em título"
+     ]
+    }
+   ],
+   "home_igual_ao_card": true,
+   "usos": {
+    "BV-L01-005": 1,
+    "BV-L01-003": 1,
+    "BV-L02-003": 1,
+    "BV-L01-001": 2,
+    "BV-L01-002": 1,
+    "BV-L01-004": 1,
+    "BV-L02-002": 1
+   }
+  }
+ ],
+ "catalogo_publico_itens": 5,
+ "imagem_das_noticias_antigas_preservada": true,
+ "noticias_que_ganharam_imagem_com_o_lote_02": [
+  "ND-04",
+  "ND-07"
+ ],
+ "noticias_sem_imagem": []
+}
