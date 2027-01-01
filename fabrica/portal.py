@@ -14,6 +14,10 @@ SLOTS = {
  "produto_capa": (1200, 1200), "banner_largo": (1920, 600), "banner_mobile": (750, 600),
  "institucional_topo": (1920, 700), "area_aluno_topo": (1600, 400)}
 ESTADOS = ("pendente", "em_validacao", "aprovada", "rejeitada", "substituida")
+# Transparência visual (ordem A04): o leitor sempre sabe o que está vendo. IA nunca vira registro fotográfico.
+TIPOS_IMAGEM = ("fotografia_documental", "fotografia_ilustrativa", "ilustracao_ia")
+ROTULOS_TIPO = {"fotografia_documental": "Fotografia documental", "fotografia_ilustrativa": "Fotografia ilustrativa",
+                "ilustracao_ia": "Imagem ilustrativa gerada por inteligência artificial"}
 OBRIG = ("tema", "finalidade", "origem", "licenca", "estado")
 LICENCAS_OK = ("propria", "institucional", "cc0", "dominio_publico", "cc_by", "gerada_gratis", "autorizada_fundador")
 MIN_LADO = 540  # cobre slots de card 640x360 com upscale máximo ~18%
@@ -29,6 +33,10 @@ def validar(caminho, meta):
     if meta.get("licenca") not in LICENCAS_OK: p.append("licença não aceita para uso comercial automático")
     if meta.get("licenca") == "cc_by" and not meta.get("credito"): p.append("CC BY exige crédito")
     if meta.get("banco") and not meta.get("fonte_url"): p.append("foto de banco exige link da fonte")
+    t = meta.get("tipo_imagem")
+    if t is not None and t not in TIPOS_IMAGEM: p.append(f"tipo_imagem inválido: {t}")
+    if t == "ilustracao_ia" and meta.get("fato_real"): p.append("imagem gerada por IA não pode representar fato real")
+    if t == "fotografia_documental" and not (meta.get("credito") and meta.get("fonte_url")): p.append("fotografia documental exige crédito e link da fonte")
     for s in meta.get("slots", []):
         if s not in SLOTS: p.append(f"slot desconhecido: {s}")
     try:
@@ -44,15 +52,21 @@ def otimizar(caminho, slot, qualidade=82):
     b = io.BytesIO(); im.save(b, "WEBP", quality=qualidade, method=6)
     return b.getvalue()
 
-def processar(caminho, saida, r2=None, catalogo=None):
-    """caminho = imagem; metadados em <caminho>.json. Devolve registro do catálogo."""
-    meta = json.load(open(caminho + ".json", encoding="utf-8"))
+CAMPOS_BV = ("tipo_imagem", "alt", "legenda", "assuntos", "entidades", "palavras_chave", "lote", "id_original", "origem_banco", "fato_real", "sha256", "dhash")
+
+def processar(caminho, saida, r2=None, catalogo=None, meta=None):
+    """caminho = imagem; metadados em <caminho>.json (ou `meta`, já em memória). Devolve registro do catálogo.
+    meta['id_midia'] preserva o identificador original (Banco Visual Permanente); sem ele, IM-<hash>."""
+    meta = meta if meta is not None else json.load(open(caminho + ".json", encoding="utf-8"))
     problemas = validar(caminho, meta)
     h = sha(open(caminho, "rb").read())[:12]
-    reg = {"id_midia": "IM-" + h, "arquivo_origem": os.path.basename(caminho), "tema": meta.get("tema"), "finalidade": meta.get("finalidade"),
+    reg = {"id_midia": meta.get("id_midia") or "IM-" + h, "arquivo_origem": os.path.basename(caminho), "tema": meta.get("tema"), "finalidade": meta.get("finalidade"),
            "origem": meta.get("origem"), "fonte_url": meta.get("fonte_url"), "licenca_url": meta.get("licenca_url"), "licenca": meta.get("licenca"), "credito": meta.get("credito"), "ilustrativa": bool(meta.get("ilustrativa", True)),
            "id_conteudo": meta.get("id_conteudo"), "orgao": meta.get("orgao"), "carreira": meta.get("carreira"), "estado": meta.get("estado"), "problemas": problemas, "variantes": {}, "publicada": False,
            "processada_em": datetime.datetime.utcnow().isoformat() + "Z"}
+    for k in CAMPOS_BV:
+        if meta.get(k) is not None: reg[k] = meta[k]
+    if "tipo_imagem" not in reg: reg["tipo_imagem"] = "fotografia_ilustrativa" if meta.get("banco") else "ilustracao_ia" if meta.get("licenca") == "gerada_gratis" else "fotografia_ilustrativa"
     cat = catalogo if catalogo is not None else {}
     if reg["id_midia"] in cat and cat[reg["id_midia"]].get("publicada"):
         reg["duplicada_de"] = reg["id_midia"]; return reg           # dedup: mesmo conteúdo não sobe de novo
@@ -84,7 +98,9 @@ def indice_publico(cat, url=None):
     itens = []
     for r in cat.values():
         if r.get("publicada") and r.get("estado") == "aprovada":
-            itens.append({k: r.get(k) for k in ("id_midia", "tema", "finalidade", "ilustrativa", "licenca", "licenca_url", "credito", "fonte_url", "id_conteudo", "orgao", "carreira")}
+            itens.append({k: r.get(k) for k in ("id_midia", "tema", "finalidade", "ilustrativa", "licenca", "licenca_url", "credito", "fonte_url", "id_conteudo", "orgao", "carreira",
+                                                 "tipo_imagem", "alt", "legenda", "assuntos", "entidades", "palavras_chave", "lote", "id_original", "origem_banco", "fato_real")}
+                         | {"rotulo_tipo": ROTULOS_TIPO.get(r.get("tipo_imagem"))}
                          | {"variantes": {s: (url(v["chave"]) if url else v["url"]) for s, v in r["variantes"].items() if v.get("url")}})
     return {"versao": 1, "gerado_em": datetime.datetime.utcnow().isoformat() + "Z", "itens": sorted(itens, key=lambda x: x["id_midia"])}
 

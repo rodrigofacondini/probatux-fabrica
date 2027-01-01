@@ -1,0 +1,42 @@
+name: banco-visual
+# Importa lotes do Banco Visual Permanente (pasta do Drive) -> valida -> variantes -> R2 (só aprovadas) -> catálogo. Sem chave permanente (WIF). Custo: R$ 0.
+on:
+  workflow_dispatch:
+    inputs:
+      estado: {description: "pendente = só cataloga (não publica); aprovada = publica no R2", type: choice, options: [pendente, aprovada], default: pendente}
+      lote: {description: "Número do lote (01 a 05). Vazio = todos", required: false}
+  schedule: [{cron: "41 */6 * * *"}]   # a cada 6 h: só traz lotes novos; repetir é inofensivo (idempotente)
+permissions: {contents: write, id-token: write}
+concurrency: {group: banco-visual, cancel-in-progress: false}
+jobs:
+  importar:
+    if: ${{ vars.GCP_WIF_PROVIDER != '' && vars.DRIVE_BANCO_VISUAL_ID != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pillow
+      - id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_SERVICE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/drive.readonly
+      - run: python3 -m fabrica.drive_banco_visual
+        env:
+          GOOGLE_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          DRIVE_BANCO_VISUAL_ID: ${{ vars.DRIVE_BANCO_VISUAL_ID }}
+          BV_ESTADO: ${{ inputs.estado || 'pendente' }}
+          BV_LOTE: ${{ inputs.lote }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_PUBLIC_BASE_URL: ${{ vars.R2_PUBLIC_BASE_URL || 'https://midia.probatux.academy' }}
+      - name: Gravar catálogo, estado e relatórios (sem imagens)
+        run: |
+          git config user.name "fabrica-visual"; git config user.email "fabrica-visual@users.noreply.github.com"
+          git add midia/catalogo.json midia/banco-visual/estado.json midia/banco-visual/relatorios && (git diff --cached --quiet || (git commit -m "Banco Visual Permanente: lote importado" && git pull --rebase && git push))
