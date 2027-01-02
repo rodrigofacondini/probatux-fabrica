@@ -80,3 +80,8 @@ jobs:
           python3 -I -c "
           p=open('partes.txt').read().split('\n')
           [print('::notice title=inv-%02d::%s' % (i+19, x)) for i, x in enumerate(p[19:29])]"
+      - name: Anotações 4
+        run: |
+          python3 -I -c "
+          p=open('partes.txt').read().split('\n')
+          [print('::notice title=inv-%02d::%s' % (i+29, x)) for i, x in enumerate(p[29:39])]"
