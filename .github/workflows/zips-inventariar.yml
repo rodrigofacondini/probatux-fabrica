@@ -1,0 +1,35 @@
+name: zips-inventariar
+# Ordem PA-DG-LANCAMENTO-006-A01: inventário somente-leitura dos ZIPs de kit acima de 10 MB (limite do conector do Drive).
+# Sem duplicar pacotes: o ZIP é lido no disco temporário do executor e descartado. Saída: só nomes, tamanhos, CRC e páginas.
+# Exige que a conta de serviço probatux-cms tenha acesso de LEITURA aos arquivos informados (compartilhamento pelo fundador).
+# Repositório público: logs só com contagens; o JSON vai como artefato do run (retenção curta).
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Lista slug:idDoArquivo separada por vírgula"
+        required: true
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  inventariar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pypdf
+      - id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/203955083274/locations/global/workloadIdentityPools/probatux-cms-pool/providers/github
+          service_account: probatux-cms@probatux-academy-cms.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/drive.readonly
+      - name: Inventariar
+        run: python3 scripts/inventariar_drive_zips.py "${{ inputs.ids }}" inventario-zips.json
+        env: { GOOGLE_ACCESS_TOKEN: "${{ steps.auth.outputs.access_token }}" }
+      - uses: actions/upload-artifact@v4
+        with: { name: inventario-zips, path: inventario-zips.json, retention-days: 3 }
