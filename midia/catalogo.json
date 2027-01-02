@@ -2672,7 +2672,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T03:19:17.219791Z",
+  "processada_em": "2027-01-02T05:13:05.546892Z",
   "tipo_imagem": "fotografia_documental",
   "alt": "Vista do MiG-31 com fuselagem alongada.",
   "legenda": "MiG-31 da Força Aérea Russa.",
@@ -2899,7 +2899,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T03:19:19.438932Z",
+  "processada_em": "2027-01-02T05:13:06.033554Z",
   "tipo_imagem": "fotografia_documental",
   "alt": "Caça Eurofighter com asas triangulares.",
   "legenda": "Typhoon F2 da Royal Air Force.",
@@ -4374,7 +4374,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T03:19:45.658260Z",
+  "processada_em": "2027-01-02T05:13:07.673599Z",
   "tipo_imagem": "fotografia_documental",
   "alt": "Helicóptero militar apresentado ao público no museu.",
   "legenda": "Chinook em exposição no museu Volandia.",
@@ -10229,7 +10229,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T03:22:29.464037Z",
+  "processada_em": "2027-01-02T05:13:51.206326Z",
   "tipo_imagem": "origem_indeterminada",
   "alt": "Vista orbital de recifes e lagoas rasas em tons turquesa, cercadas pelas águas escuras do mar.",
   "legenda": "Três recifes da Grande Barreira de Corais próximos às ilhas Whitsunday, fotografados da Estação Espacial Internacional.",
@@ -45983,5 +45983,995 @@
   "licenca_texto": "Public Domain Mark 1.0; reprodução conforme a política do STF: https://www.stf.jus.br/textos/verTexto.asp?servico=reproducaoConteudo",
   "restricoes": "Manter o crédito no formato Fotógrafo/STF. Não alterar o conteúdo da imagem.",
   "classificacao_motivo": "fotografia oficial com autoria, fonte e licença declaradas; autorização da Direção-Geral registrada"
+ },
+ "BV-INS-038": {
+  "id_midia": "BV-INS-038",
+  "arquivo_origem": "BV-INS-038-brasao-pb.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:NOVO_BRAS%C3%83O_PCPB_-_40x50cm-01.png",
+  "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+  "licenca": "cc_by",
+  "credito": "Polícia Civil PB, CC BY",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-INS-038__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-038__noticia_destaque.webp",
+    "bytes": 58374,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-INS-038__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-038__noticia_card.webp",
+    "bytes": 27806,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-INS-038__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-038__noticia_og.webp",
+    "bytes": 53982,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:43.534794Z",
+  "tipo_imagem": "origem_indeterminada",
+  "alt": "Polícia Civil da Paraíba: brasão da Polícia Civil da Paraíba",
+  "legenda": "Polícia Civil da Paraíba: brasão da Polícia Civil da Paraíba",
+  "assuntos": [
+   "Polícia Civil da Paraíba: brasão da Polícia Civil da Paraíba",
+   "brasão institucional"
+  ],
+  "entidades": [
+   "Polícia Civil da Paraíba"
+  ],
+  "palavras_chave": [],
+  "lote": "06",
+  "id_original": "BV-INS-038",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "8efa20296a83f40d5a81d056098744d4a7d5f2525b7d02d9ab4ea40b29facbf7",
+  "dhash": "2b69716969716933080a9c0041f7c97f",
+  "locais": [],
+  "geografia": {},
+  "autor": "Polícia Civil PB",
+  "fonte": "Wikimedia Commons / fonte indicada",
+  "licenca_texto": "CC BY",
+  "restricoes": "Brasão: símbolo oficial do órgão, retrato vertical e sem 16:9; usar só como identificação do órgão, sem sugerir endosso.",
+  "classificacao_motivo": "emblema institucional (não é fotografia): classe a decidir pela Direção-Geral"
+ },
+ "BV-INS-041": {
+  "id_midia": "BV-INS-041",
+  "arquivo_origem": "BV-INS-041-brasao-pi.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:PCEPI.jpg",
+  "licenca_url": null,
+  "licenca": "cc0",
+  "credito": "Polícia Civil do Estado do Piauí - Brazil, CC0",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-INS-041__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-041__noticia_destaque.webp",
+    "bytes": 53196,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-INS-041__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-041__noticia_card.webp",
+    "bytes": 27078,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-INS-041__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-041__noticia_og.webp",
+    "bytes": 49526,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:44.012661Z",
+  "tipo_imagem": "origem_indeterminada",
+  "alt": "Polícia Civil do Piauí: brasão da Polícia Civil do Piauí",
+  "legenda": "Polícia Civil do Piauí: brasão da Polícia Civil do Piauí",
+  "assuntos": [
+   "Polícia Civil do Piauí: brasão da Polícia Civil do Piauí",
+   "brasão institucional"
+  ],
+  "entidades": [
+   "Polícia Civil do Piauí"
+  ],
+  "palavras_chave": [],
+  "lote": "06",
+  "id_original": "BV-INS-041",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "51f617af7114c106661049a9c44a28bbede2dc5451f96c746c708f8a5bdd54f2",
+  "dhash": "f0ecd6e0e8baf8f0ff413cf3dd220880",
+  "locais": [],
+  "geografia": {},
+  "autor": "Polícia Civil do Estado do Piauí - Brazil",
+  "fonte": "Wikimedia Commons / fonte indicada",
+  "licenca_texto": "CC0",
+  "restricoes": "Brasão: símbolo oficial do órgão, retrato vertical e sem 16:9; usar só como identificação do órgão, sem sugerir endosso.",
+  "classificacao_motivo": "emblema institucional (não é fotografia): classe a decidir pela Direção-Geral"
+ },
+ "BV-INS-045": {
+  "id_midia": "BV-INS-045",
+  "arquivo_origem": "BV-INS-045-papiloscopia-ro.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": "https://www.flickr.com/photos/196234942@N05/52304381661",
+  "licenca_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "licenca": "cc0",
+  "credito": "secom.digital.ro, CC0",
+  "ilustrativa": false,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_card": {
+    "arquivo": "BV-INS-045__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-045__noticia_card.webp",
+    "bytes": 95304,
+    "dimensoes": [
+     640,
+     360
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:44.422008Z",
+  "tipo_imagem": "fotografia_documental",
+  "alt": "Polícia Civil de Rondônia: papiloscopia: impressões digitais em tela",
+  "legenda": "Polícia Civil de Rondônia: papiloscopia: impressões digitais em tela",
+  "assuntos": [
+   "Polícia Civil de Rondônia: papiloscopia: impressões digitais em tela"
+  ],
+  "entidades": [
+   "Polícia Civil de Rondônia"
+  ],
+  "palavras_chave": [],
+  "lote": "06",
+  "id_original": "BV-INS-045",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "9b3dd7dac65dc4b27c1d41203185060e9ca84143c77beddbb4c6e97ba71020cd",
+  "dhash": "5b1b1b19392b3f3f030cb20281daffff",
+  "locais": [],
+  "geografia": {},
+  "autor": "secom.digital.ro",
+  "fonte": "Wikimedia Commons / fonte indicada",
+  "licenca_texto": "CC0",
+  "restricoes": "Conferir no contexto de uso.",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-INS-048": {
+  "id_midia": "BV-INS-048",
+  "arquivo_origem": "BV-INS-048-veraneio-sp.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Veraneio_-_Pol%C3%ADcia_Civil_S%C3%A3o_Paulo_(1995).jpg",
+  "licenca_url": null,
+  "licenca": "cc0",
+  "credito": "Ângelo Perosa, CC0",
+  "ilustrativa": false,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-INS-048__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-048__noticia_destaque.webp",
+    "bytes": 106174,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-INS-048__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-048__noticia_card.webp",
+    "bytes": 39594,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-INS-048__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-048__noticia_og.webp",
+    "bytes": 99860,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:44.567494Z",
+  "tipo_imagem": "fotografia_documental",
+  "alt": "Polícia Civil de São Paulo: viatura histórica Chevrolet Veraneio",
+  "legenda": "Polícia Civil de São Paulo: viatura histórica Chevrolet Veraneio",
+  "assuntos": [
+   "Polícia Civil de São Paulo: viatura histórica Chevrolet Veraneio"
+  ],
+  "entidades": [
+   "Polícia Civil de São Paulo"
+  ],
+  "palavras_chave": [],
+  "lote": "06",
+  "id_original": "BV-INS-048",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "a1880d6db70928bbe61f9dcb6aada16c863c55e05e8cb1ccce7f79e097d908f0",
+  "dhash": "75890c3774c9c983f0ff8ffe7c010000",
+  "locais": [],
+  "geografia": {},
+  "autor": "Ângelo Perosa",
+  "fonte": "Wikimedia Commons / fonte indicada",
+  "licenca_texto": "CC0",
+  "restricoes": "Conferir no contexto de uso.",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-INS-049": {
+  "id_midia": "BV-INS-049",
+  "arquivo_origem": "BV-INS-049-brasao-se.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": "https://commons.wikimedia.org/wiki/File:PCESE.png",
+  "licenca_url": null,
+  "licenca": "cc0",
+  "credito": "Polícia Civil do Estado de Sergipe, CC0",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-INS-049__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-049__noticia_destaque.webp",
+    "bytes": 30596,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-INS-049__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-049__noticia_card.webp",
+    "bytes": 14992,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-INS-049__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-049__noticia_og.webp",
+    "bytes": 28210,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:45.201574Z",
+  "tipo_imagem": "origem_indeterminada",
+  "alt": "Polícia Civil de Sergipe: brasão da Polícia Civil de Sergipe",
+  "legenda": "Polícia Civil de Sergipe: brasão da Polícia Civil de Sergipe",
+  "assuntos": [
+   "Polícia Civil de Sergipe: brasão da Polícia Civil de Sergipe",
+   "brasão institucional"
+  ],
+  "entidades": [
+   "Polícia Civil de Sergipe"
+  ],
+  "palavras_chave": [],
+  "lote": "06",
+  "id_original": "BV-INS-049",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "439f82ee7fa01f4dcf01216f46a83148d609d73127e8e1e54993466b3ea2d36b",
+  "dhash": "a08682aab296b286ffc036082204f702",
+  "locais": [],
+  "geografia": {},
+  "autor": "Polícia Civil do Estado de Sergipe",
+  "fonte": "Wikimedia Commons / fonte indicada",
+  "licenca_texto": "CC0",
+  "restricoes": "Brasão: símbolo oficial do órgão, retrato vertical e sem 16:9; usar só como identificação do órgão, sem sugerir endosso.",
+  "classificacao_motivo": "emblema institucional (não é fotografia): classe a decidir pela Direção-Geral"
+ },
+ "BV-INS-050": {
+  "id_midia": "BV-INS-050",
+  "arquivo_origem": "BV-INS-050-viatura-to.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": "https://commons.wikimedia.org/w/index.php?curid=51748126",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "licenca": "cc_by",
+  "credito": "André Gustavo Stumpf from Brasil, CC BY",
+  "ilustrativa": false,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-INS-050__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-050__noticia_destaque.webp",
+    "bytes": 71056,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-INS-050__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-050__noticia_card.webp",
+    "bytes": 32778,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-INS-050__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-050__noticia_og.webp",
+    "bytes": 67192,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:45.506126Z",
+  "tipo_imagem": "fotografia_documental",
+  "alt": "Polícia Civil do Tocantins: viatura da Polícia Civil do Tocantins",
+  "legenda": "Polícia Civil do Tocantins: viatura da Polícia Civil do Tocantins",
+  "assuntos": [
+   "Polícia Civil do Tocantins: viatura da Polícia Civil do Tocantins"
+  ],
+  "entidades": [
+   "Polícia Civil do Tocantins"
+  ],
+  "palavras_chave": [],
+  "lote": "06",
+  "id_original": "BV-INS-050",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "ad0d782acf6b1ecb48b36295db3b39769467dd1b919ec8239ab375ea428a2d19",
+  "dhash": "6c7a97967edc9db2fd411e3f60c0ff3f",
+  "locais": [],
+  "geografia": {},
+  "autor": "André Gustavo Stumpf from Brasil",
+  "fonte": "Wikimedia Commons / fonte indicada",
+  "licenca_texto": "CC BY",
+  "restricoes": "Conferir no contexto de uso.",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-POL-037": {
+  "id_midia": "BV-POL-037",
+  "arquivo_origem": "BV-POL-037-justica-eleitoral-ia.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-POL-037__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-POL-037__noticia_destaque.webp",
+    "bytes": 48890,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-POL-037__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-POL-037__noticia_card.webp",
+    "bytes": 22576,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-POL-037__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-POL-037__noticia_og.webp",
+    "bytes": 47206,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:46.067663Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Seção eleitoral vazia com urna genérica",
+  "legenda": "Seção eleitoral vazia com urna genérica",
+  "assuntos": [
+   "Seção eleitoral vazia com urna genérica"
+  ],
+  "entidades": [],
+  "palavras_chave": [],
+  "lote": "02",
+  "id_original": "BV-POL-037",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "21abca3fe550bf9c9f496a37f264740598931babd7211973af5521204179e028",
+  "dhash": "eccc6f0c4545607686dbe0fcff0503fe",
+  "locais": [],
+  "geografia": {},
+  "licenca_texto": "uso comercial permitido pelos termos do vidIQ; identificar como ilustração de IA",
+  "restricoes": "Imagem ilustrativa; não apresentar como registro documental. Urna estilizada: não usar como prova sobre urnas reais.",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-SOC-018": {
+  "id_midia": "BV-SOC-018",
+  "arquivo_origem": "BV-SOC-018-seguranca-nas-fronteiras-ia.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-018__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-SOC-018__noticia_destaque.webp",
+    "bytes": 163508,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-018__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-SOC-018__noticia_card.webp",
+    "bytes": 48080,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-018__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-SOC-018__noticia_og.webp",
+    "bytes": 155246,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:46.481934Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Estrada de terra até marco de divisa, sem pessoas",
+  "legenda": "Estrada de terra até marco de divisa, sem pessoas",
+  "assuntos": [
+   "Estrada de terra até marco de divisa, sem pessoas"
+  ],
+  "entidades": [],
+  "palavras_chave": [],
+  "lote": "03",
+  "id_original": "BV-SOC-018",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "f1e385e47a222197dd92ac067f080a35c0c2471d9a4bc550d4806f9ee5ae7aed",
+  "dhash": "ffbfbd8d69cd952a40c0ffff20c99d3c",
+  "locais": [],
+  "geografia": {},
+  "licenca_texto": "uso comercial permitido pelos termos do vidIQ; identificar como ilustração de IA",
+  "restricoes": "Imagem ilustrativa; não apresentar como registro documental. Não usar para nomear nem localizar uma fronteira real.",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-SOC-025": {
+  "id_midia": "BV-SOC-025",
+  "arquivo_origem": "BV-SOC-025-igualdade-racial-ia.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-025__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-SOC-025__noticia_destaque.webp",
+    "bytes": 81406,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-025__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-SOC-025__noticia_card.webp",
+    "bytes": 29616,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-025__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-SOC-025__noticia_og.webp",
+    "bytes": 76742,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:47.153857Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mãos de diferentes tons de pele unidas, sem rostos",
+  "legenda": "Mãos de diferentes tons de pele unidas, sem rostos",
+  "assuntos": [
+   "Mãos de diferentes tons de pele unidas, sem rostos"
+  ],
+  "entidades": [],
+  "palavras_chave": [],
+  "lote": "03",
+  "id_original": "BV-SOC-025",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "88846c283d342edf5c9bbf6d570e54c1c7c632364f493ae1046c4e760999364f",
+  "dhash": "f9fb72aeeaa6a46c89db52a0fbfa077c",
+  "locais": [],
+  "geografia": {},
+  "licenca_texto": "uso comercial permitido pelos termos do vidIQ; identificar como ilustração de IA",
+  "restricoes": "Imagem ilustrativa simbólica.",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-SOC-026": {
+  "id_midia": "BV-SOC-026",
+  "arquivo_origem": "BV-SOC-026-igualdade-de-genero-ia.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-026__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-SOC-026__noticia_destaque.webp",
+    "bytes": 43368,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-026__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-SOC-026__noticia_card.webp",
+    "bytes": 17548,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-026__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-SOC-026__noticia_og.webp",
+    "bytes": 42440,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:47.680457Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Balança em equilíbrio com dois símbolos idênticos, sem pessoas",
+  "legenda": "Balança em equilíbrio com dois símbolos idênticos, sem pessoas",
+  "assuntos": [
+   "Balança em equilíbrio com dois símbolos idênticos, sem pessoas"
+  ],
+  "entidades": [],
+  "palavras_chave": [],
+  "lote": "03",
+  "id_original": "BV-SOC-026",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "7db4cd9daad451e618245d94b5f783467131c44f1809945a7ed946dfa9d3bf1c",
+  "dhash": "3030151736c7d622bec1df1b768b1860",
+  "locais": [],
+  "geografia": {},
+  "licenca_texto": "uso comercial permitido pelos termos do vidIQ; identificar como ilustração de IA",
+  "restricoes": "Imagem ilustrativa simbólica.",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-SOC-030": {
+  "id_midia": "BV-SOC-030",
+  "arquivo_origem": "BV-SOC-030-mobilidade-social-ia.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-030__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-SOC-030__noticia_destaque.webp",
+    "bytes": 123286,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-030__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-SOC-030__noticia_card.webp",
+    "bytes": 40004,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-030__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-SOC-030__noticia_og.webp",
+    "bytes": 117554,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:48.065143Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Escada de madeira em muro de tijolos rumo ao amanhecer, sem pessoas",
+  "legenda": "Escada de madeira em muro de tijolos rumo ao amanhecer, sem pessoas",
+  "assuntos": [
+   "Escada de madeira em muro de tijolos rumo ao amanhecer, sem pessoas"
+  ],
+  "entidades": [],
+  "palavras_chave": [],
+  "lote": "03",
+  "id_original": "BV-SOC-030",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "774967bb2454f515ff53452993919c64bf8ca268164e6bf4d25002d268204920",
+  "dhash": "8bcd0f0f071617160000f0ff9fffaf7d",
+  "locais": [],
+  "geografia": {},
+  "licenca_texto": "uso comercial permitido pelos termos do vidIQ; identificar como ilustração de IA",
+  "restricoes": "Imagem ilustrativa simbólica.",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-TUR-027": {
+  "id_midia": "BV-TUR-027",
+  "arquivo_origem": "BV-TUR-027-centro-historico-de-sao-luis.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": "https://commons.wikimedia.org/w/index.php?curid=53522592",
+  "licenca_url": null,
+  "licenca": "cc_by",
+  "credito": "Lyssuel Calvet, CC BY 2.0",
+  "ilustrativa": false,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-TUR-027__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-TUR-027__noticia_destaque.webp",
+    "bytes": 118246,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-TUR-027__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-TUR-027__noticia_card.webp",
+    "bytes": 45694,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-TUR-027__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-TUR-027__noticia_og.webp",
+    "bytes": 111910,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:48.677272Z",
+  "tipo_imagem": "fotografia_documental",
+  "alt": "Centro Histórico de São Luís",
+  "legenda": "Centro Histórico de São Luís",
+  "assuntos": [
+   "Centro Histórico de São Luís"
+  ],
+  "entidades": [],
+  "palavras_chave": [],
+  "lote": "08",
+  "id_original": "BV-TUR-027",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "55f788ddf7e415ddb562b45fc95be7e4745c1beb4748758bee6819d2e9420bbd",
+  "dhash": "4767474969606c64dc382f1f9bcfffe1",
+  "locais": [
+   "Centro Histórico de São Luís"
+  ],
+  "geografia": {},
+  "autor": "Lyssuel Calvet",
+  "fonte": "Wikimedia Commons / fonte indicada",
+  "licenca_texto": "CC BY 2.0",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-TUR-031": {
+  "id_midia": "BV-TUR-031",
+  "arquivo_origem": "BV-TUR-031-ponta-do-seixas.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": "https://commons.wikimedia.org/w/index.php?curid=139370891",
+  "licenca_url": null,
+  "licenca": "cc_by",
+  "credito": "Marinelson Almeida, CC BY 2.0",
+  "ilustrativa": false,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-TUR-031__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-TUR-031__noticia_destaque.webp",
+    "bytes": 176858,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-TUR-031__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-TUR-031__noticia_card.webp",
+    "bytes": 41346,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-TUR-031__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-TUR-031__noticia_og.webp",
+    "bytes": 175630,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:49.330716Z",
+  "tipo_imagem": "fotografia_documental",
+  "alt": "Ponta do Seixas, João Pessoa",
+  "legenda": "Ponta do Seixas, João Pessoa",
+  "assuntos": [
+   "Ponta do Seixas, João Pessoa"
+  ],
+  "entidades": [],
+  "palavras_chave": [],
+  "lote": "08",
+  "id_original": "BV-TUR-031",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "1c380944dc6377e2d110677345f0a5c5260749c9429f703c205a4e454d23b274",
+  "dhash": "7f072f25331b2d4c40fffe6de7963f7f",
+  "locais": [
+   "Ponta do Seixas, João Pessoa"
+  ],
+  "geografia": {},
+  "autor": "Marinelson Almeida",
+  "fonte": "Wikimedia Commons / fonte indicada",
+  "licenca_texto": "CC BY 2.0",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-TUR-035": {
+  "id_midia": "BV-TUR-035",
+  "arquivo_origem": "BV-TUR-035-maragogi.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": "https://www.flickr.com/photos/74624349@N00/380510680",
+  "licenca_url": null,
+  "licenca": "cc_by",
+  "credito": "Tiago Leite, CC BY 2.0",
+  "ilustrativa": false,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_card": {
+    "arquivo": "BV-TUR-035__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-TUR-035__noticia_card.webp",
+    "bytes": 19928,
+    "dimensoes": [
+     640,
+     360
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:50.151139Z",
+  "tipo_imagem": "fotografia_documental",
+  "alt": "Maragogi",
+  "legenda": "Maragogi",
+  "assuntos": [
+   "Maragogi"
+  ],
+  "entidades": [],
+  "palavras_chave": [],
+  "lote": "08",
+  "id_original": "BV-TUR-035",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "81d029e24698a43a67e04c6b95c13d7542f9c3b9246ecee23eca660abd5bb249",
+  "dhash": "7baca5dc4f74f1efd3002f80ff0ce0ff",
+  "locais": [
+   "Maragogi"
+  ],
+  "geografia": {},
+  "autor": "Tiago Leite",
+  "fonte": "Wikimedia Commons / fonte indicada",
+  "licenca_texto": "CC BY 2.0",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-TUR-047": {
+  "id_midia": "BV-TUR-047",
+  "arquivo_origem": "BV-TUR-047-mercado-ver-o-peso.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": "https://www.flickr.com/photos/49503185029@N01/454611567",
+  "licenca_url": null,
+  "licenca": "cc_by",
+  "credito": "marcusrg, CC BY 2.0",
+  "ilustrativa": false,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_card": {
+    "arquivo": "BV-TUR-047__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-TUR-047__noticia_card.webp",
+    "bytes": 19812,
+    "dimensoes": [
+     640,
+     360
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T05:18:50.210952Z",
+  "tipo_imagem": "fotografia_documental",
+  "alt": "Mercado Ver-o-Peso, Belém",
+  "legenda": "Mercado Ver-o-Peso, Belém",
+  "assuntos": [
+   "Mercado Ver-o-Peso, Belém"
+  ],
+  "entidades": [],
+  "palavras_chave": [],
+  "lote": "08",
+  "id_original": "BV-TUR-047",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "368362c71962c57d375262944d0e189b25bfce879e81e52a3bd6128c7524b03d",
+  "dhash": "03001898b0626727ffcfeffb3fc0002e",
+  "locais": [
+   "Mercado Ver-o-Peso, Belém"
+  ],
+  "geografia": {},
+  "autor": "marcusrg",
+  "fonte": "Wikimedia Commons / fonte indicada",
+  "licenca_texto": "CC BY 2.0",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
  }
 }

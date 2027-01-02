@@ -738,7 +738,7 @@
   "tipo_imagem": "fotografia_documental"
  },
  "BV-DEF-006": {
-  "atualizado_em": "2027-01-02T03:19:17.219791Z",
+  "atualizado_em": "2027-01-02T05:13:05.546892Z",
   "dhash": "93c2ca1ac88e274f01678f7ec10024df",
   "estado": "pendente",
   "id_midia": "BV-DEF-006",
@@ -765,7 +765,7 @@
   "tipo_imagem": "fotografia_documental"
  },
  "BV-DEF-009": {
-  "atualizado_em": "2027-01-02T03:19:19.438932Z",
+  "atualizado_em": "2027-01-02T05:13:06.033554Z",
   "dhash": "8493b14607279319085e01c4792c8719",
   "estado": "pendente",
   "id_midia": "BV-DEF-009",
@@ -936,7 +936,7 @@
   "tipo_imagem": "fotografia_documental"
  },
  "BV-DEF-028": {
-  "atualizado_em": "2027-01-02T03:19:45.658260Z",
+  "atualizado_em": "2027-01-02T05:13:07.673599Z",
   "dhash": "7d6da999a49081cb7e7402fbed648388",
   "estado": "pendente",
   "id_midia": "BV-DEF-028",
@@ -1997,6 +1997,15 @@
   "sha256": "ec6eea05fdfca1da47f9905112a29e558267988f83913ccfccf4cd911248bf85",
   "tipo_imagem": "fotografia_documental"
  },
+ "BV-INS-038": {
+  "atualizado_em": "2027-01-02T05:18:43.534794Z",
+  "dhash": "2b69716969716933080a9c0041f7c97f",
+  "estado": "pendente",
+  "id_midia": "BV-INS-038",
+  "lote": "06",
+  "sha256": "8efa20296a83f40d5a81d056098744d4a7d5f2525b7d02d9ab4ea40b29facbf7",
+  "tipo_imagem": "origem_indeterminada"
+ },
  "BV-INS-039": {
   "atualizado_em": "2027-01-02T03:28:49.160977Z",
   "dhash": "f0c383c30b7337a70001000009d866ff",
@@ -2014,6 +2023,15 @@
   "lote": "06",
   "sha256": "1b562634ad784443bda0c85823edc360a680295d6adb0956dfc354db883be7c6",
   "tipo_imagem": "fotografia_documental"
+ },
+ "BV-INS-041": {
+  "atualizado_em": "2027-01-02T05:18:44.012661Z",
+  "dhash": "f0ecd6e0e8baf8f0ff413cf3dd220880",
+  "estado": "pendente",
+  "id_midia": "BV-INS-041",
+  "lote": "06",
+  "sha256": "51f617af7114c106661049a9c44a28bbede2dc5451f96c746c708f8a5bdd54f2",
+  "tipo_imagem": "origem_indeterminada"
  },
  "BV-INS-042": {
   "atualizado_em": "2027-01-02T03:28:52.366114Z",
@@ -2040,6 +2058,42 @@
   "id_midia": "BV-INS-044",
   "lote": "06",
   "sha256": "0c1461aadaa621b78e7af787b3365361a27d961af2f427e5d94d96ad2dd14b73",
+  "tipo_imagem": "fotografia_documental"
+ },
+ "BV-INS-045": {
+  "atualizado_em": "2027-01-02T05:18:44.422008Z",
+  "dhash": "5b1b1b19392b3f3f030cb20281daffff",
+  "estado": "pendente",
+  "id_midia": "BV-INS-045",
+  "lote": "06",
+  "sha256": "9b3dd7dac65dc4b27c1d41203185060e9ca84143c77beddbb4c6e97ba71020cd",
+  "tipo_imagem": "fotografia_documental"
+ },
+ "BV-INS-048": {
+  "atualizado_em": "2027-01-02T05:18:44.567494Z",
+  "dhash": "75890c3774c9c983f0ff8ffe7c010000",
+  "estado": "pendente",
+  "id_midia": "BV-INS-048",
+  "lote": "06",
+  "sha256": "a1880d6db70928bbe61f9dcb6aada16c863c55e05e8cb1ccce7f79e097d908f0",
+  "tipo_imagem": "fotografia_documental"
+ },
+ "BV-INS-049": {
+  "atualizado_em": "2027-01-02T05:18:45.201574Z",
+  "dhash": "a08682aab296b286ffc036082204f702",
+  "estado": "pendente",
+  "id_midia": "BV-INS-049",
+  "lote": "06",
+  "sha256": "439f82ee7fa01f4dcf01216f46a83148d609d73127e8e1e54993466b3ea2d36b",
+  "tipo_imagem": "origem_indeterminada"
+ },
+ "BV-INS-050": {
+  "atualizado_em": "2027-01-02T05:18:45.506126Z",
+  "dhash": "6c7a97967edc9db2fd411e3f60c0ff3f",
+  "estado": "pendente",
+  "id_midia": "BV-INS-050",
+  "lote": "06",
+  "sha256": "ad0d782acf6b1ecb48b36295db3b39769467dd1b919ec8239ab375ea428a2d19",
   "tipo_imagem": "fotografia_documental"
  },
  "BV-INT-001": {
@@ -3266,6 +3320,15 @@
   "sha256": "36e9d9577a0e8e4225a2b9bda64337c0f69fcd3397c75e0b0a0959dce8679247",
   "tipo_imagem": "ilustracao_ia"
  },
+ "BV-POL-037": {
+  "atualizado_em": "2027-01-02T05:18:46.067663Z",
+  "dhash": "eccc6f0c4545607686dbe0fcff0503fe",
+  "estado": "pendente",
+  "id_midia": "BV-POL-037",
+  "lote": "02",
+  "sha256": "21abca3fe550bf9c9f496a37f264740598931babd7211973af5521204179e028",
+  "tipo_imagem": "ilustracao_ia"
+ },
  "BV-POL-038": {
   "atualizado_em": "2027-01-02T03:36:59.373726Z",
   "dhash": "8f5f3bf9d9713d0c879f7e6298c3c138",
@@ -3536,6 +3599,15 @@
   "sha256": "19b3835e0d262e3a3a662dbafe33abe8bd7747fe030ec2b4a1fd2f67f284bd02",
   "tipo_imagem": "ilustracao_ia"
  },
+ "BV-SOC-018": {
+  "atualizado_em": "2027-01-02T05:18:46.481934Z",
+  "dhash": "ffbfbd8d69cd952a40c0ffff20c99d3c",
+  "estado": "pendente",
+  "id_midia": "BV-SOC-018",
+  "lote": "03",
+  "sha256": "f1e385e47a222197dd92ac067f080a35c0c2471d9a4bc550d4806f9ee5ae7aed",
+  "tipo_imagem": "ilustracao_ia"
+ },
  "BV-SOC-019": {
   "atualizado_em": "2027-01-02T03:34:33.053836Z",
   "dhash": "cee475f4a5a1989d9e8d7ff2fc6fe081",
@@ -3590,6 +3662,24 @@
   "sha256": "b2312e05f801bb3345e850d7083478e37c43aebc22a71a3303db54676f6a7efa",
   "tipo_imagem": "ilustracao_ia"
  },
+ "BV-SOC-025": {
+  "atualizado_em": "2027-01-02T05:18:47.153857Z",
+  "dhash": "f9fb72aeeaa6a46c89db52a0fbfa077c",
+  "estado": "pendente",
+  "id_midia": "BV-SOC-025",
+  "lote": "03",
+  "sha256": "88846c283d342edf5c9bbf6d570e54c1c7c632364f493ae1046c4e760999364f",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-026": {
+  "atualizado_em": "2027-01-02T05:18:47.680457Z",
+  "dhash": "3030151736c7d622bec1df1b768b1860",
+  "estado": "pendente",
+  "id_midia": "BV-SOC-026",
+  "lote": "03",
+  "sha256": "7db4cd9daad451e618245d94b5f783467131c44f1809945a7ed946dfa9d3bf1c",
+  "tipo_imagem": "ilustracao_ia"
+ },
  "BV-SOC-027": {
   "atualizado_em": "2027-01-02T03:34:41.924098Z",
   "dhash": "c3a7874a491c58d841eeaf16ce3d7c73",
@@ -3615,6 +3705,15 @@
   "id_midia": "BV-SOC-029",
   "lote": "03",
   "sha256": "36608829f3bba002f2796c5e48fbb7326a0a28c89993fca49d88c7db2962018a",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-030": {
+  "atualizado_em": "2027-01-02T05:18:48.065143Z",
+  "dhash": "8bcd0f0f071617160000f0ff9fffaf7d",
+  "estado": "pendente",
+  "id_midia": "BV-SOC-030",
+  "lote": "03",
+  "sha256": "774967bb2454f515ff53452993919c64bf8ca268164e6bf4d25002d268204920",
   "tipo_imagem": "ilustracao_ia"
  },
  "BV-SOC-031": {
@@ -4257,7 +4356,7 @@
   "tipo_imagem": "ilustracao_ia"
  },
  "BV-TMW-048": {
-  "atualizado_em": "2027-01-02T03:22:29.464037Z",
+  "atualizado_em": "2027-01-02T05:13:51.206326Z",
   "dhash": "b2991d1607122309469001703c166601",
   "estado": "pendente",
   "id_midia": "BV-TMW-048",
@@ -4508,6 +4607,15 @@
   "sha256": "a83e66db1587939adb47dd12578fc5163f9057451f5339c3d0b13e7885f45622",
   "tipo_imagem": "fotografia_documental"
  },
+ "BV-TUR-027": {
+  "atualizado_em": "2027-01-02T05:18:48.677272Z",
+  "dhash": "4767474969606c64dc382f1f9bcfffe1",
+  "estado": "pendente",
+  "id_midia": "BV-TUR-027",
+  "lote": "08",
+  "sha256": "55f788ddf7e415ddb562b45fc95be7e4745c1beb4748758bee6819d2e9420bbd",
+  "tipo_imagem": "fotografia_documental"
+ },
  "BV-TUR-028": {
   "atualizado_em": "2027-01-02T03:25:48.582322Z",
   "dhash": "7f7f7fc7c5e81fc7f8f070fe8f0070bc",
@@ -4535,6 +4643,15 @@
   "sha256": "3978cff8ad2075cc9ec0a24be576f514530c55e838097a579dc97ddd7acab687",
   "tipo_imagem": "fotografia_documental"
  },
+ "BV-TUR-031": {
+  "atualizado_em": "2027-01-02T05:18:49.330716Z",
+  "dhash": "7f072f25331b2d4c40fffe6de7963f7f",
+  "estado": "pendente",
+  "id_midia": "BV-TUR-031",
+  "lote": "08",
+  "sha256": "1c380944dc6377e2d110677345f0a5c5260749c9429f703c205a4e454d23b274",
+  "tipo_imagem": "fotografia_documental"
+ },
  "BV-TUR-032": {
   "atualizado_em": "2027-01-02T03:25:52.079730Z",
   "dhash": "0100000e340a07070d0301fff0f37f9d",
@@ -4560,6 +4677,15 @@
   "id_midia": "BV-TUR-034",
   "lote": "08",
   "sha256": "1badbbd21236e417d02f66939f882f8c706cfd9047e6b42718ebcd433dedec4d",
+  "tipo_imagem": "fotografia_documental"
+ },
+ "BV-TUR-035": {
+  "atualizado_em": "2027-01-02T05:18:50.151139Z",
+  "dhash": "7baca5dc4f74f1efd3002f80ff0ce0ff",
+  "estado": "pendente",
+  "id_midia": "BV-TUR-035",
+  "lote": "08",
+  "sha256": "81d029e24698a43a67e04c6b95c13d7542f9c3b9246ecee23eca660abd5bb249",
   "tipo_imagem": "fotografia_documental"
  },
  "BV-TUR-036": {
@@ -4659,6 +4785,15 @@
   "id_midia": "BV-TUR-046",
   "lote": "08",
   "sha256": "8f5cc68964a813e56146a142de57795a8aeecf968c74c7b963e51060e25d144e",
+  "tipo_imagem": "fotografia_documental"
+ },
+ "BV-TUR-047": {
+  "atualizado_em": "2027-01-02T05:18:50.210952Z",
+  "dhash": "03001898b0626727ffcfeffb3fc0002e",
+  "estado": "pendente",
+  "id_midia": "BV-TUR-047",
+  "lote": "08",
+  "sha256": "368362c71962c57d375262944d0e189b25bfce879e81e52a3bd6128c7524b03d",
   "tipo_imagem": "fotografia_documental"
  },
  "BV-TUR-048": {

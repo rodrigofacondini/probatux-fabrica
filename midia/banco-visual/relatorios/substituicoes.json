@@ -1,0 +1,84 @@
+{
+ "lote": "S",
+ "nome_lote": null,
+ "manifesto": "substituicoes",
+ "linhas": 22,
+ "gerado_em": "2027-01-02T05:18:43.475141Z",
+ "importadas": [
+  "BV-INS-038",
+  "BV-INS-041",
+  "BV-INS-045",
+  "BV-INS-048",
+  "BV-INS-049",
+  "BV-INS-050",
+  "BV-POL-037",
+  "BV-SOC-018",
+  "BV-SOC-025",
+  "BV-SOC-026",
+  "BV-SOC-030",
+  "BV-TUR-027",
+  "BV-TUR-031",
+  "BV-TUR-035",
+  "BV-TUR-047"
+ ],
+ "promovidas": [],
+ "ja_importadas": [],
+ "duplicadas": [],
+ "conflitos": [],
+ "invalidas": [],
+ "integridade": [],
+ "excecoes": [
+  {
+   "id": "BV-INS-038",
+   "tipo_imagem": "origem_indeterminada",
+   "motivo": "classificação editorial indeterminada: emblema institucional (não é fotografia): classe a decidir pela Direção-Geral"
+  },
+  {
+   "id": "BV-INS-041",
+   "tipo_imagem": "origem_indeterminada",
+   "motivo": "classificação editorial indeterminada: emblema institucional (não é fotografia): classe a decidir pela Direção-Geral"
+  },
+  {
+   "id": "BV-INS-049",
+   "tipo_imagem": "origem_indeterminada",
+   "motivo": "classificação editorial indeterminada: emblema institucional (não é fotografia): classe a decidir pela Direção-Geral"
+  }
+ ],
+ "arquivos_sem_manifesto": [],
+ "ausentes": [],
+ "nao_depositadas": [],
+ "versoes_alternativas": [],
+ "reconciliadas_por_hash": [],
+ "sem_substituta": [
+  "BV-INS-025",
+  "BV-INS-026",
+  "BV-INS-030",
+  "BV-INS-031",
+  "BV-INS-032",
+  "BV-INS-046",
+  "BV-INS-047"
+ ],
+ "resumo": {
+  "importadas": 15,
+  "promovidas": 0,
+  "ja_importadas": 0,
+  "duplicadas": 0,
+  "conflitos": 0,
+  "invalidas": 0,
+  "integridade": 0,
+  "excecoes": 3,
+  "arquivos_sem_manifesto": 0,
+  "ausentes": 0,
+  "nao_depositadas": 0,
+  "versoes_alternativas": 0,
+  "reconciliadas_por_hash": 0,
+  "sem_substituta": 7
+ },
+ "armazenamento": {
+  "imagens_no_catalogo": 549,
+  "bytes_variantes": 147410728,
+  "mb_variantes": 147.41,
+  "limite_gratuito_r2_gb": 10,
+  "uso_do_limite_pct": 1.4741
+ }
+}

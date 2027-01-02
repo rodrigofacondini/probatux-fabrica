@@ -1,9 +1,9 @@
 {
  "lotes": 11,
  "imagens_encontradas": 535,
- "importadas_agora": 1,
- "importadas_total": 1,
- "ja_importadas": 0,
+ "importadas_agora": 0,
+ "importadas_total": 517,
+ "ja_importadas": 517,
  "duplicadas": 0,
  "excecoes": 4,
  "integridade": 0,
