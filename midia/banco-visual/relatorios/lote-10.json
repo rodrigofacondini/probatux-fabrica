@@ -3,8 +3,9 @@
  "nome_lote": "Turismo e Patrimônio Mundial",
  "manifesto": "BV-TMW-L10-Manifesto-CP01.json, BV-TMW-L10-Manifesto-CP02.json, BV-TMW-L10-Manifesto-CP03-Hibrido.json, BV-TMW-L10-Manifesto-CP04-Hibrido.json, BV-TMW-L10-Manifesto-CP05-Hibrido.json, BV-TMW-L10-Manifesto-CP06-Hibrido.json",
  "linhas": 50,
- "gerado_em": "2027-01-02T01:22:32.975116Z",
- "importadas": [
+ "gerado_em": "2027-01-02T03:21:11.310160Z",
+ "importadas": [],
+ "promovidas": [
   "BV-TMW-001",
   "BV-TMW-002",
   "BV-TMW-003",
@@ -54,7 +55,6 @@
   "BV-TMW-048",
   "BV-TMW-050"
  ],
- "promovidas": [],
  "ja_importadas": [],
  "duplicadas": [],
  "conflitos": [],
@@ -72,13 +72,17 @@
    "arquivo": "BV-TMW-039-burj-khalifa-ilustracao-ia.png",
    "bytes": 2513942,
    "sha256": "bfe6471e4c57ba77714b2707342739c6830d928692c4177c6b3f48f0f380a052",
-   "candidato_id": "BV-TMW-039"
+   "candidato_id": "BV-TMW-039",
+   "duplicata_de": "BV-TMW-039",
+   "motivo": "mesmo conteúdo de um registro já importado"
   },
   {
    "arquivo": "BV-TMW-049-uluru-ilustracao-ia.png",
    "bytes": 2466926,
    "sha256": "9226bc22833881d0fb8f4cb206dd13cd08607ca58e8f0de7438ca810d2011a48",
-   "candidato_id": "BV-TMW-049"
+   "candidato_id": "BV-TMW-049",
+   "duplicata_de": "BV-TMW-049",
+   "motivo": "mesmo conteúdo de um registro já importado"
   }
  ],
  "ausentes": [],
@@ -2448,10 +2452,59 @@
  ],
  "reconciliadas_por_hash": [],
  "arquivos_na_pasta": 50,
+ "publicadas_no_r2": [
+  "BV-TMW-001",
+  "BV-TMW-002",
+  "BV-TMW-003",
+  "BV-TMW-004",
+  "BV-TMW-005",
+  "BV-TMW-006",
+  "BV-TMW-007",
+  "BV-TMW-008",
+  "BV-TMW-009",
+  "BV-TMW-010",
+  "BV-TMW-011",
+  "BV-TMW-012",
+  "BV-TMW-013",
+  "BV-TMW-014",
+  "BV-TMW-015",
+  "BV-TMW-016",
+  "BV-TMW-017",
+  "BV-TMW-018",
+  "BV-TMW-019",
+  "BV-TMW-020",
+  "BV-TMW-021",
+  "BV-TMW-022",
+  "BV-TMW-023",
+  "BV-TMW-024",
+  "BV-TMW-025",
+  "BV-TMW-026",
+  "BV-TMW-027",
+  "BV-TMW-028",
+  "BV-TMW-029",
+  "BV-TMW-030",
+  "BV-TMW-031",
+  "BV-TMW-032",
+  "BV-TMW-033",
+  "BV-TMW-034",
+  "BV-TMW-035",
+  "BV-TMW-036",
+  "BV-TMW-037",
+  "BV-TMW-038",
+  "BV-TMW-040",
+  "BV-TMW-041",
+  "BV-TMW-042",
+  "BV-TMW-043",
+  "BV-TMW-044",
+  "BV-TMW-045",
+  "BV-TMW-046",
+  "BV-TMW-047",
+  "BV-TMW-050"
+ ],
  "lacunas_de_sequencia": [],
  "resumo": {
-  "importadas": 48,
-  "promovidas": 0,
+  "importadas": 0,
+  "promovidas": 48,
   "ja_importadas": 0,
   "duplicadas": 0,
   "conflitos": 0,
@@ -2463,13 +2516,19 @@
   "nao_depositadas": 2,
   "versoes_alternativas": 50,
   "reconciliadas_por_hash": 0,
+  "publicadas_no_r2": 47,
   "lacunas_de_sequencia": 0
  },
  "armazenamento": {
-  "imagens_no_catalogo": 98,
-  "bytes_variantes": 26215392,
-  "mb_variantes": 26.22,
+  "imagens_no_catalogo": 520,
+  "bytes_variantes": 144273468,
+  "mb_variantes": 144.27,
   "limite_gratuito_r2_gb": 10,
-  "uso_do_limite_pct": 0.2622
+  "uso_do_limite_pct": 1.4427
+ },
+ "inventario_drive": {
+  "arquivos_de_imagem_encontrados": 50,
+  "bytes_originais": 171203236,
+  "divergentes_do_checksum": []
  }
 }
