@@ -3,7 +3,7 @@
  "nome_lote": "Economia, Finanças e Trabalho",
  "manifesto": "BV-ECO-LOTE-01-Manifesto.json",
  "linhas": 50,
- "gerado_em": "2027-01-02T06:33:50.695412Z",
+ "gerado_em": "2027-01-02T07:14:22.777599Z",
  "importadas": [],
  "promovidas": [],
  "ja_importadas": [
@@ -87,11 +87,11 @@
   "lacunas_de_sequencia": 0
  },
  "armazenamento": {
-  "imagens_no_catalogo": 549,
-  "bytes_variantes": 147410728,
-  "mb_variantes": 147.41,
+  "imagens_no_catalogo": 556,
+  "bytes_variantes": 149243500,
+  "mb_variantes": 149.24,
   "limite_gratuito_r2_gb": 10,
-  "uso_do_limite_pct": 1.4741
+  "uso_do_limite_pct": 1.4924
  },
  "inventario_drive": {
   "arquivos_de_imagem_encontrados": 50,

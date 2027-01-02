@@ -8,50 +8,7 @@
  "excecoes": 4,
  "integridade": 0,
  "invalidas": 0,
- "ausentes": [
-  {
-   "id": "BV-INS-025",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-026",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-030",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-031",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-032",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-046",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-047",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  }
- ],
+ "ausentes": [],
  "arquivos_sem_manifesto": 10,
  "bytes_originais_no_drive": 1320452608
 }

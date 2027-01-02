@@ -3,7 +3,7 @@
  "nome_lote": null,
  "manifesto": "candidatas-stf-fachin-fux.json",
  "linhas": 13,
- "gerado_em": "2027-01-02T06:34:00.633208Z",
+ "gerado_em": "2027-01-02T07:14:25.499725Z",
  "importadas": [],
  "promovidas": [],
  "ja_importadas": [
@@ -49,10 +49,10 @@
   "nao_autorizadas": 0
  },
  "armazenamento": {
-  "imagens_no_catalogo": 549,
-  "bytes_variantes": 147410728,
-  "mb_variantes": 147.41,
+  "imagens_no_catalogo": 556,
+  "bytes_variantes": 149243500,
+  "mb_variantes": 149.24,
   "limite_gratuito_r2_gb": 10,
-  "uso_do_limite_pct": 1.4741
+  "uso_do_limite_pct": 1.4924
  }
 }

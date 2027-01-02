@@ -3,7 +3,7 @@
  "nome_lote": "Instituições e Prédios Públicos",
  "manifesto": "BV-INS-Manifesto-IA-R01.json, BV-INS-Manifesto.json",
  "linhas": 50,
- "gerado_em": "2027-01-02T06:29:59.477316Z",
+ "gerado_em": "2027-01-02T07:11:57.290935Z",
  "importadas": [],
  "promovidas": [],
  "ja_importadas": [
@@ -64,50 +64,7 @@
  "integridade": [],
  "excecoes": [],
  "arquivos_sem_manifesto": [],
- "ausentes": [
-  {
-   "id": "BV-INS-025",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-026",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-030",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-031",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-032",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-046",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-047",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  }
- ],
+ "ausentes": [],
  "nao_depositadas": [
   {
    "id": "BV-INS-016",
@@ -1150,18 +1107,18 @@
   "integridade": 0,
   "excecoes": 0,
   "arquivos_sem_manifesto": 0,
-  "ausentes": 7,
+  "ausentes": 0,
   "nao_depositadas": 15,
   "versoes_alternativas": 50,
   "reconciliadas_por_hash": 0,
   "lacunas_de_sequencia": 0
  },
  "armazenamento": {
-  "imagens_no_catalogo": 549,
-  "bytes_variantes": 147410728,
-  "mb_variantes": 147.41,
+  "imagens_no_catalogo": 556,
+  "bytes_variantes": 149243500,
+  "mb_variantes": 149.24,
   "limite_gratuito_r2_gb": 10,
-  "uso_do_limite_pct": 1.4741
+  "uso_do_limite_pct": 1.4924
  },
  "inventario_drive": {
   "arquivos_de_imagem_encontrados": 50,

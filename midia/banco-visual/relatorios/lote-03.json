@@ -3,7 +3,7 @@
  "nome_lote": "Segurança, Sociedade e Educação",
  "manifesto": "BV-SOC-03-Manifesto-Parcial.json, lote-03-identificacao.json",
  "linhas": 55,
- "gerado_em": "2027-01-02T06:32:19.532828Z",
+ "gerado_em": "2027-01-02T07:13:26.418594Z",
  "importadas": [],
  "promovidas": [],
  "ja_importadas": [
@@ -796,11 +796,11 @@
   "lacunas_de_sequencia": 0
  },
  "armazenamento": {
-  "imagens_no_catalogo": 549,
-  "bytes_variantes": 147410728,
-  "mb_variantes": 147.41,
+  "imagens_no_catalogo": 556,
+  "bytes_variantes": 149243500,
+  "mb_variantes": 149.24,
   "limite_gratuito_r2_gb": 10,
-  "uso_do_limite_pct": 1.4741
+  "uso_do_limite_pct": 1.4924
  },
  "inventario_drive": {
   "arquivos_de_imagem_encontrados": 56,

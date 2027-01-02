@@ -3,20 +3,20 @@
  "nome_lote": null,
  "manifesto": "substituicoes",
  "linhas": 22,
- "gerado_em": "2027-01-02T06:34:10.181047Z",
- "importadas": [
+ "gerado_em": "2027-01-02T07:14:26.112728Z",
+ "importadas": [],
+ "promovidas": [],
+ "ja_importadas": [
   "BV-INS-025",
   "BV-INS-026",
   "BV-INS-030",
   "BV-INS-031",
   "BV-INS-032",
-  "BV-INS-046",
-  "BV-INS-047"
- ],
- "promovidas": [
   "BV-INS-038",
   "BV-INS-041",
   "BV-INS-045",
+  "BV-INS-046",
+  "BV-INS-047",
   "BV-INS-048",
   "BV-INS-049",
   "BV-INS-050",
@@ -30,7 +30,6 @@
   "BV-TUR-035",
   "BV-TUR-047"
  ],
- "ja_importadas": [],
  "duplicadas": [],
  "conflitos": [],
  "invalidas": [],
@@ -42,15 +41,10 @@
  "versoes_alternativas": [],
  "reconciliadas_por_hash": [],
  "sem_substituta": [],
- "reclassificadas": [
-  "BV-INS-038",
-  "BV-INS-041",
-  "BV-INS-049"
- ],
  "resumo": {
-  "importadas": 7,
-  "promovidas": 15,
-  "ja_importadas": 0,
+  "importadas": 0,
+  "promovidas": 0,
+  "ja_importadas": 22,
   "duplicadas": 0,
   "conflitos": 0,
   "invalidas": 0,
@@ -61,8 +55,7 @@
   "nao_depositadas": 0,
   "versoes_alternativas": 0,
   "reconciliadas_por_hash": 0,
-  "sem_substituta": 0,
-  "reclassificadas": 3
+  "sem_substituta": 0
  },
  "armazenamento": {
   "imagens_no_catalogo": 556,

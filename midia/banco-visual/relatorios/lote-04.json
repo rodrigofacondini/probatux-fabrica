@@ -3,7 +3,7 @@
  "nome_lote": "Saúde, Ciência e Meio Ambiente",
  "manifesto": "MANIFESTO-BV-AMB-LOTE-04.json",
  "linhas": 50,
- "gerado_em": "2027-01-02T06:31:31.912762Z",
+ "gerado_em": "2027-01-02T07:12:54.137326Z",
  "importadas": [],
  "promovidas": [],
  "ja_importadas": [
@@ -164,11 +164,11 @@
   "lacunas_de_sequencia": 0
  },
  "armazenamento": {
-  "imagens_no_catalogo": 549,
-  "bytes_variantes": 147410728,
-  "mb_variantes": 147.41,
+  "imagens_no_catalogo": 556,
+  "bytes_variantes": 149243500,
+  "mb_variantes": 149.24,
   "limite_gratuito_r2_gb": 10,
-  "uso_do_limite_pct": 1.4741
+  "uso_do_limite_pct": 1.4924
  },
  "inventario_drive": {
   "arquivos_de_imagem_encontrados": 53,
