@@ -9,6 +9,10 @@ on:
       ids:
         description: "Lista slug:idDoArquivo separada por vírgula"
         required: true
+      modo:
+        description: "inventario (padrão) ou simulados (ordem CATALOGO-015: extrai cadernos e gabaritos; saída cifrada)"
+        required: false
+        default: inventario
 permissions:
   contents: read
   id-token: write
@@ -21,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install pypdf
+      - run: sudo apt-get install -y poppler-utils >/dev/null
+        if: ${{ inputs.modo == 'simulados' }}
       - id: auth
         uses: google-github-actions/auth@v2
         with:
@@ -28,10 +34,16 @@ jobs:
           service_account: probatux-cms@probatux-academy-cms.iam.gserviceaccount.com
           token_format: access_token
           access_token_scopes: https://www.googleapis.com/auth/drive.readonly
+      - name: Extrair simulados
+        if: ${{ inputs.modo == 'simulados' }}
+        run: python3 scripts/extrair_simulados.py "${{ inputs.ids }}" inventario-zips.json
+        env: { GOOGLE_ACCESS_TOKEN: "${{ steps.auth.outputs.access_token }}" }
       - name: Inventariar
+        if: ${{ inputs.modo != 'simulados' }}
         run: python3 scripts/inventariar_drive_zips.py "${{ inputs.ids }}" inventario-zips.json
         env: { GOOGLE_ACCESS_TOKEN: "${{ steps.auth.outputs.access_token }}" }
       - name: Resumo (só contagens)
+        if: ${{ inputs.modo != 'simulados' }}
         run: |
           python3 -I - <<'PY'
           import json
