@@ -38,5 +38,18 @@ jobs:
           for s,v in json.load(open('inventario-zips.json')).items():
               print(f"::notice title={s}::lido={v.get('lido')} motivo={v.get('motivo')} arquivos={v.get('arquivos')} paginas={v.get('paginas_pdf')} crc_ok={v.get('crc_ok')} pdf_erro={v.get('pdf_com_erro')} sem_texto={v.get('pdf_sem_texto')} suspeitos={len(v.get('marcadores_suspeitos') or [])}")
           PY
-      - uses: actions/upload-artifact@v4
-        with: { name: inventario-zips, path: inventario-zips.json, retention-days: 3 }
+      - name: Inventário cifrado (só o dono da chave privada lê)
+        run: |
+          # Nomes de arquivos dos kits não vão em claro ao log/artefato público: cifra híbrida (AES-256 + RSA-OAEP).
+          openssl rand -hex 32 > k.txt
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in inventario-zips.json -out inv.enc -pass file:k.txt
+          openssl pkeyutl -encrypt -pubin -inkey scripts/inventario-chave-publica.pem -pkeyopt rsa_padding:oaep -in k.txt -out k.enc
+          python3 -I - <<'PY'
+          import base64, zlib
+          b = base64.b64encode(open('k.enc','rb').read()).decode() + '.' + base64.b64encode(open('inv.enc','rb').read()).decode()
+          partes = [b[i:i+40000] for i in range(0, len(b), 40000)]
+          print(f"::notice title=inv-total::{len(partes)}")
+          for i, p in enumerate(partes):
+              print(f"::notice title=inv-{i:02d}::{p}")
+          PY
+          rm -f k.txt inventario-zips.json inv.enc k.enc
