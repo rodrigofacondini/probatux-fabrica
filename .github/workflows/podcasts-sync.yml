@@ -9,7 +9,7 @@ on:
         description: "Só listar o que é novo, sem publicar (true/false)"
         default: "false"
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "7 * * * *"
 permissions:
   contents: read
   id-token: write
