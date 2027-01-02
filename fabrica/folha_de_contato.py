@@ -17,8 +17,8 @@ def folhas(itens, pasta, saida, por_folha=12, largura=420):
             x, y = (i % cols) * largura, (i // cols) * (altura + rot)
             try: im = Image.open(os.path.join(pasta, it["arquivo"])).convert("RGB"); im.thumbnail((largura - 6, altura)); fo.paste(im, (x + 3, y))
             except Exception: d.text((x + 8, y + 8), "ilegível", fill=(255, 120, 120))
-            d.text((x + 6, y + altura + 4), f"#{k + i + 1}  {(it.get('sha256') or it.get('candidato_id') or '')[:10]}  {it.get('bytes', 0) // 1000} KB", fill=(235, 235, 235))
-        caminho = os.path.join(saida, f"folha-{k // por_folha + 1:02d}.png"); fo.save(caminho); feitas.append(caminho)
+            d.text((x + 6, y + altura + 4), f"#{k + i + 1}  {os.path.basename(it['arquivo'])[-12:-4]}  {it.get('bytes', 0) // 1000} KB" + ("  DUP " + it['duplicata_de'] if it.get('duplicata_de') else ""), fill=(235, 235, 235))
+        caminho = os.path.join(saida, f"folha-{k // por_folha + 1:02d}.jpg"); fo.save(caminho, quality=72); feitas.append(caminho)
     return feitas
 
 
