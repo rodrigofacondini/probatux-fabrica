@@ -297,6 +297,12 @@ def processar_acervo(raiz, saida="midia/banco-visual/saida", estado_padrao="pend
         if os.path.isdir(d) and lote_de(n): lotes[lote_de(n)] = d
     if not lotes and lote_de(os.path.basename(raiz)): lotes[lote_de(os.path.basename(raiz))] = raiz
     rels = []
+    complementos = dict(complementos or {})
+    cdir = "midia/banco-visual/complementos"        # identificação semântica feita por revisão (manifestos complementares: lote-03-*.json, mesmo formato dos manifestos)
+    if os.path.isdir(cdir):
+        for f in sorted(os.listdir(cdir)):
+            n = lote_de(re.sub(r"^lote[-_ ]*", "", f, flags=re.I))
+            if n and f.lower().endswith(".json"): complementos.setdefault(n, []).append(os.path.join(cdir, f))
     for n_lote, pasta in sorted(lotes.items()):
         if so_lote and n_lote != so_lote: continue
         mans = []

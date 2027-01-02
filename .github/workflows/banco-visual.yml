@@ -3,16 +3,17 @@ name: banco-visual
 on:
   workflow_dispatch:
     inputs:
-      estado: {description: "pendente = só cataloga (não publica); aprovada = publica no R2", type: choice, options: [pendente, aprovada], default: pendente}
-      lote: {description: "Número do lote (01 a 05). Vazio = todos", required: false}
-  schedule: [{cron: "41 */6 * * *"}]   # a cada 6 h: só traz lotes novos; repetir é inofensivo (idempotente)
+      modo: {description: "homologacao = importa, cataloga e mede o armazenamento SEM enviar ao R2 | producao = envia ao R2 (exige autorização do fundador e da Direção-Geral)", type: choice, options: [homologacao, producao], default: homologacao}
+      estado: {description: "Estado dos ativos aptos. Vazio = aprovada em homologacao, pendente em producao", required: false}
+      lote: {description: "Número do lote (01 a 99). Vazio = todos", required: false}
+  schedule: [{cron: "41 */6 * * *"}]   # a cada 6 h, SEMPRE em homologação (sem R2): só traz lotes/arquivos novos; repetir é inofensivo (idempotente)
 permissions: {contents: write, id-token: write}
 concurrency: {group: banco-visual, cancel-in-progress: false}
 jobs:
   importar:
     if: ${{ vars.GCP_WIF_PROVIDER != '' && vars.DRIVE_BANCO_VISUAL_ID != '' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,13 +30,21 @@ jobs:
         env:
           GOOGLE_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
           DRIVE_BANCO_VISUAL_ID: ${{ vars.DRIVE_BANCO_VISUAL_ID }}
-          BV_ESTADO: ${{ inputs.estado || 'pendente' }}
+          BV_MODO: ${{ inputs.modo || 'homologacao' }}
+          BV_ESTADO: ${{ inputs.estado }}
           BV_LOTE: ${{ inputs.lote }}
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
           R2_PUBLIC_BASE_URL: ${{ vars.R2_PUBLIC_BASE_URL || 'https://midia.probatux.academy' }}
+      - name: Variantes geradas (evidência de armazenamento; 7 dias)
+        if: ${{ (inputs.modo || 'homologacao') == 'homologacao' }}
+        uses: actions/upload-artifact@v4
+        with: {name: banco-visual-variantes, path: midia/banco-visual/saida, retention-days: 7, if-no-files-found: ignore}
+      - name: Folhas de contato (arquivos sem manifesto; 7 dias)
+        uses: actions/upload-artifact@v4
+        with: {name: banco-visual-folhas, path: midia/banco-visual/folhas, retention-days: 7, if-no-files-found: ignore}
       - name: Gravar catálogo, estado e relatórios (sem imagens)
         run: |
           git config user.name "fabrica-visual"; git config user.email "fabrica-visual@users.noreply.github.com"
