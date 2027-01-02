@@ -1,0 +1,67 @@
+name: kits-pastas-carregar
+# Ordem do fundador (02/01/2027): kits comerciais que estão no Drive como arquivos individuais homologados (sem ZIP). Lê PDFs (somente leitura)
+# e grava cada um UMA vez no bucket PRIVADO probatux-cms-estado, prefixo kits/. Sem ZIP novo, sem duplicar, sem regenerar. Logs: só contagens;
+# inventário (nomes, ids, sha256) cifrado nas anotações. Exige que a conta de serviço probatux-cms tenha leitura das pastas/arquivos.
+on:
+  workflow_dispatch:
+    inputs:
+      alvos:
+        description: "slug:pasta:ID ou slug:arquivo:ID, separados por vírgula"
+        required: true
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  carregar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      R2_ACCOUNT_ID: ${{ secrets.CMS_R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.CMS_R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.CMS_R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET_ESTADO: probatux-cms-estado
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pypdf
+      - id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/203955083274/locations/global/workloadIdentityPools/probatux-cms-pool/providers/github
+          service_account: probatux-cms@probatux-academy-cms.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/drive.readonly
+      - name: Carregar
+        run: python3 scripts/carregar_pastas_r2.py "${{ inputs.alvos }}" inv-pastas.json
+        env: { GOOGLE_ACCESS_TOKEN: "${{ steps.auth.outputs.access_token }}" }
+      - name: Cifrar inventário (só o dono da chave privada lê)
+        run: |
+          # Nomes de arquivos dos kits não vão em claro ao log: cifra híbrida (AES-256 + RSA-OAEP), chave privada fora daqui.
+          openssl rand -hex 32 > k.txt
+          python3 -I -c "import zlib;open('inv.z','wb').write(zlib.compress(open('inv-pastas.json','rb').read(),9))"
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in inv.z -out inv.enc -pass file:k.txt
+          openssl pkeyutl -encrypt -pubin -inkey scripts/inventario-chave-publica.pem -pkeyopt rsa_padding_mode:oaep -in k.txt -out k.enc
+          python3 -I -c "
+          import base64
+          b = base64.b64encode(open('k.enc','rb').read()).decode() + '.' + base64.b64encode(open('inv.enc','rb').read()).decode()
+          p = [b[i:i+3900] for i in range(0, len(b), 3900)]
+          open('partes.txt','w').write('\n'.join(p))
+          print('partes', len(p))"
+          rm -f k.txt inv-pastas.json inv.enc inv.z k.enc
+      - name: Anotações 1
+        run: |
+          python3 -I -c "
+          p=open('partes.txt').read().split('\n')
+          print('::notice title=inv-total::%d' % len(p))
+          [print('::notice title=inv-%02d::%s' % (i, x)) for i, x in enumerate(p[:9])]"
+      - name: Anotações 2
+        run: |
+          python3 -I -c "
+          p=open('partes.txt').read().split('\n')
+          [print('::notice title=inv-%02d::%s' % (i+9, x)) for i, x in enumerate(p[9:19])]"
+      - name: Anotações 3
+        run: |
+          python3 -I -c "
+          p=open('partes.txt').read().split('\n')
+          [print('::notice title=inv-%02d::%s' % (i+19, x)) for i, x in enumerate(p[19:29])]"
