@@ -40976,5 +40976,2595 @@
   "restricoes": "Uso editorial, educacional e institucional ilustrativo. Identificar como imagem gerada por IA quando cabível. Não apresentar como fotografia documental, evidência factual, documento autêntico ou endosso de pessoas e instituições. Não usar detalhes acessórios como dados econômicos reais.",
   "classificacao_motivo": "origem declara imagem gerada por IA/sintética",
   "drive_id": "1JJGSA6NXvK_HsNlkjO8cigqGi_2cUc-a"
+ },
+ "BV-SOC-016": {
+  "id_midia": "BV-SOC-016",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_43_42.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-016__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-016__noticia_destaque.webp",
+    "bytes": 65210,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-016__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-016__noticia_card.webp",
+    "bytes": 28700,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-016__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-016__noticia_og.webp",
+    "bytes": 64040,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:50.030927Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mulher à mesa conversa com menina de laço rosa e outra mulher, em sala com brinquedos.",
+  "legenda": "Profissional de assistência conversa com uma criança acompanhada da responsável. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Proteção à infância",
+   "Proteção social"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "criança",
+   "infância",
+   "acolhimento",
+   "assistência social"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-016",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "8c540df0bed89f15e3e9ee06a56c800e4fd755ad36fc64b19f2e51087dd0d1bb",
+  "dhash": "3353d5d5d6d65b5d7d7a478d84c4f206",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-017": {
+  "id_midia": "BV-SOC-017",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_44_15.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-017__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-017__noticia_destaque.webp",
+    "bytes": 75124,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-017__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-017__noticia_card.webp",
+    "bytes": 31484,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-017__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-017__noticia_og.webp",
+    "bytes": 71900,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:50.614653Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mulher de colete conversa com senhora idosa sentada à mesa, com papéis.",
+  "legenda": "Agente de assistência social atende uma idosa e a orienta sobre documentos. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Proteção aos idosos",
+   "Proteção social"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "idosa",
+   "idoso",
+   "atendimento",
+   "assistência social"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-017",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "19b3835e0d262e3a3a662dbafe33abe8bd7747fe030ec2b4a1fd2f67f284bd02",
+  "dhash": "f6d6b6cc4935a526fdfca6841bd7f9e0",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-019": {
+  "id_midia": "BV-SOC-019",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_44_04.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-019__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-019__noticia_destaque.webp",
+    "bytes": 131014,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-019__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-019__noticia_card.webp",
+    "bytes": 57120,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-019__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-019__noticia_og.webp",
+    "bytes": 122750,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:51.222054Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Quatro pessoas com capacetes e coletes laranja olham um mapa, com cordas e mochila.",
+  "legenda": "Equipe de resgate de capacete e colete laranja planeja a busca sobre um mapa. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Operações de busca e salvamento",
+   "Segurança e emergências"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "busca e salvamento",
+   "resgate",
+   "mapa",
+   "capacete"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-019",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "252ad2d8e4bd49369472815b127e5374d8828e05e54d051f99edc82070b037c5",
+  "dhash": "cee475f4a5a1989d9e8d7ff2fc6fe081",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-020": {
+  "id_midia": "BV-SOC-020",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_42_01.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-020__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-020__noticia_destaque.webp",
+    "bytes": 78096,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-020__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-020__noticia_card.webp",
+    "bytes": 31056,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-020__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-020__noticia_og.webp",
+    "bytes": 74280,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:51.943547Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Dois socorristas de uniforme agachados confortam um homem sentado; ambulância ao fundo.",
+  "legenda": "Paramédicos acolhem um homem ao lado de uma ambulância. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Atendimento a emergências",
+   "Segurança e emergências"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "emergência",
+   "paramédicos",
+   "ambulância",
+   "socorro"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-020",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "e0b8bef7d02647d43c8683f21e6124a3fe89a4c588617c9bfa5cbb14ac39ecda",
+  "dhash": "13157a30343028a782157ef28877718d",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-021": {
+  "id_midia": "BV-SOC-021",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_42_11.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-021__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-021__noticia_destaque.webp",
+    "bytes": 103776,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-021__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-021__noticia_card.webp",
+    "bytes": 44258,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-021__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-021__noticia_og.webp",
+    "bytes": 98774,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:52.555047Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Pessoas ao redor de uma mesa com materiais de arte, entre elas uma em cadeira de rodas.",
+  "legenda": "Grupo diverso, incluindo uma pessoa cadeirante, participa de uma oficina criativa. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Inclusão social",
+   "Sociedade"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "inclusão",
+   "diversidade",
+   "cadeira de rodas",
+   "oficina"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-021",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "d8dace6fc78d507c99ef032d3bf85be2fc7c07345a421d008d5a1025f478684e",
+  "dhash": "3637b7b3662c8c8b18fdfe33c26070ff",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-022": {
+  "id_midia": "BV-SOC-022",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_44_22.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-022__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-022__noticia_destaque.webp",
+    "bytes": 146038,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-022__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-022__noticia_card.webp",
+    "bytes": 54798,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-022__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-022__noticia_og.webp",
+    "bytes": 138716,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:53.229032Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Homem em cadeira de rodas numa calçada com piso tátil amarelo e faixa de pedestres.",
+  "legenda": "Cadeirante atravessa a calçada com rebaixamento e piso tátil. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Acessibilidade urbana",
+   "Sociedade"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "acessibilidade",
+   "cadeirante",
+   "piso tátil",
+   "calçada"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-022",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "ac6b4e9587cc02aff3df45d34ef5bf8793dc697aa6873a389fcaf0e5d4f34c99",
+  "dhash": "9e9ab881999989830c7ef0840ff0f10f",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-023": {
+  "id_midia": "BV-SOC-023",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_43_54.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-023__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-023__noticia_destaque.webp",
+    "bytes": 79924,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-023__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-023__noticia_card.webp",
+    "bytes": 31806,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-023__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-023__noticia_og.webp",
+    "bytes": 75052,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:54.011632Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mulher sorri ao ar livre usando um cordão verde com girassóis.",
+  "legenda": "Mulher usa o cordão de girassóis, símbolo de deficiências ocultas. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Cordão de girassóis",
+   "Sociedade"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "cordão de girassóis",
+   "deficiências ocultas",
+   "identificação",
+   "inclusão"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-023",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "91a9ba102fcc4fd0bd6f1a2a7e519a061e29e987aea12e58e8575724cbc0cfe2",
+  "dhash": "a949caca6be9cccda13904dc7c237a5f",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-024": {
+  "id_midia": "BV-SOC-024",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_43_02.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-024__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-024__noticia_destaque.webp",
+    "bytes": 166008,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-024__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-024__noticia_card.webp",
+    "bytes": 66162,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-024__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-024__noticia_og.webp",
+    "bytes": 155974,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:54.622668Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Grupo sorridente diante de uma barraca de tecidos e artesanato ao ar livre.",
+  "legenda": "Pessoas de origens diversas conversam numa feira de artesanato. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Diversidade cultural",
+   "Sociedade"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "diversidade cultural",
+   "artesanato",
+   "feira",
+   "cultura popular"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-024",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "b2312e05f801bb3345e850d7083478e37c43aebc22a71a3303db54676f6a7efa",
+  "dhash": "935309b0b4b23213a0d67c0205abf7e1",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-027": {
+  "id_midia": "BV-SOC-027",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_43_58.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-027__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-027__noticia_destaque.webp",
+    "bytes": 98710,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-027__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-027__noticia_card.webp",
+    "bytes": 40072,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-027__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-027__noticia_og.webp",
+    "bytes": 93680,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:55.411222Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Casal e uma menina sentados com malas numa plataforma, com ônibus ao fundo.",
+  "legenda": "Família com malas aguarda numa estação rodoviária. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Migração interna",
+   "Sociedade"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "migração",
+   "família",
+   "viagem",
+   "rodoviária"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-027",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "c7dbc3f32d73a10c2fd03f4dbbff9462a4882123e22d662357d113ce99a71df2",
+  "dhash": "c3a7874a491c58d841eeaf16ce3d7c73",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-028": {
+  "id_midia": "BV-SOC-028",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_41_29.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-028__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-028__noticia_destaque.webp",
+    "bytes": 80054,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-028__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-028__noticia_card.webp",
+    "bytes": 35118,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-028__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-028__noticia_og.webp",
+    "bytes": 75844,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:56.081035Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mulher de colete faz anotações enquanto conversa com homem de casaco num banco.",
+  "legenda": "Assistente social conversa com um homem em situação de rua num banco de praça. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "População em situação de rua",
+   "Proteção social"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "situação de rua",
+   "abordagem social",
+   "assistência",
+   "escuta"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-028",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "081b23719aae75cd234d75e5e882431acea006be13ea60dbb7b16f7c223be33d",
+  "dhash": "d69c8c8ccc59eb76e753389d04f8096a",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-029": {
+  "id_midia": "BV-SOC-029",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_42_25.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-029__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-029__noticia_destaque.webp",
+    "bytes": 193620,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-029__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-029__noticia_card.webp",
+    "bytes": 66258,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-029__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-029__noticia_og.webp",
+    "bytes": 181634,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:56.711496Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Rua com casas coloridas, árvores e pessoas caminhando ao pôr do sol.",
+  "legenda": "Moradores caminham num conjunto de casas populares ao entardecer. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Habitação popular",
+   "Sociedade"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "habitação popular",
+   "moradia",
+   "conjunto habitacional",
+   "bairro"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-029",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "36608829f3bba002f2796c5e48fbb7326a0a28c89993fca49d88c7db2962018a",
+  "dhash": "6e2c9753ed879336dc783c57418f9f1e",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-031": {
+  "id_midia": "BV-SOC-031",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_41_46.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-031__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-031__noticia_destaque.webp",
+    "bytes": 83936,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-031__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-031__noticia_card.webp",
+    "bytes": 40024,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-031__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-031__noticia_og.webp",
+    "bytes": 80220,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:57.548153Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mulher sentada no chão com crianças pequenas empilhando blocos coloridos.",
+  "legenda": "Professora brinca com crianças pequenas de blocos de montar. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Educação infantil",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "educação infantil",
+   "creche",
+   "crianças",
+   "brincadeira"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-031",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "f8ff284108121abc6ca654c9ac2761f597777cbcdf3e253c8bf57244dc7e0337",
+  "dhash": "6c4c4cae26e6c2effa7fdd0038ef16c2",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-032": {
+  "id_midia": "BV-SOC-032",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_42_49.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-032__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-032__noticia_destaque.webp",
+    "bytes": 79244,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-032__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-032__noticia_card.webp",
+    "bytes": 33538,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-032__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-032__noticia_og.webp",
+    "bytes": 75430,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:58.178058Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Professora inclinada sobre a mesa com crianças de uniforme escrevendo em cadernos.",
+  "legenda": "Professora acompanha alunos do ensino fundamental em atividade em sala. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Ensino fundamental",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "ensino fundamental",
+   "escola",
+   "professora",
+   "alunos"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-032",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "9bdfc361144a5da11231f0ab28eb7e15b00fa45f462d19db5a7cb7a0696559d8",
+  "dhash": "33333114863e36167cffe7519f4000e3",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-033": {
+  "id_midia": "BV-SOC-033",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_43_31.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-033__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-033__noticia_destaque.webp",
+    "bytes": 72300,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-033__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-033__noticia_card.webp",
+    "bytes": 32848,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-033__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-033__noticia_og.webp",
+    "bytes": 69854,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:58.773268Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Adolescentes de uniforme em volta de uma mesa com microscópio e planta.",
+  "legenda": "Estudantes do ensino médio realizam atividade com um microscópio. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Ensino médio",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "ensino médio",
+   "laboratório",
+   "estudantes",
+   "ciências"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-033",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "24eb5eeb763502877a7f3c279a7df21f075bed3eb06940daccf4067bbf7c5e5f",
+  "dhash": "8b86174fd3f8d2aafbfd200cc3e1d5f0",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-034": {
+  "id_midia": "BV-SOC-034",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_41_51.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-034__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-034__noticia_destaque.webp",
+    "bytes": 104070,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-034__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-034__noticia_card.webp",
+    "bytes": 43592,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-034__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-034__noticia_og.webp",
+    "bytes": 98848,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:26:59.380945Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Quatro jovens sorridentes com notebook e livros numa mesa externa, com prédio ao fundo.",
+  "legenda": "Universitários estudam juntos ao ar livre no campus. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Ensino superior",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "ensino superior",
+   "universidade",
+   "campus",
+   "estudantes"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-034",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "3e3812b2b54cf60a1ced4be5c4d1121882559cfcf69844c4d38764411c669ecb",
+  "dhash": "380fa2adc9a89c7303ffc73c1721b807",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-035": {
+  "id_midia": "BV-SOC-035",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_43_37.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-035__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-035__noticia_destaque.webp",
+    "bytes": 97786,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-035__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-035__noticia_card.webp",
+    "bytes": 41136,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-035__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-035__noticia_og.webp",
+    "bytes": 93070,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:00.043871Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Quatro pessoas de óculos de proteção e macacão montam um circuito elétrico.",
+  "legenda": "Instrutora orienta alunos de curso técnico numa bancada de eletricidade. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Educação profissional",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "educação profissional",
+   "curso técnico",
+   "eletrotécnica",
+   "oficina"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-035",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "58fd9829f050abb49bea9605d8c9d0d9a5fdd4aa863781a21906a54aa69db7ee",
+  "dhash": "3430b99bb99acb2ffffff00f7770800f",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-036": {
+  "id_midia": "BV-SOC-036",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_41_34.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-036__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-036__noticia_destaque.webp",
+    "bytes": 91078,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-036__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-036__noticia_card.webp",
+    "bytes": 38314,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-036__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-036__noticia_og.webp",
+    "bytes": 87186,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:00.708627Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mulher e crianças ao redor de uma mesa com bolas sensoriais e peças de contagem.",
+  "legenda": "Professora trabalha com crianças usando materiais sensoriais e didáticos. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Educação especial",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "educação especial",
+   "material tátil",
+   "inclusão escolar",
+   "atendimento educacional"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-036",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "404acfbd3cbb516c1b00f9c70ad17c708bab3e5a89dbe3dddfc5d80b3308d339",
+  "dhash": "9d2d6caca53363c63ffeef1d8822638f",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-037": {
+  "id_midia": "BV-SOC-037",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_42_21.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-037__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-037__noticia_destaque.webp",
+    "bytes": 62222,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-037__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-037__noticia_card.webp",
+    "bytes": 27640,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-037__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-037__noticia_og.webp",
+    "bytes": 60242,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:01.344596Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mulher e menino escrevendo num caderno, com cartões e livros coloridos.",
+  "legenda": "Professora acompanha uma criança que escreve com cartões de letras à mesa. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Alfabetização",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "alfabetização",
+   "escrita",
+   "cartões de letras",
+   "criança"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-037",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "1fcf45eaa84b9f380a9e459e4cd80dbd74e610c0c2143abcf69567b61896f7eb",
+  "dhash": "e8ce46d2d4a5930f23c91cf250850002",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-038": {
+  "id_midia": "BV-SOC-038",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_41_22.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-038__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-038__noticia_destaque.webp",
+    "bytes": 71348,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-038__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-038__noticia_card.webp",
+    "bytes": 30072,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-038__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-038__noticia_og.webp",
+    "bytes": 69304,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:01.917458Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Professor orienta alunos adultos sorridentes, que escrevem em cadernos.",
+  "legenda": "Adultos estudam numa turma de educação de jovens e adultos com o professor. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Educação de jovens e adultos",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "educação de jovens e adultos",
+   "EJA",
+   "alfabetização de adultos",
+   "sala de aula"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-038",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "d096a32e45bd04baa8ddf4e5f359841257b8217763ab68d96818ee68449b0daf",
+  "dhash": "96961696969e1a61021977e0901ef040",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-039": {
+  "id_midia": "BV-SOC-039",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_43_25.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-039__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-039__noticia_destaque.webp",
+    "bytes": 117714,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-039__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-039__noticia_card.webp",
+    "bytes": 47592,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-039__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-039__noticia_og.webp",
+    "bytes": 111928,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:02.512523Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mulher mostra um livro a um jovem de mochila; pessoas leem às mesas ao fundo.",
+  "legenda": "Leitores de várias idades usam uma biblioteca pública. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Bibliotecas públicas",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "biblioteca pública",
+   "leitura",
+   "livros",
+   "leitores"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-039",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "5b7909a585d6dcd5bfa1f06dd2b228a8dfe479701d36557860311c052716696d",
+  "dhash": "e6ec6d6567cd8db636e6f88b62c30dfc",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-040": {
+  "id_midia": "BV-SOC-040",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_43_19.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-040__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-040__noticia_destaque.webp",
+    "bytes": 82726,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-040__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-040__noticia_card.webp",
+    "bytes": 33888,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-040__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-040__noticia_og.webp",
+    "bytes": 78952,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:03.223754Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mulher em pé fala a um grupo sentado à mesa com cadernos e notebook.",
+  "legenda": "Formadora conduz um encontro de formação com educadores. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Formação de professores",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "formação de professores",
+   "formação continuada",
+   "oficina",
+   "docentes"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-040",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "143aaf63860ba817d785798423cd58251de6813b9e6838a1d29823d371526a6f",
+  "dhash": "6664e5a551731b1b10ffdfa401c3e0fc",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-041": {
+  "id_midia": "BV-SOC-041",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_40_55.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-041__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-041__noticia_destaque.webp",
+    "bytes": 95482,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-041__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-041__noticia_card.webp",
+    "bytes": 41184,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-041__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-041__noticia_og.webp",
+    "bytes": 94084,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:03.838618Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Pessoas sentadas à mesa de biblioteca lendo, escrevendo e usando notebook.",
+  "legenda": "Três candidatos estudam numa biblioteca com livros, caderno e notebook. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Candidatos estudando",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "candidatos",
+   "estudo",
+   "concurso",
+   "biblioteca"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-041",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "5e16fa1707b9bc0d6d3510fd0fce99a38fa62f3dab9354aa3dc547cb763d2905",
+  "dhash": "75d29667666b6b33ed529ff78c18c0e3",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-042": {
+  "id_midia": "BV-SOC-042",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_41_11.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-042__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-042__noticia_destaque.webp",
+    "bytes": 43484,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-042__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-042__noticia_card.webp",
+    "bytes": 19942,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-042__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-042__noticia_og.webp",
+    "bytes": 41630,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:04.501591Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Jovem escreve numa carteira; outros candidatos e uma fiscal em pé ao fundo.",
+  "legenda": "Candidato faz uma prova em sala com outros candidatos e uma fiscal ao fundo. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Realização de prova objetiva",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "prova objetiva",
+   "concurso",
+   "sala de prova",
+   "candidato"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-042",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "06e8f08c70952ed69505d8485e4ef18ea345bdac1fdb44dfae8a38b4616ae476",
+  "dhash": "1acd9dc41074591926efb9df1f0cc011",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-043": {
+  "id_midia": "BV-SOC-043",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_42_42.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-043__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-043__noticia_destaque.webp",
+    "bytes": 53170,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-043__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-043__noticia_card.webp",
+    "bytes": 21936,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-043__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-043__noticia_og.webp",
+    "bytes": 50264,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:05.023456Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mulher escreve à mesa com livros abertos, caneca e planta.",
+  "legenda": "Estudante escreve um texto em caderno ao lado de livros abertos. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Preparação para redação",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "redação",
+   "escrita",
+   "estudo",
+   "livros"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-043",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "dfdc4674e2c2bd831a13999acebe3b804d8a8ac743587da13ecad84311f89d3f",
+  "dhash": "4941d2d2a3620b030c0ffff0a3c0e04f",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-044": {
+  "id_midia": "BV-SOC-044",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_43_13.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-044__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-044__noticia_destaque.webp",
+    "bytes": 66024,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-044__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-044__noticia_card.webp",
+    "bytes": 29720,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-044__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-044__noticia_og.webp",
+    "bytes": 63144,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:05.575772Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Jovem de fone de ouvido escreve num caderno diante de um notebook com professor em vídeo.",
+  "legenda": "Estudante acompanha uma videoaula em casa e faz anotações. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Ensino a distância",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "ensino a distância",
+   "EAD",
+   "videoaula",
+   "fone de ouvido"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-044",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "76f64d4e1c15e9eca7ac6b9d091ded85a6b24eefc7f03c4461fb15ad18d691a5",
+  "dhash": "6e6e6e8ea1d9cbcfd9fbe21c653583c7",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-045": {
+  "id_midia": "BV-SOC-045",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_42_16.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-045__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-045__noticia_destaque.webp",
+    "bytes": 84818,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-045__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-045__noticia_card.webp",
+    "bytes": 36692,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-045__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-045__noticia_og.webp",
+    "bytes": 80730,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:06.152986Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Rapaz de óculos escreve numa tablet, com notebook, cadernos e plantas na mesa.",
+  "legenda": "Estudante usa tablet e notebook para estudar. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Estudos digitais",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "estudos digitais",
+   "tablet",
+   "notebook",
+   "estudo online"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-045",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "62c8ab6fa7a25831981efc121f86691b6a4944c33e7f7cec2ec7b173ccf4b220",
+  "dhash": "e12333e3c617570cddc433ebcf104700",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-046": {
+  "id_midia": "BV-SOC-046",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_42_06.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-046__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-046__noticia_destaque.webp",
+    "bytes": 93748,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-046__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-046__noticia_card.webp",
+    "bytes": 32320,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-046__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-046__noticia_og.webp",
+    "bytes": 88134,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:06.777892Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mão escreve num planner aberto; canetas marca-texto, café e bloco de notas ao redor.",
+  "legenda": "Pessoa preenche uma agenda de estudos sobre a mesa. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Planejamento de estudos",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "planejamento de estudos",
+   "agenda",
+   "cronograma",
+   "organização"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-046",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "8ed53603734c7f8a36855baf0ccd9f5075c84cf4834287d777edf0724cb947f3",
+  "dhash": "53d95241191b191decb982c76d732b7f",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-047": {
+  "id_midia": "BV-SOC-047",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_42_37.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-047__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-047__noticia_destaque.webp",
+    "bytes": 65024,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-047__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-047__noticia_card.webp",
+    "bytes": 27318,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-047__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-047__noticia_og.webp",
+    "bytes": 61760,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:07.437234Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mulher segura dois cartões coloridos; livros, canetas e notas sobre a mesa.",
+  "legenda": "Estudante revisa conteúdos com cartões de memorização. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Revisão de conteúdos",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "revisão",
+   "flashcards",
+   "memorização",
+   "estudo"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-047",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "49046b040e52d5432fa1750b5858267779aaf57e2594d3d8f3e1da8399899a8c",
+  "dhash": "e9e9a898d5b5f073b2cfeaa1df3c0083",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-048": {
+  "id_midia": "BV-SOC-048",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_42_55.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-048__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-048__noticia_destaque.webp",
+    "bytes": 126060,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-048__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-048__noticia_card.webp",
+    "bytes": 51742,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-048__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-048__noticia_og.webp",
+    "bytes": 112518,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:08.006555Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Seis pessoas correndo numa pista vermelha; um avaliador com prancheta à esquerda.",
+  "legenda": "Candidatos correm numa pista de atletismo enquanto um avaliador acompanha. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Teste de aptidão física",
+   "Segurança e emergências"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "aptidão física",
+   "teste físico",
+   "corrida",
+   "pista"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-048",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "828739a526eb00d8fef26e0a7da3fccd3a85642d711e4b69e3837d37b9999ab5",
+  "dhash": "d3e9644d666e7c52d780ff9f03007811",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-049": {
+  "id_midia": "BV-SOC-049",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_41_40.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-049__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-049__noticia_destaque.webp",
+    "bytes": 86188,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-049__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-049__noticia_card.webp",
+    "bytes": 36592,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-049__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-049__noticia_og.webp",
+    "bytes": 83674,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:08.733714Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mulher em pé apresenta diante de um quadro a um grupo sentado em roda.",
+  "legenda": "Instrutora conduz uma capacitação para servidores numa sala. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Formação de servidores",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "formação de servidores",
+   "capacitação",
+   "treinamento",
+   "serviço público"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-049",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "04879316d0a5e9f1dc4661ee5f1fc6e2835b9e6b74dc730ae96d72a74200ba3d",
+  "dhash": "0c442f2b3978d896b8d7ff2efbeff9d9",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-050": {
+  "id_midia": "BV-SOC-050",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_41_17.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-050__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-050__noticia_destaque.webp",
+    "bytes": 83198,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-050__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-050__noticia_card.webp",
+    "bytes": 36020,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-050__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-050__noticia_og.webp",
+    "bytes": 80150,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:09.352135Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Cinco pessoas à mesa com livros e notebook em debate, cercadas de estantes.",
+  "legenda": "Pesquisadores discutem um trabalho numa biblioteca universitária. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Pesquisa acadêmica",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "pesquisa acadêmica",
+   "estudo em grupo",
+   "biblioteca",
+   "universidade"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-050",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "23b648688161fae2a97d73a0131d0fbc10f8e65e74aa7361b1d6b1b416c4b3ca",
+  "dhash": "58182b6265457311ffd93972010cc0d1",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-051": {
+  "id_midia": "BV-SOC-051",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_41_56.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-051__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-051__noticia_destaque.webp",
+    "bytes": 42708,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-051__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-051__noticia_card.webp",
+    "bytes": 19798,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-051__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-051__noticia_og.webp",
+    "bytes": 40470,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:09.961933Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Duas pessoas de camisa escura atendem um jovem de mochila, com tablet e monitor.",
+  "legenda": "Servidores atendem um estudante no balcão de uma secretaria escolar. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Atendimento a estudantes",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "atendimento",
+   "secretaria",
+   "matrícula",
+   "estudante"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-051",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "99a56e856639d0198e27c87614552a13a7d35d5709ded2b4947b1a223b4452c5",
+  "dhash": "739397b4b0b9a9b36df2be3efcf10d13",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-052": {
+  "id_midia": "BV-SOC-052",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_42_32.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-052__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-052__noticia_destaque.webp",
+    "bytes": 76206,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-052__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-052__noticia_card.webp",
+    "bytes": 34008,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-052__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-052__noticia_og.webp",
+    "bytes": 72474,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:10.484810Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mulher de óculos de proteção mostra uma peça a um homem de macacão; notebook à frente.",
+  "legenda": "Instrutora ensina um aprendiz em laboratório industrial. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Treinamento técnico supervisionado",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "treinamento técnico",
+   "mentoria",
+   "indústria",
+   "laboratório"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-052",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "916d9bc87b2d258bc145692251930df367d4c54970f4cb77f70ab5b150354e0b",
+  "dhash": "569692d3b5d5ce5a7ffc3efeb3052cd2",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-053": {
+  "id_midia": "BV-SOC-053",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_43_08.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-053__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-053__noticia_destaque.webp",
+    "bytes": 64480,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-053__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-053__noticia_card.webp",
+    "bytes": 27730,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-053__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-053__noticia_og.webp",
+    "bytes": 60494,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:11.106023Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Mulher de cabelo cacheado escreve num caderno com notebook e caneca à frente.",
+  "legenda": "Estudante faz anotações diante do notebook numa sala de estudo. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Estudo individual com notebook",
+   "Educação"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "estudo individual",
+   "notebook",
+   "anotações",
+   "biblioteca"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-053",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "f08f030ee370077350cc84fc3945b21fe1d91c18d479216788f7ddc083c3dac5",
+  "dhash": "b5b535a78e69529891e4f1f78cff4620",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
+ },
+ "BV-SOC-054": {
+  "id_midia": "BV-SOC-054",
+  "arquivo_origem": "Imagem ChatGPT 1_01_2027, 21_44_09.png",
+  "tema": "seguranca-sociedade-educacao",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "aprovada",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-SOC-054__noticia_destaque.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-054__noticia_destaque.webp",
+    "bytes": 64484,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-SOC-054__noticia_card.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-054__noticia_card.webp",
+    "bytes": 29904,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-SOC-054__noticia_og.webp",
+    "chave": "m/portal/seguranca-sociedade-educacao/BV-SOC-054__noticia_og.webp",
+    "bytes": 62100,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T02:27:11.685724Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Cinco pessoas de idades variadas conversam à mesa com notebooks e canecas.",
+  "legenda": "Equipe discute um projeto em volta de notebooks. (Imagem ilustrativa gerada por IA.)",
+  "assuntos": [
+   "Trabalho colaborativo em equipe",
+   "Sociedade"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "palavras_chave": [
+   "trabalho em equipe",
+   "reunião",
+   "colaboração",
+   "escritório"
+  ],
+  "lote": "03",
+  "id_original": "BV-SOC-054",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "bec994ee3c4658c54a8801a63449d85df2d713678c60204efa874f1cbd3f5bbe",
+  "dhash": "92222623b3e37314fbf30e6c378bc6f1",
+  "locais": [],
+  "geografia": {},
+  "restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+  "classificacao_motivo": "origem declara imagem gerada por IA/sintética"
  }
 }

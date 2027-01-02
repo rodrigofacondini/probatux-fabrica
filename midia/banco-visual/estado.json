@@ -3518,6 +3518,321 @@
   "sha256": "8e0154ac2fd7b55bbea04ea3a2d12f743832dcf9856b276e849b3c7b072e99f3",
   "tipo_imagem": "ilustracao_ia"
  },
+ "BV-SOC-016": {
+  "atualizado_em": "2027-01-02T02:26:50.030927Z",
+  "dhash": "3353d5d5d6d65b5d7d7a478d84c4f206",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-016",
+  "lote": "03",
+  "sha256": "8c540df0bed89f15e3e9ee06a56c800e4fd755ad36fc64b19f2e51087dd0d1bb",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-017": {
+  "atualizado_em": "2027-01-02T02:26:50.614653Z",
+  "dhash": "f6d6b6cc4935a526fdfca6841bd7f9e0",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-017",
+  "lote": "03",
+  "sha256": "19b3835e0d262e3a3a662dbafe33abe8bd7747fe030ec2b4a1fd2f67f284bd02",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-019": {
+  "atualizado_em": "2027-01-02T02:26:51.222054Z",
+  "dhash": "cee475f4a5a1989d9e8d7ff2fc6fe081",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-019",
+  "lote": "03",
+  "sha256": "252ad2d8e4bd49369472815b127e5374d8828e05e54d051f99edc82070b037c5",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-020": {
+  "atualizado_em": "2027-01-02T02:26:51.943547Z",
+  "dhash": "13157a30343028a782157ef28877718d",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-020",
+  "lote": "03",
+  "sha256": "e0b8bef7d02647d43c8683f21e6124a3fe89a4c588617c9bfa5cbb14ac39ecda",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-021": {
+  "atualizado_em": "2027-01-02T02:26:52.555047Z",
+  "dhash": "3637b7b3662c8c8b18fdfe33c26070ff",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-021",
+  "lote": "03",
+  "sha256": "d8dace6fc78d507c99ef032d3bf85be2fc7c07345a421d008d5a1025f478684e",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-022": {
+  "atualizado_em": "2027-01-02T02:26:53.229032Z",
+  "dhash": "9e9ab881999989830c7ef0840ff0f10f",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-022",
+  "lote": "03",
+  "sha256": "ac6b4e9587cc02aff3df45d34ef5bf8793dc697aa6873a389fcaf0e5d4f34c99",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-023": {
+  "atualizado_em": "2027-01-02T02:26:54.011632Z",
+  "dhash": "a949caca6be9cccda13904dc7c237a5f",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-023",
+  "lote": "03",
+  "sha256": "91a9ba102fcc4fd0bd6f1a2a7e519a061e29e987aea12e58e8575724cbc0cfe2",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-024": {
+  "atualizado_em": "2027-01-02T02:26:54.622668Z",
+  "dhash": "935309b0b4b23213a0d67c0205abf7e1",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-024",
+  "lote": "03",
+  "sha256": "b2312e05f801bb3345e850d7083478e37c43aebc22a71a3303db54676f6a7efa",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-027": {
+  "atualizado_em": "2027-01-02T02:26:55.411222Z",
+  "dhash": "c3a7874a491c58d841eeaf16ce3d7c73",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-027",
+  "lote": "03",
+  "sha256": "c7dbc3f32d73a10c2fd03f4dbbff9462a4882123e22d662357d113ce99a71df2",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-028": {
+  "atualizado_em": "2027-01-02T02:26:56.081035Z",
+  "dhash": "d69c8c8ccc59eb76e753389d04f8096a",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-028",
+  "lote": "03",
+  "sha256": "081b23719aae75cd234d75e5e882431acea006be13ea60dbb7b16f7c223be33d",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-029": {
+  "atualizado_em": "2027-01-02T02:26:56.711496Z",
+  "dhash": "6e2c9753ed879336dc783c57418f9f1e",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-029",
+  "lote": "03",
+  "sha256": "36608829f3bba002f2796c5e48fbb7326a0a28c89993fca49d88c7db2962018a",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-031": {
+  "atualizado_em": "2027-01-02T02:26:57.548153Z",
+  "dhash": "6c4c4cae26e6c2effa7fdd0038ef16c2",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-031",
+  "lote": "03",
+  "sha256": "f8ff284108121abc6ca654c9ac2761f597777cbcdf3e253c8bf57244dc7e0337",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-032": {
+  "atualizado_em": "2027-01-02T02:26:58.178058Z",
+  "dhash": "33333114863e36167cffe7519f4000e3",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-032",
+  "lote": "03",
+  "sha256": "9bdfc361144a5da11231f0ab28eb7e15b00fa45f462d19db5a7cb7a0696559d8",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-033": {
+  "atualizado_em": "2027-01-02T02:26:58.773268Z",
+  "dhash": "8b86174fd3f8d2aafbfd200cc3e1d5f0",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-033",
+  "lote": "03",
+  "sha256": "24eb5eeb763502877a7f3c279a7df21f075bed3eb06940daccf4067bbf7c5e5f",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-034": {
+  "atualizado_em": "2027-01-02T02:26:59.380945Z",
+  "dhash": "380fa2adc9a89c7303ffc73c1721b807",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-034",
+  "lote": "03",
+  "sha256": "3e3812b2b54cf60a1ced4be5c4d1121882559cfcf69844c4d38764411c669ecb",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-035": {
+  "atualizado_em": "2027-01-02T02:27:00.043871Z",
+  "dhash": "3430b99bb99acb2ffffff00f7770800f",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-035",
+  "lote": "03",
+  "sha256": "58fd9829f050abb49bea9605d8c9d0d9a5fdd4aa863781a21906a54aa69db7ee",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-036": {
+  "atualizado_em": "2027-01-02T02:27:00.708627Z",
+  "dhash": "9d2d6caca53363c63ffeef1d8822638f",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-036",
+  "lote": "03",
+  "sha256": "404acfbd3cbb516c1b00f9c70ad17c708bab3e5a89dbe3dddfc5d80b3308d339",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-037": {
+  "atualizado_em": "2027-01-02T02:27:01.344596Z",
+  "dhash": "e8ce46d2d4a5930f23c91cf250850002",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-037",
+  "lote": "03",
+  "sha256": "1fcf45eaa84b9f380a9e459e4cd80dbd74e610c0c2143abcf69567b61896f7eb",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-038": {
+  "atualizado_em": "2027-01-02T02:27:01.917458Z",
+  "dhash": "96961696969e1a61021977e0901ef040",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-038",
+  "lote": "03",
+  "sha256": "d096a32e45bd04baa8ddf4e5f359841257b8217763ab68d96818ee68449b0daf",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-039": {
+  "atualizado_em": "2027-01-02T02:27:02.512523Z",
+  "dhash": "e6ec6d6567cd8db636e6f88b62c30dfc",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-039",
+  "lote": "03",
+  "sha256": "5b7909a585d6dcd5bfa1f06dd2b228a8dfe479701d36557860311c052716696d",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-040": {
+  "atualizado_em": "2027-01-02T02:27:03.223754Z",
+  "dhash": "6664e5a551731b1b10ffdfa401c3e0fc",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-040",
+  "lote": "03",
+  "sha256": "143aaf63860ba817d785798423cd58251de6813b9e6838a1d29823d371526a6f",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-041": {
+  "atualizado_em": "2027-01-02T02:27:03.838618Z",
+  "dhash": "75d29667666b6b33ed529ff78c18c0e3",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-041",
+  "lote": "03",
+  "sha256": "5e16fa1707b9bc0d6d3510fd0fce99a38fa62f3dab9354aa3dc547cb763d2905",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-042": {
+  "atualizado_em": "2027-01-02T02:27:04.501591Z",
+  "dhash": "1acd9dc41074591926efb9df1f0cc011",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-042",
+  "lote": "03",
+  "sha256": "06e8f08c70952ed69505d8485e4ef18ea345bdac1fdb44dfae8a38b4616ae476",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-043": {
+  "atualizado_em": "2027-01-02T02:27:05.023456Z",
+  "dhash": "4941d2d2a3620b030c0ffff0a3c0e04f",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-043",
+  "lote": "03",
+  "sha256": "dfdc4674e2c2bd831a13999acebe3b804d8a8ac743587da13ecad84311f89d3f",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-044": {
+  "atualizado_em": "2027-01-02T02:27:05.575772Z",
+  "dhash": "6e6e6e8ea1d9cbcfd9fbe21c653583c7",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-044",
+  "lote": "03",
+  "sha256": "76f64d4e1c15e9eca7ac6b9d091ded85a6b24eefc7f03c4461fb15ad18d691a5",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-045": {
+  "atualizado_em": "2027-01-02T02:27:06.152986Z",
+  "dhash": "e12333e3c617570cddc433ebcf104700",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-045",
+  "lote": "03",
+  "sha256": "62c8ab6fa7a25831981efc121f86691b6a4944c33e7f7cec2ec7b173ccf4b220",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-046": {
+  "atualizado_em": "2027-01-02T02:27:06.777892Z",
+  "dhash": "53d95241191b191decb982c76d732b7f",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-046",
+  "lote": "03",
+  "sha256": "8ed53603734c7f8a36855baf0ccd9f5075c84cf4834287d777edf0724cb947f3",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-047": {
+  "atualizado_em": "2027-01-02T02:27:07.437234Z",
+  "dhash": "e9e9a898d5b5f073b2cfeaa1df3c0083",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-047",
+  "lote": "03",
+  "sha256": "49046b040e52d5432fa1750b5858267779aaf57e2594d3d8f3e1da8399899a8c",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-048": {
+  "atualizado_em": "2027-01-02T02:27:08.006555Z",
+  "dhash": "d3e9644d666e7c52d780ff9f03007811",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-048",
+  "lote": "03",
+  "sha256": "828739a526eb00d8fef26e0a7da3fccd3a85642d711e4b69e3837d37b9999ab5",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-049": {
+  "atualizado_em": "2027-01-02T02:27:08.733714Z",
+  "dhash": "0c442f2b3978d896b8d7ff2efbeff9d9",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-049",
+  "lote": "03",
+  "sha256": "04879316d0a5e9f1dc4661ee5f1fc6e2835b9e6b74dc730ae96d72a74200ba3d",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-050": {
+  "atualizado_em": "2027-01-02T02:27:09.352135Z",
+  "dhash": "58182b6265457311ffd93972010cc0d1",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-050",
+  "lote": "03",
+  "sha256": "23b648688161fae2a97d73a0131d0fbc10f8e65e74aa7361b1d6b1b416c4b3ca",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-051": {
+  "atualizado_em": "2027-01-02T02:27:09.961933Z",
+  "dhash": "739397b4b0b9a9b36df2be3efcf10d13",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-051",
+  "lote": "03",
+  "sha256": "99a56e856639d0198e27c87614552a13a7d35d5709ded2b4947b1a223b4452c5",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-052": {
+  "atualizado_em": "2027-01-02T02:27:10.484810Z",
+  "dhash": "569692d3b5d5ce5a7ffc3efeb3052cd2",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-052",
+  "lote": "03",
+  "sha256": "916d9bc87b2d258bc145692251930df367d4c54970f4cb77f70ab5b150354e0b",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-053": {
+  "atualizado_em": "2027-01-02T02:27:11.106023Z",
+  "dhash": "b5b535a78e69529891e4f1f78cff4620",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-053",
+  "lote": "03",
+  "sha256": "f08f030ee370077350cc84fc3945b21fe1d91c18d479216788f7ddc083c3dac5",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-SOC-054": {
+  "atualizado_em": "2027-01-02T02:27:11.685724Z",
+  "dhash": "92222623b3e37314fbf30e6c378bc6f1",
+  "estado": "aprovada",
+  "id_midia": "BV-SOC-054",
+  "lote": "03",
+  "sha256": "bec994ee3c4658c54a8801a63449d85df2d713678c60204efa874f1cbd3f5bbe",
+  "tipo_imagem": "ilustracao_ia"
+ },
  "BV-TMW-001": {
   "atualizado_em": "2027-01-02T01:22:33.076979Z",
   "dhash": "513010915233178c08000008c8ff3700",

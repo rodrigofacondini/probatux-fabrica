@@ -1,8 +1,8 @@
 {
  "lotes": 11,
  "imagens_encontradas": 535,
- "importadas_agora": 470,
- "importadas_total": 485,
+ "importadas_agora": 505,
+ "importadas_total": 520,
  "ja_importadas": 15,
  "duplicadas": 0,
  "excecoes": 4,
@@ -94,6 +94,6 @@
    "manifesto": "BV-INS-Manifesto.json"
   }
  ],
- "arquivos_sem_manifesto": 46,
+ "arquivos_sem_manifesto": 11,
  "bytes_originais_no_drive": 124030498
 }

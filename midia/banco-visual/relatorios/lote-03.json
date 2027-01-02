@@ -1,10 +1,46 @@
 {
  "lote": "03",
  "nome_lote": "Segurança, Sociedade e Educação",
- "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
- "linhas": 50,
- "gerado_em": "2027-01-02T02:12:47.417835Z",
- "importadas": [],
+ "manifesto": "BV-SOC-03-Manifesto-Parcial.json, lote-03-identificacao.json",
+ "linhas": 54,
+ "gerado_em": "2027-01-02T02:26:49.141792Z",
+ "importadas": [
+  "BV-SOC-016",
+  "BV-SOC-017",
+  "BV-SOC-019",
+  "BV-SOC-020",
+  "BV-SOC-021",
+  "BV-SOC-022",
+  "BV-SOC-023",
+  "BV-SOC-024",
+  "BV-SOC-027",
+  "BV-SOC-028",
+  "BV-SOC-029",
+  "BV-SOC-031",
+  "BV-SOC-032",
+  "BV-SOC-033",
+  "BV-SOC-034",
+  "BV-SOC-035",
+  "BV-SOC-036",
+  "BV-SOC-037",
+  "BV-SOC-038",
+  "BV-SOC-039",
+  "BV-SOC-040",
+  "BV-SOC-041",
+  "BV-SOC-042",
+  "BV-SOC-043",
+  "BV-SOC-044",
+  "BV-SOC-045",
+  "BV-SOC-046",
+  "BV-SOC-047",
+  "BV-SOC-048",
+  "BV-SOC-049",
+  "BV-SOC-050",
+  "BV-SOC-051",
+  "BV-SOC-052",
+  "BV-SOC-053",
+  "BV-SOC-054"
+ ],
  "promovidas": [],
  "ja_importadas": [
   "BV-SOC-001",
@@ -30,220 +66,12 @@
  "excecoes": [],
  "arquivos_sem_manifesto": [
   {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_40_55.png",
-   "bytes": 2377943,
-   "sha256": "5e16fa1707b9bc0d6d3510fd0fce99a38fa62f3dab9354aa3dc547cb763d2905",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_11.png",
-   "bytes": 1941776,
-   "sha256": "06e8f08c70952ed69505d8485e4ef18ea345bdac1fdb44dfae8a38b4616ae476",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_17.png",
-   "bytes": 2278239,
-   "sha256": "23b648688161fae2a97d73a0131d0fbc10f8e65e74aa7361b1d6b1b416c4b3ca",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_22.png",
-   "bytes": 2256555,
-   "sha256": "d096a32e45bd04baa8ddf4e5f359841257b8217763ab68d96818ee68449b0daf",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_29.png",
-   "bytes": 2399561,
-   "sha256": "081b23719aae75cd234d75e5e882431acea006be13ea60dbb7b16f7c223be33d",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_34.png",
-   "bytes": 2374139,
-   "sha256": "404acfbd3cbb516c1b00f9c70ad17c708bab3e5a89dbe3dddfc5d80b3308d339",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_40.png",
-   "bytes": 2202124,
-   "sha256": "04879316d0a5e9f1dc4661ee5f1fc6e2835b9e6b74dc730ae96d72a74200ba3d",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_46.png",
-   "bytes": 2204404,
-   "sha256": "f8ff284108121abc6ca654c9ac2761f597777cbcdf3e253c8bf57244dc7e0337",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_51.png",
-   "bytes": 2458581,
-   "sha256": "3e3812b2b54cf60a1ced4be5c4d1121882559cfcf69844c4d38764411c669ecb",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_56.png",
-   "bytes": 1913203,
-   "sha256": "99a56e856639d0198e27c87614552a13a7d35d5709ded2b4947b1a223b4452c5",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_01.png",
-   "bytes": 2338713,
-   "sha256": "e0b8bef7d02647d43c8683f21e6124a3fe89a4c588617c9bfa5cbb14ac39ecda",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_06.png",
-   "bytes": 2469224,
-   "sha256": "8ed53603734c7f8a36855baf0ccd9f5075c84cf4834287d777edf0724cb947f3",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_11.png",
-   "bytes": 2451858,
-   "sha256": "d8dace6fc78d507c99ef032d3bf85be2fc7c07345a421d008d5a1025f478684e",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_16.png",
-   "bytes": 2284907,
-   "sha256": "62c8ab6fa7a25831981efc121f86691b6a4944c33e7f7cec2ec7b173ccf4b220",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_21.png",
-   "bytes": 2122262,
-   "sha256": "1fcf45eaa84b9f380a9e459e4cd80dbd74e610c0c2143abcf69567b61896f7eb",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_25.png",
-   "bytes": 3031834,
-   "sha256": "36608829f3bba002f2796c5e48fbb7326a0a28c89993fca49d88c7db2962018a",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_32.png",
-   "bytes": 2301010,
-   "sha256": "916d9bc87b2d258bc145692251930df367d4c54970f4cb77f70ab5b150354e0b",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_37.png",
-   "bytes": 2069964,
-   "sha256": "49046b040e52d5432fa1750b5858267779aaf57e2594d3d8f3e1da8399899a8c",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_42.png",
-   "bytes": 2035818,
-   "sha256": "dfdc4674e2c2bd831a13999acebe3b804d8a8ac743587da13ecad84311f89d3f",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_49.png",
-   "bytes": 2300664,
-   "sha256": "9bdfc361144a5da11231f0ab28eb7e15b00fa45f462d19db5a7cb7a0696559d8",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_55.png",
-   "bytes": 2634252,
-   "sha256": "828739a526eb00d8fef26e0a7da3fccd3a85642d711e4b69e3837d37b9999ab5",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_02.png",
-   "bytes": 2883776,
-   "sha256": "b2312e05f801bb3345e850d7083478e37c43aebc22a71a3303db54676f6a7efa",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_08.png",
-   "bytes": 2138482,
-   "sha256": "f08f030ee370077350cc84fc3945b21fe1d91c18d479216788f7ddc083c3dac5",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_13.png",
-   "bytes": 2052421,
-   "sha256": "76f64d4e1c15e9eca7ac6b9d091ded85a6b24eefc7f03c4461fb15ad18d691a5",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_19.png",
-   "bytes": 2381950,
-   "sha256": "143aaf63860ba817d785798423cd58251de6813b9e6838a1d29823d371526a6f",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_25.png",
-   "bytes": 2429576,
-   "sha256": "5b7909a585d6dcd5bfa1f06dd2b228a8dfe479701d36557860311c052716696d",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_31.png",
-   "bytes": 2197972,
-   "sha256": "24eb5eeb763502877a7f3c279a7df21f075bed3eb06940daccf4067bbf7c5e5f",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_37.png",
-   "bytes": 2411108,
-   "sha256": "58fd9829f050abb49bea9605d8c9d0d9a5fdd4aa863781a21906a54aa69db7ee",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_42.png",
-   "bytes": 2097830,
-   "sha256": "8c540df0bed89f15e3e9ee06a56c800e4fd755ad36fc64b19f2e51087dd0d1bb",
-   "candidato_id": null
-  },
-  {
    "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_48.png",
    "bytes": 2097830,
    "sha256": "8c540df0bed89f15e3e9ee06a56c800e4fd755ad36fc64b19f2e51087dd0d1bb",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_54.png",
-   "bytes": 2391520,
-   "sha256": "91a9ba102fcc4fd0bd6f1a2a7e519a061e29e987aea12e58e8575724cbc0cfe2",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_58.png",
-   "bytes": 2425654,
-   "sha256": "c7dbc3f32d73a10c2fd03f4dbbff9462a4882123e22d662357d113ce99a71df2",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_44_04.png",
-   "bytes": 2566390,
-   "sha256": "252ad2d8e4bd49369472815b127e5374d8828e05e54d051f99edc82070b037c5",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_44_09.png",
-   "bytes": 2064331,
-   "sha256": "bec994ee3c4658c54a8801a63449d85df2d713678c60204efa874f1cbd3f5bbe",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_44_15.png",
-   "bytes": 2411442,
-   "sha256": "19b3835e0d262e3a3a662dbafe33abe8bd7747fe030ec2b4a1fd2f67f284bd02",
-   "candidato_id": null
-  },
-  {
-   "arquivo": "Imagem ChatGPT 1_01_2027, 21_44_22.png",
-   "bytes": 2778729,
-   "sha256": "ac6b4e9587cc02aff3df45d34ef5bf8793dc697aa6873a389fcaf0e5d4f34c99",
-   "candidato_id": null
+   "candidato_id": null,
+   "duplicata_de": "BV-SOC-016",
+   "motivo": "mesmo conteúdo de um registro já importado"
   },
   {
    "arquivo": "Imagem ChatGPT 1_01_2027, 21_44_33.png",
@@ -287,48 +115,8 @@
  "ausentes": [],
  "nao_depositadas": [
   {
-   "id": "BV-SOC-016",
-   "assunto": "Proteção à infância",
-   "motivo": "pendente:  pendente pendente"
-  },
-  {
-   "id": "BV-SOC-017",
-   "assunto": "Proteção aos idosos",
-   "motivo": "pendente:  pendente pendente"
-  },
-  {
    "id": "BV-SOC-018",
    "assunto": "Segurança nas fronteiras",
-   "motivo": "pendente:  pendente pendente"
-  },
-  {
-   "id": "BV-SOC-019",
-   "assunto": "Operações de busca e salvamento",
-   "motivo": "pendente:  pendente pendente"
-  },
-  {
-   "id": "BV-SOC-020",
-   "assunto": "Atendimento a emergências",
-   "motivo": "pendente:  pendente pendente"
-  },
-  {
-   "id": "BV-SOC-021",
-   "assunto": "Inclusão social",
-   "motivo": "pendente:  pendente pendente"
-  },
-  {
-   "id": "BV-SOC-022",
-   "assunto": "Acessibilidade urbana",
-   "motivo": "pendente:  pendente pendente"
-  },
-  {
-   "id": "BV-SOC-023",
-   "assunto": "Cordão de girassóis",
-   "motivo": "pendente:  pendente pendente"
-  },
-  {
-   "id": "BV-SOC-024",
-   "assunto": "Diversidade cultural",
    "motivo": "pendente:  pendente pendente"
   },
   {
@@ -342,127 +130,602 @@
    "motivo": "pendente:  pendente pendente"
   },
   {
-   "id": "BV-SOC-027",
-   "assunto": "Migração interna",
-   "motivo": "pendente:  pendente pendente"
-  },
-  {
-   "id": "BV-SOC-028",
-   "assunto": "População em situação de rua",
-   "motivo": "pendente:  pendente pendente"
-  },
-  {
-   "id": "BV-SOC-029",
-   "assunto": "Habitação popular",
-   "motivo": "pendente:  pendente pendente"
-  },
-  {
    "id": "BV-SOC-030",
    "assunto": "Mobilidade social",
    "motivo": "pendente:  pendente pendente"
+  }
+ ],
+ "versoes_alternativas": [
+  {
+   "id": "BV-SOC-016",
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_42.png",
+     "sha256": "8c540df0bed89f15e3e9ee06a56c800e4fd755ad36fc64b19f2e51087dd0d1bb",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-SOC-017",
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_44_15.png",
+     "sha256": "19b3835e0d262e3a3a662dbafe33abe8bd7747fe030ec2b4a1fd2f67f284bd02",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-SOC-019",
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_44_04.png",
+     "sha256": "252ad2d8e4bd49369472815b127e5374d8828e05e54d051f99edc82070b037c5",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-SOC-020",
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_01.png",
+     "sha256": "e0b8bef7d02647d43c8683f21e6124a3fe89a4c588617c9bfa5cbb14ac39ecda",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-SOC-021",
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_11.png",
+     "sha256": "d8dace6fc78d507c99ef032d3bf85be2fc7c07345a421d008d5a1025f478684e",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-SOC-022",
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_44_22.png",
+     "sha256": "ac6b4e9587cc02aff3df45d34ef5bf8793dc697aa6873a389fcaf0e5d4f34c99",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-SOC-023",
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_54.png",
+     "sha256": "91a9ba102fcc4fd0bd6f1a2a7e519a061e29e987aea12e58e8575724cbc0cfe2",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-SOC-024",
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_02.png",
+     "sha256": "b2312e05f801bb3345e850d7083478e37c43aebc22a71a3303db54676f6a7efa",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-SOC-027",
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_58.png",
+     "sha256": "c7dbc3f32d73a10c2fd03f4dbbff9462a4882123e22d662357d113ce99a71df2",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-SOC-028",
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_29.png",
+     "sha256": "081b23719aae75cd234d75e5e882431acea006be13ea60dbb7b16f7c223be33d",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-SOC-029",
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_25.png",
+     "sha256": "36608829f3bba002f2796c5e48fbb7326a0a28c89993fca49d88c7db2962018a",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-031",
-   "assunto": "Educação infantil",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_46.png",
+     "sha256": "f8ff284108121abc6ca654c9ac2761f597777cbcdf3e253c8bf57244dc7e0337",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-032",
-   "assunto": "Ensino fundamental",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_49.png",
+     "sha256": "9bdfc361144a5da11231f0ab28eb7e15b00fa45f462d19db5a7cb7a0696559d8",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-033",
-   "assunto": "Ensino médio",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_31.png",
+     "sha256": "24eb5eeb763502877a7f3c279a7df21f075bed3eb06940daccf4067bbf7c5e5f",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-034",
-   "assunto": "Ensino superior",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_51.png",
+     "sha256": "3e3812b2b54cf60a1ced4be5c4d1121882559cfcf69844c4d38764411c669ecb",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-035",
-   "assunto": "Educação profissional",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_37.png",
+     "sha256": "58fd9829f050abb49bea9605d8c9d0d9a5fdd4aa863781a21906a54aa69db7ee",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-036",
-   "assunto": "Educação especial",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_34.png",
+     "sha256": "404acfbd3cbb516c1b00f9c70ad17c708bab3e5a89dbe3dddfc5d80b3308d339",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-037",
-   "assunto": "Alfabetização",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_21.png",
+     "sha256": "1fcf45eaa84b9f380a9e459e4cd80dbd74e610c0c2143abcf69567b61896f7eb",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-038",
-   "assunto": "Educação de jovens e adultos",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_22.png",
+     "sha256": "d096a32e45bd04baa8ddf4e5f359841257b8217763ab68d96818ee68449b0daf",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-039",
-   "assunto": "Bibliotecas públicas",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_25.png",
+     "sha256": "5b7909a585d6dcd5bfa1f06dd2b228a8dfe479701d36557860311c052716696d",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-040",
-   "assunto": "Formação de professores",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_19.png",
+     "sha256": "143aaf63860ba817d785798423cd58251de6813b9e6838a1d29823d371526a6f",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-041",
-   "assunto": "Candidatos estudando",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_40_55.png",
+     "sha256": "5e16fa1707b9bc0d6d3510fd0fce99a38fa62f3dab9354aa3dc547cb763d2905",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-042",
-   "assunto": "Realização de prova objetiva",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_11.png",
+     "sha256": "06e8f08c70952ed69505d8485e4ef18ea345bdac1fdb44dfae8a38b4616ae476",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-043",
-   "assunto": "Preparação para redação",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_42.png",
+     "sha256": "dfdc4674e2c2bd831a13999acebe3b804d8a8ac743587da13ecad84311f89d3f",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-044",
-   "assunto": "Ensino a distância",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_13.png",
+     "sha256": "76f64d4e1c15e9eca7ac6b9d091ded85a6b24eefc7f03c4461fb15ad18d691a5",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-045",
-   "assunto": "Estudos digitais",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_16.png",
+     "sha256": "62c8ab6fa7a25831981efc121f86691b6a4944c33e7f7cec2ec7b173ccf4b220",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-046",
-   "assunto": "Planejamento de estudos",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_06.png",
+     "sha256": "8ed53603734c7f8a36855baf0ccd9f5075c84cf4834287d777edf0724cb947f3",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-047",
-   "assunto": "Revisão de conteúdos",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_37.png",
+     "sha256": "49046b040e52d5432fa1750b5858267779aaf57e2594d3d8f3e1da8399899a8c",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-048",
-   "assunto": "Teste de aptidão física",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_55.png",
+     "sha256": "828739a526eb00d8fef26e0a7da3fccd3a85642d711e4b69e3837d37b9999ab5",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-049",
-   "assunto": "Formação de servidores",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_40.png",
+     "sha256": "04879316d0a5e9f1dc4661ee5f1fc6e2835b9e6b74dc730ae96d72a74200ba3d",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   },
   {
    "id": "BV-SOC-050",
-   "assunto": "Pesquisa acadêmica",
-   "motivo": "pendente:  pendente pendente"
+   "versoes": [
+    {
+     "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "lote-03-identificacao.json",
+     "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_17.png",
+     "sha256": "23b648688161fae2a97d73a0131d0fbc10f8e65e74aa7361b1d6b1b416c4b3ca",
+     "status": "depositada e verificada",
+     "historica": false
+    }
+   ]
   }
  ],
- "versoes_alternativas": [],
  "reconciliadas_por_hash": [
   {
    "id": "BV-SOC-003",
@@ -523,7 +786,7 @@
  "arquivos_na_pasta": 56,
  "lacunas_de_sequencia": [],
  "resumo": {
-  "importadas": 0,
+  "importadas": 35,
   "promovidas": 0,
   "ja_importadas": 15,
   "duplicadas": 0,
@@ -531,19 +794,19 @@
   "invalidas": 0,
   "integridade": 0,
   "excecoes": 0,
-  "arquivos_sem_manifesto": 41,
+  "arquivos_sem_manifesto": 6,
   "ausentes": 0,
-  "nao_depositadas": 35,
-  "versoes_alternativas": 0,
+  "nao_depositadas": 4,
+  "versoes_alternativas": 31,
   "reconciliadas_por_hash": 11,
   "lacunas_de_sequencia": 0
  },
  "armazenamento": {
-  "imagens_no_catalogo": 485,
-  "bytes_variantes": 136878710,
-  "mb_variantes": 136.88,
+  "imagens_no_catalogo": 520,
+  "bytes_variantes": 144273468,
+  "mb_variantes": 144.27,
   "limite_gratuito_r2_gb": 10,
-  "uso_do_limite_pct": 1.3688
+  "uso_do_limite_pct": 1.4427
  },
  "inventario_drive": {
   "arquivos_de_imagem_encontrados": 56,
