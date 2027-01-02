@@ -1,0 +1,117 @@
+{
+ "lote": "08",
+ "nome_lote": "Turismo e Patrimônio Brasileiro",
+ "manifesto": "BV-TUR-008-Manifesto.json",
+ "linhas": 50,
+ "gerado_em": "2027-01-02T01:25:09.559700Z",
+ "importadas": [
+  "BV-TUR-001",
+  "BV-TUR-002",
+  "BV-TUR-003",
+  "BV-TUR-004",
+  "BV-TUR-005",
+  "BV-TUR-006",
+  "BV-TUR-007",
+  "BV-TUR-008",
+  "BV-TUR-009",
+  "BV-TUR-010",
+  "BV-TUR-011",
+  "BV-TUR-012",
+  "BV-TUR-013",
+  "BV-TUR-014",
+  "BV-TUR-015",
+  "BV-TUR-016",
+  "BV-TUR-017",
+  "BV-TUR-018",
+  "BV-TUR-019",
+  "BV-TUR-020",
+  "BV-TUR-021",
+  "BV-TUR-022",
+  "BV-TUR-023",
+  "BV-TUR-024",
+  "BV-TUR-025",
+  "BV-TUR-026",
+  "BV-TUR-028",
+  "BV-TUR-029",
+  "BV-TUR-030",
+  "BV-TUR-032",
+  "BV-TUR-033",
+  "BV-TUR-034",
+  "BV-TUR-036",
+  "BV-TUR-037",
+  "BV-TUR-038",
+  "BV-TUR-039",
+  "BV-TUR-040",
+  "BV-TUR-041",
+  "BV-TUR-042",
+  "BV-TUR-043",
+  "BV-TUR-044",
+  "BV-TUR-045",
+  "BV-TUR-046",
+  "BV-TUR-048",
+  "BV-TUR-049",
+  "BV-TUR-050"
+ ],
+ "promovidas": [],
+ "ja_importadas": [],
+ "duplicadas": [],
+ "conflitos": [],
+ "invalidas": [
+  {
+   "id": "BV-TUR-027",
+   "problemas": [
+    "imagem pequena (640x480; mínimo 540px no menor lado)"
+   ]
+  },
+  {
+   "id": "BV-TUR-031",
+   "problemas": [
+    "imagem pequena (500x333; mínimo 540px no menor lado)"
+   ]
+  },
+  {
+   "id": "BV-TUR-035",
+   "problemas": [
+    "imagem pequena (640x480; mínimo 540px no menor lado)"
+   ]
+  },
+  {
+   "id": "BV-TUR-047",
+   "problemas": [
+    "imagem pequena (800x533; mínimo 540px no menor lado)"
+   ]
+  }
+ ],
+ "integridade": [],
+ "excecoes": [],
+ "arquivos_sem_manifesto": [],
+ "ausentes": [],
+ "nao_depositadas": [],
+ "versoes_alternativas": [],
+ "reconciliadas_por_hash": [],
+ "arquivos_na_pasta": 50,
+ "lacunas_de_sequencia": [],
+ "resumo": {
+  "importadas": 46,
+  "promovidas": 0,
+  "ja_importadas": 0,
+  "duplicadas": 0,
+  "conflitos": 0,
+  "invalidas": 4,
+  "integridade": 0,
+  "excecoes": 0,
+  "arquivos_sem_manifesto": 0,
+  "ausentes": 0,
+  "nao_depositadas": 0,
+  "versoes_alternativas": 0,
+  "reconciliadas_por_hash": 0,
+  "lacunas_de_sequencia": 0
+ },
+ "armazenamento": {
+  "imagens_no_catalogo": 194,
+  "bytes_variantes": 55207248,
+  "mb_variantes": 55.21,
+  "limite_gratuito_r2_gb": 10,
+  "uso_do_limite_pct": 0.5521
+ }
+}

@@ -1,0 +1,1264 @@
+{
+ "lote": "02",
+ "nome_lote": "Política, Administração Pública e Justiça",
+ "manifesto": "BV-POL-L02-Manifesto-CP01.json, BV-POL-L02-Manifesto-CP02.json, BV-POL-L02-Manifesto-CP03.json, BV-POL-L02-Manifesto-CP04-Parcial.json, BV-POL-L02-Manifesto-CP05-Parcial.json",
+ "linhas": 49,
+ "gerado_em": "2027-01-02T01:33:11.082572Z",
+ "importadas": [
+  "BV-POL-001",
+  "BV-POL-002",
+  "BV-POL-003",
+  "BV-POL-004",
+  "BV-POL-005",
+  "BV-POL-006",
+  "BV-POL-007",
+  "BV-POL-008",
+  "BV-POL-009",
+  "BV-POL-010",
+  "BV-POL-011",
+  "BV-POL-012",
+  "BV-POL-013",
+  "BV-POL-014",
+  "BV-POL-015",
+  "BV-POL-016",
+  "BV-POL-017",
+  "BV-POL-018",
+  "BV-POL-019",
+  "BV-POL-020",
+  "BV-POL-021",
+  "BV-POL-022",
+  "BV-POL-023",
+  "BV-POL-024",
+  "BV-POL-025",
+  "BV-POL-026",
+  "BV-POL-027",
+  "BV-POL-028",
+  "BV-POL-029",
+  "BV-POL-030",
+  "BV-POL-031",
+  "BV-POL-032",
+  "BV-POL-033",
+  "BV-POL-034",
+  "BV-POL-035",
+  "BV-POL-036",
+  "BV-POL-038",
+  "BV-POL-039",
+  "BV-POL-040",
+  "BV-POL-041",
+  "BV-POL-042",
+  "BV-POL-043",
+  "BV-POL-044",
+  "BV-POL-045",
+  "BV-POL-046",
+  "BV-POL-047",
+  "BV-POL-048",
+  "BV-POL-049",
+  "BV-POL-050"
+ ],
+ "promovidas": [],
+ "ja_importadas": [],
+ "duplicadas": [],
+ "conflitos": [],
+ "invalidas": [],
+ "integridade": [],
+ "excecoes": [],
+ "arquivos_sem_manifesto": [],
+ "ausentes": [
+  {
+   "id": "BV-POL-037",
+   "assunto": "Justiça Eleitoral",
+   "motivo": "HTTP 400, moderation_blocked, etapa de entrada; não foi gerado nem depositado arquivo.",
+   "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json"
+  }
+ ],
+ "nao_depositadas": [],
+ "versoes_alternativas": [
+  {
+   "id": "BV-POL-001",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP01.json",
+     "arquivo": "BV-POL-001-democracia-representativa.png",
+     "sha256": "3cd6b89b72b10ec49213657cae900458647b4f8fefe4018327c454c6cb0fba6b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-001-democracia-representativa.png",
+     "sha256": "3cd6b89b72b10ec49213657cae900458647b4f8fefe4018327c454c6cb0fba6b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-001-democracia-representativa.png",
+     "sha256": "3cd6b89b72b10ec49213657cae900458647b4f8fefe4018327c454c6cb0fba6b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-001-democracia-representativa.png",
+     "sha256": "3cd6b89b72b10ec49213657cae900458647b4f8fefe4018327c454c6cb0fba6b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-001-democracia-representativa.png",
+     "sha256": "3cd6b89b72b10ec49213657cae900458647b4f8fefe4018327c454c6cb0fba6b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-002",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP01.json",
+     "arquivo": "BV-POL-002-eleicoes.png",
+     "sha256": "f233c88ffd7cd7fc4409ceed65a7ae6713e3365834bd39a2d026facbcab10d27",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-002-eleicoes.png",
+     "sha256": "f233c88ffd7cd7fc4409ceed65a7ae6713e3365834bd39a2d026facbcab10d27",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-002-eleicoes.png",
+     "sha256": "f233c88ffd7cd7fc4409ceed65a7ae6713e3365834bd39a2d026facbcab10d27",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-002-eleicoes.png",
+     "sha256": "f233c88ffd7cd7fc4409ceed65a7ae6713e3365834bd39a2d026facbcab10d27",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-002-eleicoes.png",
+     "sha256": "f233c88ffd7cd7fc4409ceed65a7ae6713e3365834bd39a2d026facbcab10d27",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-003",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP01.json",
+     "arquivo": "BV-POL-003-urna-eletronica.png",
+     "sha256": "be64f4161ce0ef08889ba0fb6f15bc65bb22f7ea3eebc24049686b8964ab0435",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-003-urna-eletronica.png",
+     "sha256": "be64f4161ce0ef08889ba0fb6f15bc65bb22f7ea3eebc24049686b8964ab0435",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-003-urna-eletronica.png",
+     "sha256": "be64f4161ce0ef08889ba0fb6f15bc65bb22f7ea3eebc24049686b8964ab0435",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-003-urna-eletronica.png",
+     "sha256": "be64f4161ce0ef08889ba0fb6f15bc65bb22f7ea3eebc24049686b8964ab0435",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-003-urna-eletronica.png",
+     "sha256": "be64f4161ce0ef08889ba0fb6f15bc65bb22f7ea3eebc24049686b8964ab0435",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-004",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP01.json",
+     "arquivo": "BV-POL-004-votacao-parlamentar.png",
+     "sha256": "0a15d094619743bfa9c86b2e5e25480ed41250b59b12d85277793f271b9ffcf7",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-004-votacao-parlamentar.png",
+     "sha256": "0a15d094619743bfa9c86b2e5e25480ed41250b59b12d85277793f271b9ffcf7",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-004-votacao-parlamentar.png",
+     "sha256": "0a15d094619743bfa9c86b2e5e25480ed41250b59b12d85277793f271b9ffcf7",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-004-votacao-parlamentar.png",
+     "sha256": "0a15d094619743bfa9c86b2e5e25480ed41250b59b12d85277793f271b9ffcf7",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-004-votacao-parlamentar.png",
+     "sha256": "0a15d094619743bfa9c86b2e5e25480ed41250b59b12d85277793f271b9ffcf7",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-005",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP01.json",
+     "arquivo": "BV-POL-005-audiencia-publica.png",
+     "sha256": "a173cb6b9d3c2a02a3608cd847b2a15419bd2a1f0d8a19b9ba2f517760f0ace6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-005-audiencia-publica.png",
+     "sha256": "a173cb6b9d3c2a02a3608cd847b2a15419bd2a1f0d8a19b9ba2f517760f0ace6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-005-audiencia-publica.png",
+     "sha256": "a173cb6b9d3c2a02a3608cd847b2a15419bd2a1f0d8a19b9ba2f517760f0ace6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-005-audiencia-publica.png",
+     "sha256": "a173cb6b9d3c2a02a3608cd847b2a15419bd2a1f0d8a19b9ba2f517760f0ace6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-005-audiencia-publica.png",
+     "sha256": "a173cb6b9d3c2a02a3608cd847b2a15419bd2a1f0d8a19b9ba2f517760f0ace6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-006",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP01.json",
+     "arquivo": "BV-POL-006-campanha-eleitoral.png",
+     "sha256": "eca2224331c6040241720540dfe99752d633934e48a2f187185082a031a018f5",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-006-campanha-eleitoral.png",
+     "sha256": "eca2224331c6040241720540dfe99752d633934e48a2f187185082a031a018f5",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-006-campanha-eleitoral.png",
+     "sha256": "eca2224331c6040241720540dfe99752d633934e48a2f187185082a031a018f5",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-006-campanha-eleitoral.png",
+     "sha256": "eca2224331c6040241720540dfe99752d633934e48a2f187185082a031a018f5",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-006-campanha-eleitoral.png",
+     "sha256": "eca2224331c6040241720540dfe99752d633934e48a2f187185082a031a018f5",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-007",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP01.json",
+     "arquivo": "BV-POL-007-diplomacia-governamental.png",
+     "sha256": "38afbf4a4794917eedd90279bcdd32ea2262dccce8eef599550a2500bf53b6d5",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-007-diplomacia-governamental.png",
+     "sha256": "38afbf4a4794917eedd90279bcdd32ea2262dccce8eef599550a2500bf53b6d5",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-007-diplomacia-governamental.png",
+     "sha256": "38afbf4a4794917eedd90279bcdd32ea2262dccce8eef599550a2500bf53b6d5",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-007-diplomacia-governamental.png",
+     "sha256": "38afbf4a4794917eedd90279bcdd32ea2262dccce8eef599550a2500bf53b6d5",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-007-diplomacia-governamental.png",
+     "sha256": "38afbf4a4794917eedd90279bcdd32ea2262dccce8eef599550a2500bf53b6d5",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-008",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP01.json",
+     "arquivo": "BV-POL-008-participacao-popular.png",
+     "sha256": "49f52438549d70c89fc4f84b2c0d342245ee202100bdb1de4d6e242e31e0632e",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-008-participacao-popular.png",
+     "sha256": "49f52438549d70c89fc4f84b2c0d342245ee202100bdb1de4d6e242e31e0632e",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-008-participacao-popular.png",
+     "sha256": "49f52438549d70c89fc4f84b2c0d342245ee202100bdb1de4d6e242e31e0632e",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-008-participacao-popular.png",
+     "sha256": "49f52438549d70c89fc4f84b2c0d342245ee202100bdb1de4d6e242e31e0632e",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-008-participacao-popular.png",
+     "sha256": "49f52438549d70c89fc4f84b2c0d342245ee202100bdb1de4d6e242e31e0632e",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-009",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP01.json",
+     "arquivo": "BV-POL-009-debate-politico.png",
+     "sha256": "19ac09d3ff85850beec3b0168eef9eab4d24ef8dd5af4c16c10d915cb5d69829",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-009-debate-politico.png",
+     "sha256": "19ac09d3ff85850beec3b0168eef9eab4d24ef8dd5af4c16c10d915cb5d69829",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-009-debate-politico.png",
+     "sha256": "19ac09d3ff85850beec3b0168eef9eab4d24ef8dd5af4c16c10d915cb5d69829",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-009-debate-politico.png",
+     "sha256": "19ac09d3ff85850beec3b0168eef9eab4d24ef8dd5af4c16c10d915cb5d69829",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-009-debate-politico.png",
+     "sha256": "19ac09d3ff85850beec3b0168eef9eab4d24ef8dd5af4c16c10d915cb5d69829",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-010",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP01.json",
+     "arquivo": "BV-POL-010-transicao-de-governo.png",
+     "sha256": "ee05d746b80223aa69195906ea18f69ffeca15146e07f57d5168a1ed77126776",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-010-transicao-de-governo.png",
+     "sha256": "ee05d746b80223aa69195906ea18f69ffeca15146e07f57d5168a1ed77126776",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-010-transicao-de-governo.png",
+     "sha256": "ee05d746b80223aa69195906ea18f69ffeca15146e07f57d5168a1ed77126776",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-010-transicao-de-governo.png",
+     "sha256": "ee05d746b80223aa69195906ea18f69ffeca15146e07f57d5168a1ed77126776",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-010-transicao-de-governo.png",
+     "sha256": "ee05d746b80223aa69195906ea18f69ffeca15146e07f57d5168a1ed77126776",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-011",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-011-sessao-legislativa.png",
+     "sha256": "4f2e53d66404def3c03403c6ca4a12b06132b543b131c6e882a63c7dc3c2a6a6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-011-sessao-legislativa.png",
+     "sha256": "4f2e53d66404def3c03403c6ca4a12b06132b543b131c6e882a63c7dc3c2a6a6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-011-sessao-legislativa.png",
+     "sha256": "4f2e53d66404def3c03403c6ca4a12b06132b543b131c6e882a63c7dc3c2a6a6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-011-sessao-legislativa.png",
+     "sha256": "4f2e53d66404def3c03403c6ca4a12b06132b543b131c6e882a63c7dc3c2a6a6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-012",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-012-comissao-parlamentar.png",
+     "sha256": "2a6e1d08983916d2ef6f7c4518f339fb84ee92d5701f0c701b1a105ef2b8398b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-012-comissao-parlamentar.png",
+     "sha256": "2a6e1d08983916d2ef6f7c4518f339fb84ee92d5701f0c701b1a105ef2b8398b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-012-comissao-parlamentar.png",
+     "sha256": "2a6e1d08983916d2ef6f7c4518f339fb84ee92d5701f0c701b1a105ef2b8398b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-012-comissao-parlamentar.png",
+     "sha256": "2a6e1d08983916d2ef6f7c4518f339fb84ee92d5701f0c701b1a105ef2b8398b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-013",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-013-tramitacao-projeto-de-lei.png",
+     "sha256": "b2655c49277f55f1301b618ce00aa436ff66a0017d6e123b11f6177f3b8acda1",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-013-tramitacao-projeto-de-lei.png",
+     "sha256": "b2655c49277f55f1301b618ce00aa436ff66a0017d6e123b11f6177f3b8acda1",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-013-tramitacao-projeto-de-lei.png",
+     "sha256": "b2655c49277f55f1301b618ce00aa436ff66a0017d6e123b11f6177f3b8acda1",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-013-tramitacao-projeto-de-lei.png",
+     "sha256": "b2655c49277f55f1301b618ce00aa436ff66a0017d6e123b11f6177f3b8acda1",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-014",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-014-discussao-emenda-constitucional.png",
+     "sha256": "c7afba23728002a3cc106071f60adcbc715311a89683e83545e16523e7eb55f6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-014-discussao-emenda-constitucional.png",
+     "sha256": "c7afba23728002a3cc106071f60adcbc715311a89683e83545e16523e7eb55f6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-014-discussao-emenda-constitucional.png",
+     "sha256": "c7afba23728002a3cc106071f60adcbc715311a89683e83545e16523e7eb55f6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-014-discussao-emenda-constitucional.png",
+     "sha256": "c7afba23728002a3cc106071f60adcbc715311a89683e83545e16523e7eb55f6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-015",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-015-sancao-de-legislacao.png",
+     "sha256": "35459b0ae0459078c57fbc5118d9ebb491c8709661ae54e17fda4bfb0d759dab",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-015-sancao-de-legislacao.png",
+     "sha256": "35459b0ae0459078c57fbc5118d9ebb491c8709661ae54e17fda4bfb0d759dab",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-015-sancao-de-legislacao.png",
+     "sha256": "35459b0ae0459078c57fbc5118d9ebb491c8709661ae54e17fda4bfb0d759dab",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-015-sancao-de-legislacao.png",
+     "sha256": "35459b0ae0459078c57fbc5118d9ebb491c8709661ae54e17fda4bfb0d759dab",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-016",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-016-veto-presidencial.png",
+     "sha256": "20966e46d50ffa4fd3ae8d9a2a5de108a4c85abafe25697a2bb298f70a98c692",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-016-veto-presidencial.png",
+     "sha256": "20966e46d50ffa4fd3ae8d9a2a5de108a4c85abafe25697a2bb298f70a98c692",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-016-veto-presidencial.png",
+     "sha256": "20966e46d50ffa4fd3ae8d9a2a5de108a4c85abafe25697a2bb298f70a98c692",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-016-veto-presidencial.png",
+     "sha256": "20966e46d50ffa4fd3ae8d9a2a5de108a4c85abafe25697a2bb298f70a98c692",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-017",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-017-elaboracao-politicas-publicas.png",
+     "sha256": "a8842808e8a7fa5a6ae57f695814dd5479d56aabf6e02f0cf8be9c2ca1700951",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-017-elaboracao-politicas-publicas.png",
+     "sha256": "a8842808e8a7fa5a6ae57f695814dd5479d56aabf6e02f0cf8be9c2ca1700951",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-017-elaboracao-politicas-publicas.png",
+     "sha256": "a8842808e8a7fa5a6ae57f695814dd5479d56aabf6e02f0cf8be9c2ca1700951",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-017-elaboracao-politicas-publicas.png",
+     "sha256": "a8842808e8a7fa5a6ae57f695814dd5479d56aabf6e02f0cf8be9c2ca1700951",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-018",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-018-lei-diretrizes-orcamentarias.png",
+     "sha256": "82c7d6cd7289b937af501a501492cdfa68ff232343fb18b8e26f50a4f22d44ce",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-018-lei-diretrizes-orcamentarias.png",
+     "sha256": "82c7d6cd7289b937af501a501492cdfa68ff232343fb18b8e26f50a4f22d44ce",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-018-lei-diretrizes-orcamentarias.png",
+     "sha256": "82c7d6cd7289b937af501a501492cdfa68ff232343fb18b8e26f50a4f22d44ce",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-018-lei-diretrizes-orcamentarias.png",
+     "sha256": "82c7d6cd7289b937af501a501492cdfa68ff232343fb18b8e26f50a4f22d44ce",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-019",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-019-fiscalizacao-parlamentar.png",
+     "sha256": "b61d340c0f0bbc633b7f2e4404060a66d4eb1c49099bfa946562c1345671db30",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-019-fiscalizacao-parlamentar.png",
+     "sha256": "b61d340c0f0bbc633b7f2e4404060a66d4eb1c49099bfa946562c1345671db30",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-019-fiscalizacao-parlamentar.png",
+     "sha256": "b61d340c0f0bbc633b7f2e4404060a66d4eb1c49099bfa946562c1345671db30",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-019-fiscalizacao-parlamentar.png",
+     "sha256": "b61d340c0f0bbc633b7f2e4404060a66d4eb1c49099bfa946562c1345671db30",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-020",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP02.json",
+     "arquivo": "BV-POL-020-representacao-politica-municipal.png",
+     "sha256": "0b126e19f85285e7f719372d891b58d8ab10d226a121122ab26f30877fae2c9f",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-020-representacao-politica-municipal.png",
+     "sha256": "0b126e19f85285e7f719372d891b58d8ab10d226a121122ab26f30877fae2c9f",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-020-representacao-politica-municipal.png",
+     "sha256": "0b126e19f85285e7f719372d891b58d8ab10d226a121122ab26f30877fae2c9f",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-020-representacao-politica-municipal.png",
+     "sha256": "0b126e19f85285e7f719372d891b58d8ab10d226a121122ab26f30877fae2c9f",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-021",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-021-atendimento-ao-cidadao.png",
+     "sha256": "f1d658af509745508c4994410f18c777dc9d2a1a34ad032e72a88fe21978f314",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-021-atendimento-ao-cidadao.png",
+     "sha256": "f1d658af509745508c4994410f18c777dc9d2a1a34ad032e72a88fe21978f314",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-021-atendimento-ao-cidadao.png",
+     "sha256": "f1d658af509745508c4994410f18c777dc9d2a1a34ad032e72a88fe21978f314",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-022",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-022-prefeitura-municipal.png",
+     "sha256": "39a15f7514cc44cbac68f39146db4c7ba79fc542a623f5b8a473f4fedd68268b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-022-prefeitura-municipal.png",
+     "sha256": "39a15f7514cc44cbac68f39146db4c7ba79fc542a623f5b8a473f4fedd68268b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-022-prefeitura-municipal.png",
+     "sha256": "39a15f7514cc44cbac68f39146db4c7ba79fc542a623f5b8a473f4fedd68268b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-023",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-023-servico-publico-estadual.png",
+     "sha256": "9977dfc52f6a05465291497715e7f9911fe50d8b162513da243d4f1c9835649d",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-023-servico-publico-estadual.png",
+     "sha256": "9977dfc52f6a05465291497715e7f9911fe50d8b162513da243d4f1c9835649d",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-023-servico-publico-estadual.png",
+     "sha256": "9977dfc52f6a05465291497715e7f9911fe50d8b162513da243d4f1c9835649d",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-024",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-024-gestao-de-documentos.png",
+     "sha256": "616ab59431ca0b7e56a8dc8b908d487c1afe941eb157f3ddf85db3b87e2edfe2",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-024-gestao-de-documentos.png",
+     "sha256": "616ab59431ca0b7e56a8dc8b908d487c1afe941eb157f3ddf85db3b87e2edfe2",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-024-gestao-de-documentos.png",
+     "sha256": "616ab59431ca0b7e56a8dc8b908d487c1afe941eb157f3ddf85db3b87e2edfe2",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-025",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-025-licitacao-publica.png",
+     "sha256": "91daf473f7735de55ce451d2a7e3545e21bfda8a49e5a33658a6f9d3c207e29b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-025-licitacao-publica.png",
+     "sha256": "91daf473f7735de55ce451d2a7e3545e21bfda8a49e5a33658a6f9d3c207e29b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-025-licitacao-publica.png",
+     "sha256": "91daf473f7735de55ce451d2a7e3545e21bfda8a49e5a33658a6f9d3c207e29b",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-026",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-026-contratos-administrativos.png",
+     "sha256": "399cff8dbcc6bdca882625144335b948c18657881d7801c189eba3f1b1b52c79",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-026-contratos-administrativos.png",
+     "sha256": "399cff8dbcc6bdca882625144335b948c18657881d7801c189eba3f1b1b52c79",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-026-contratos-administrativos.png",
+     "sha256": "399cff8dbcc6bdca882625144335b948c18657881d7801c189eba3f1b1b52c79",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-027",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-027-transparencia-publica.png",
+     "sha256": "9e5e9214ae4380a2fc4a84542fcb0fd8f00d89fffee335a43cea360412a39f70",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-027-transparencia-publica.png",
+     "sha256": "9e5e9214ae4380a2fc4a84542fcb0fd8f00d89fffee335a43cea360412a39f70",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-027-transparencia-publica.png",
+     "sha256": "9e5e9214ae4380a2fc4a84542fcb0fd8f00d89fffee335a43cea360412a39f70",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-028",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-028-controle-interno.png",
+     "sha256": "739ec2e4abfb02ae597ece33b0cd9a228d72b5f67a07d97da1cb62dbe5c06b86",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-028-controle-interno.png",
+     "sha256": "739ec2e4abfb02ae597ece33b0cd9a228d72b5f67a07d97da1cb62dbe5c06b86",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-028-controle-interno.png",
+     "sha256": "739ec2e4abfb02ae597ece33b0cd9a228d72b5f67a07d97da1cb62dbe5c06b86",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-029",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-029-gestao-de-servidores.png",
+     "sha256": "50ba22e456e4b0043468e4083830c8e35c58bb3d9e6414c0e4aab6d4d54898b6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-029-gestao-de-servidores.png",
+     "sha256": "50ba22e456e4b0043468e4083830c8e35c58bb3d9e6414c0e4aab6d4d54898b6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-029-gestao-de-servidores.png",
+     "sha256": "50ba22e456e4b0043468e4083830c8e35c58bb3d9e6414c0e4aab6d4d54898b6",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-030",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP03.json",
+     "arquivo": "BV-POL-030-governo-digital.png",
+     "sha256": "11d9af29fb907ca95377c5b755ea1548552265d905d6992dfdf715a70f84eed0",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-030-governo-digital.png",
+     "sha256": "11d9af29fb907ca95377c5b755ea1548552265d905d6992dfdf715a70f84eed0",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-030-governo-digital.png",
+     "sha256": "11d9af29fb907ca95377c5b755ea1548552265d905d6992dfdf715a70f84eed0",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-031",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-031-constituicao-federal.png",
+     "sha256": "60c8c8484e093a1e1d30bbae76551f0ff3775b1e8f8d7e14d31ff4028004dd0c",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-031-constituicao-federal.png",
+     "sha256": "60c8c8484e093a1e1d30bbae76551f0ff3775b1e8f8d7e14d31ff4028004dd0c",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-032",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-032-direito-administrativo.png",
+     "sha256": "3eea0b3cab4ad765ef86c280ff181e5452c5dace0dab9f97752de7422028f180",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-032-direito-administrativo.png",
+     "sha256": "3eea0b3cab4ad765ef86c280ff181e5452c5dace0dab9f97752de7422028f180",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-033",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-033-direito-penal.png",
+     "sha256": "62ec1fe5218eace2ef57d3cfe35a05ec8af339312566ccebe1c29b82aede715a",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-033-direito-penal.png",
+     "sha256": "62ec1fe5218eace2ef57d3cfe35a05ec8af339312566ccebe1c29b82aede715a",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-034",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-034-direito-civil.png",
+     "sha256": "3207433cd976303ff1913f013e7059b4f1d8a1d05ac591040d38199f184b37ec",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-034-direito-civil.png",
+     "sha256": "3207433cd976303ff1913f013e7059b4f1d8a1d05ac591040d38199f184b37ec",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-035",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-035-direito-do-trabalho.png",
+     "sha256": "3dfdf17c8af21bf22ba5c52c287564da8bb4d53f65cbd7ba9f97f6516d2fea72",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-035-direito-do-trabalho.png",
+     "sha256": "3dfdf17c8af21bf22ba5c52c287564da8bb4d53f65cbd7ba9f97f6516d2fea72",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-036",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-036-sessao-de-julgamento.png",
+     "sha256": "36e9d9577a0e8e4225a2b9bda64337c0f69fcd3397c75e0b0a0959dce8679247",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-036-sessao-de-julgamento.png",
+     "sha256": "36e9d9577a0e8e4225a2b9bda64337c0f69fcd3397c75e0b0a0959dce8679247",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-038",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-038-justica-federal.png",
+     "sha256": "39f6d7700a50bcba783eda6f641151572666cfb64a3f836eb2539726f5f720ec",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-038-justica-federal.png",
+     "sha256": "39f6d7700a50bcba783eda6f641151572666cfb64a3f836eb2539726f5f720ec",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-039",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-039-justica-estadual.png",
+     "sha256": "11cb68d134b1a5f6ce3d085364d4f3660943b6d3ab8eb04f13351d9efd039b5f",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-039-justica-estadual.png",
+     "sha256": "11cb68d134b1a5f6ce3d085364d4f3660943b6d3ab8eb04f13351d9efd039b5f",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-POL-040",
+   "versoes": [
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP04-Parcial.json",
+     "arquivo": "BV-POL-040-defensoria-publica.png",
+     "sha256": "84e4ce91f2daaad7813ae33cecb36b23ef1f9cd3f1b782fc2256f5d16d875233",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json",
+     "arquivo": "BV-POL-040-defensoria-publica.png",
+     "sha256": "84e4ce91f2daaad7813ae33cecb36b23ef1f9cd3f1b782fc2256f5d16d875233",
+     "status": "GERADA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  }
+ ],
+ "reconciliadas_por_hash": [],
+ "arquivos_na_pasta": 49,
+ "lacunas_de_sequencia": [],
+ "resumo": {
+  "importadas": 49,
+  "promovidas": 0,
+  "ja_importadas": 0,
+  "duplicadas": 0,
+  "conflitos": 0,
+  "invalidas": 0,
+  "integridade": 0,
+  "excecoes": 0,
+  "arquivos_sem_manifesto": 0,
+  "ausentes": 1,
+  "nao_depositadas": 0,
+  "versoes_alternativas": 39,
+  "reconciliadas_por_hash": 0,
+  "lacunas_de_sequencia": 0
+ },
+ "armazenamento": {
+  "imagens_no_catalogo": 435,
+  "bytes_variantes": 124907234,
+  "mb_variantes": 124.91,
+  "limite_gratuito_r2_gb": 10,
+  "uso_do_limite_pct": 1.2491
+ }
+}

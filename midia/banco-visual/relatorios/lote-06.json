@@ -1,0 +1,1202 @@
+{
+ "lote": "06",
+ "nome_lote": "Instituições e Prédios Públicos",
+ "manifesto": "BV-INS-Manifesto-IA-R01.json, BV-INS-Manifesto.json",
+ "linhas": 50,
+ "gerado_em": "2027-01-02T01:27:36.471288Z",
+ "importadas": [
+  "BV-INS-001",
+  "BV-INS-002",
+  "BV-INS-003",
+  "BV-INS-004",
+  "BV-INS-005",
+  "BV-INS-006",
+  "BV-INS-007",
+  "BV-INS-008",
+  "BV-INS-009",
+  "BV-INS-010",
+  "BV-INS-011",
+  "BV-INS-012",
+  "BV-INS-013",
+  "BV-INS-014",
+  "BV-INS-015",
+  "BV-INS-017",
+  "BV-INS-018",
+  "BV-INS-019",
+  "BV-INS-020",
+  "BV-INS-021",
+  "BV-INS-023",
+  "BV-INS-024",
+  "BV-INS-027",
+  "BV-INS-028",
+  "BV-INS-029",
+  "BV-INS-033",
+  "BV-INS-034",
+  "BV-INS-035",
+  "BV-INS-036",
+  "BV-INS-037",
+  "BV-INS-039",
+  "BV-INS-040",
+  "BV-INS-042",
+  "BV-INS-043",
+  "BV-INS-044",
+  "BV-INS-002-IA",
+  "BV-INS-004-IA",
+  "BV-INS-005-IA",
+  "BV-INS-007-IA",
+  "BV-INS-008-IA",
+  "BV-INS-010-IA",
+  "BV-INS-011-IA",
+  "BV-INS-016",
+  "BV-INS-017-IA",
+  "BV-INS-018-IA",
+  "BV-INS-019-IA",
+  "BV-INS-020-IA",
+  "BV-INS-021-IA",
+  "BV-INS-022",
+  "BV-INS-023-IA"
+ ],
+ "promovidas": [],
+ "ja_importadas": [],
+ "duplicadas": [],
+ "conflitos": [],
+ "invalidas": [],
+ "integridade": [],
+ "excecoes": [],
+ "arquivos_sem_manifesto": [],
+ "ausentes": [
+  {
+   "id": "BV-INS-025",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-026",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-030",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-031",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-032",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-038",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-041",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-045",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-046",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-047",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-048",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-049",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-050",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  }
+ ],
+ "nao_depositadas": [
+  {
+   "id": "BV-INS-016",
+   "assunto": "Ministério da Fazenda",
+   "motivo": "sem arquivo nem id no Drive"
+  },
+  {
+   "id": "BV-INS-022",
+   "assunto": "Instituto Nacional de Pesquisas Espaciais — INPE",
+   "motivo": "sem arquivo nem id no Drive"
+  },
+  {
+   "id": "BV-INS-025",
+   "assunto": "Polícia Civil de Alagoas",
+   "motivo": "sem arquivo nem id no Drive"
+  },
+  {
+   "id": "BV-INS-026",
+   "assunto": "Polícia Civil do Amapá",
+   "motivo": "sem arquivo nem id no Drive"
+  },
+  {
+   "id": "BV-INS-030",
+   "assunto": "Polícia Civil do Distrito Federal",
+   "motivo": "sem arquivo nem id no Drive"
+  },
+  {
+   "id": "BV-INS-031",
+   "assunto": "Polícia Civil do Espírito Santo",
+   "motivo": "sem arquivo nem id no Drive"
+  },
+  {
+   "id": "BV-INS-032",
+   "assunto": "Polícia Civil de Goiás",
+   "motivo": "sem arquivo nem id no Drive"
+  },
+  {
+   "id": "BV-INS-038",
+   "assunto": "Polícia Civil da Paraíba",
+   "motivo": "sem arquivo nem id no Drive"
+  },
+  {
+   "id": "BV-INS-041",
+   "assunto": "Polícia Civil do Piauí",
+   "motivo": "sem arquivo nem id no Drive"
+  },
+  {
+   "id": "BV-INS-045",
+   "assunto": "Polícia Civil de Rondônia",
+   "motivo": "sem arquivo nem id no Drive"
+  },
+  {
+   "id": "BV-INS-046",
+   "assunto": "Polícia Civil de Roraima",
+   "motivo": "sem arquivo nem id no Drive"
+  },
+  {
+   "id": "BV-INS-047",
+   "assunto": "Polícia Civil de Santa Catarina",
+   "motivo": "sem arquivo nem id no Drive"
+  },
+  {
+   "id": "BV-INS-048",
+   "assunto": "Polícia Civil de São Paulo",
+   "motivo": "sem arquivo nem id no Drive"
+  },
+  {
+   "id": "BV-INS-049",
+   "assunto": "Polícia Civil de Sergipe",
+   "motivo": "sem arquivo nem id no Drive"
+  },
+  {
+   "id": "BV-INS-050",
+   "assunto": "Polícia Civil do Tocantins",
+   "motivo": "sem arquivo nem id no Drive"
+  }
+ ],
+ "versoes_alternativas": [
+  {
+   "id": "BV-INS-001",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-001-supremo-tribunal-federal.jpg",
+     "sha256": "0f7bb918cd90e4b8286f7f9d6229d79023711770c598fdb961184615b653dee3",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-002",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-002-palacio-do-planalto.jpg",
+     "sha256": "7486ceb558281e04555134b4d00f7ac118cace455726334fe2020ecbe4d0c0cf",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-003",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-003-palacio-itamaraty.jpg",
+     "sha256": "e399618f83293652794f72fb755751ac17037c508708e8c9d70729bfc8148f75",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-004",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-004-congresso-nacional.jpg",
+     "sha256": "a2e84a19c3de2928149d66381b4fe7de0673004e81adb00a2baaabc82780d36c",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-005",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-005-superior-tribunal-de-justica.jpg",
+     "sha256": "febb8e667118e33c4611a21008a48c0b40979263809c337df9caaeb773cdf6c5",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-006",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-006-tribunal-superior-eleitoral.jpg",
+     "sha256": "b74333c0c1bc6b4b83055139f79f2d521dcc9e1d73b56b1185941f0e0d6f2ab5",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-007",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-007-tribunal-superior-do-trabalho.jpg",
+     "sha256": "2dd36dd5cbab27eaae27de91a23db646f697402d2b9d5fa0cf17626e2c901694",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-008",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-008-tribunal-de-contas-da-uniao.jpg",
+     "sha256": "507b4ef7a36cc7383ed7abe8c6e2c1bd59689fb5e1f1bf56ea54d091844308a4",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-009",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-009-procuradoria-geral-da-republica.jpg",
+     "sha256": "b14a58c21a4adc2a4d39942f7236f073abb6dc4e8fbaa81adb023deefae925b4",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-010",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-010-defensoria-publica-da-uniao.jpg",
+     "sha256": "df232331aa04fb61e8e265a22dbc1ba0660c9051d34896023b57b3042b46c424",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-011",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-011-advocacia-geral-da-uniao.jpg",
+     "sha256": "cab0a20ab1d12e5e4fdb8afb06ec5a65025956bd4083cb2a6ad79ce4759a52fd",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-012",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-012-policia-federal-sede.jpg",
+     "sha256": "45ed31350caf3b78546f183d45bbacda8741535ffa5e9a93f23f238beae0442a",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-013",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-013-policia-rodoviaria-federal-sede.jpg",
+     "sha256": "4178e45337c230558c76ec866ae7b8c6b23014d92653a1a83c990abc8cadf83f",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-014",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-014-universidade-corporativa-prf.jpg",
+     "sha256": "6c4d7aa39989d5fb63f83988a8012b73e59138a67b5368cef484d9f1e79441e4",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-015",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-015-ministerio-da-justica-e-seguranca-publica.jpg",
+     "sha256": "dcceef177fb6c61cda5c432ab985d4e9e3019f9292617660607e2eb613600a73",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-016",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-017",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-017-banco-central-do-brasil.jpg",
+     "sha256": "6464ae4f0d8de93612760a6edd8cfa0c5d54d3ed4d0f71d9d66b4ac82309576c",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-018",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-018-ibge.jpg",
+     "sha256": "1263b1437cc7a74ce626349290007cb62d711dca137db3f7857f3715fe8add94",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-019",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-019-receita-federal.jpg",
+     "sha256": "a9bfbde84152724255801575a8563ff5a4e6cb0fc4ae19d97301d898769e3a53",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-020",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-020-inss.jpg",
+     "sha256": "90caa3448d48aa7559f072a9c218e3e5c6e4cd96b20741836f5f35cef6772869",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-021",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-021-fiocruz.jpg",
+     "sha256": "2d6545abb19000c6c07340589d0e6adf133a71e0371f2d2b52fdcf46cd7402d6",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-022",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-023",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-023-ministerio-da-educacao.jpg",
+     "sha256": "424e7449969ad5cbd773987baca3e0e1cd642aad70fbbf624e505429c10268d7",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-024",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-024-policia-civil-acre.jpg",
+     "sha256": "937de69166e622b869cf2035100f2c28a5d80ec52c7dbf34ebb75f338f86669a",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-025",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-026",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-027",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-027-policia-civil-amazonas.jpg",
+     "sha256": "99941d43591db16815f130636361089b30e81a55b9d0d72492f3855deaee73a2",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-028",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-028-policia-civil-bahia.jpg",
+     "sha256": "820b0e3ea12f33d7263c9f414b6a3a9b1a441f5bfe32b8dc194c81bb00545bfa",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-029",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-029-policia-civil-ceara.jpg",
+     "sha256": "a5a98e90506e9d4b57279a848ef0284e10590023baf449f44c46da94db708e35",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-030",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-031",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-032",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-033",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-033-policia-civil-maranhao.jpg",
+     "sha256": "3808d52c557edee4109ecd63a2a33cbd6a5d3f3c110440327b204907293f0175",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-034",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-034-policia-civil-mato-grosso.jpg",
+     "sha256": "87b9158dd1963221f092d087b61a54179c09d99247834c81380c844ff2b3b57a",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-035",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-035-policia-civil-mato-grosso-do-sul.jpg",
+     "sha256": "56838701fa82a4c8cee400165cff754ea4870c9cbff1ee8ba318e16a803a9e3e",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-036",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-036-policia-civil-minas-gerais.jpg",
+     "sha256": "656694423f37e5b9a1ad7d9e79ebe250801f3c923526442c7bea8f785da6037d",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-037",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-037-policia-civil-para.jpg",
+     "sha256": "ec6eea05fdfca1da47f9905112a29e558267988f83913ccfccf4cd911248bf85",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-038",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-039",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-039-policia-civil-parana.jpg",
+     "sha256": "0bca557e0cbb8a573b348fbc42ca5f92515d28aa8aadf5ff5690a05e8be59190",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-040",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-040-policia-civil-pernambuco.jpg",
+     "sha256": "1b562634ad784443bda0c85823edc360a680295d6adb0956dfc354db883be7c6",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-041",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-042",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-042-policia-civil-rio-de-janeiro.jpg",
+     "sha256": "73fa0eafeae113de01e6eb714b1571177c706c082ef251207b618b9356807b39",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-043",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-043-policia-civil-rio-grande-do-norte.jpg",
+     "sha256": "67986a23d0ea10ef473a8e0708ef717f89c21726f4e675e914f616e20cac2390",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-044",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "BV-INS-044-policia-civil-rio-grande-do-sul.jpg",
+     "sha256": "0c1461aadaa621b78e7af787b3365361a27d961af2f427e5d94d96ad2dd14b73",
+     "status": "concluido",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-045",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-046",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-047",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-048",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-049",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-INS-050",
+   "versoes": [
+    {
+     "manifesto": "BV-INS-Manifesto.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "pendente",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-INS-Manifesto-IA-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "",
+     "historica": false
+    }
+   ]
+  }
+ ],
+ "reconciliadas_por_hash": [],
+ "arquivos_na_pasta": 50,
+ "lacunas_de_sequencia": [],
+ "resumo": {
+  "importadas": 50,
+  "promovidas": 0,
+  "ja_importadas": 0,
+  "duplicadas": 0,
+  "conflitos": 0,
+  "invalidas": 0,
+  "integridade": 0,
+  "excecoes": 0,
+  "arquivos_sem_manifesto": 0,
+  "ausentes": 13,
+  "nao_depositadas": 15,
+  "versoes_alternativas": 50,
+  "reconciliadas_por_hash": 0,
+  "lacunas_de_sequencia": 0
+ },
+ "armazenamento": {
+  "imagens_no_catalogo": 271,
+  "bytes_variantes": 78693954,
+  "mb_variantes": 78.69,
+  "limite_gratuito_r2_gb": 10,
+  "uso_do_limite_pct": 0.7869
+ }
+}

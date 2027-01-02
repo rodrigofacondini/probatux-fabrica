@@ -1,0 +1,173 @@
+{
+ "lote": "04",
+ "nome_lote": "Saúde, Ciência e Meio Ambiente",
+ "manifesto": "MANIFESTO-BV-AMB-LOTE-04.json",
+ "linhas": 50,
+ "gerado_em": "2027-01-02T01:30:40.283415Z",
+ "importadas": [
+  "BV-AMB-001",
+  "BV-AMB-002",
+  "BV-AMB-003",
+  "BV-AMB-004",
+  "BV-AMB-005",
+  "BV-AMB-006",
+  "BV-AMB-007",
+  "BV-AMB-008",
+  "BV-AMB-009",
+  "BV-AMB-010",
+  "BV-AMB-011",
+  "BV-AMB-012",
+  "BV-AMB-013",
+  "BV-AMB-014",
+  "BV-AMB-015",
+  "BV-AMB-016",
+  "BV-AMB-017",
+  "BV-AMB-018",
+  "BV-AMB-019",
+  "BV-AMB-020",
+  "BV-AMB-021",
+  "BV-AMB-022",
+  "BV-AMB-023",
+  "BV-AMB-024",
+  "BV-AMB-025",
+  "BV-AMB-026",
+  "BV-AMB-027",
+  "BV-AMB-028",
+  "BV-AMB-029",
+  "BV-AMB-030",
+  "BV-AMB-031",
+  "BV-AMB-032",
+  "BV-AMB-033",
+  "BV-AMB-034",
+  "BV-AMB-035",
+  "BV-AMB-036",
+  "BV-AMB-037",
+  "BV-AMB-038",
+  "BV-AMB-039",
+  "BV-AMB-040",
+  "BV-AMB-041",
+  "BV-AMB-042",
+  "BV-AMB-043",
+  "BV-AMB-044",
+  "BV-AMB-045",
+  "BV-AMB-046",
+  "BV-AMB-047",
+  "BV-AMB-048",
+  "BV-AMB-049",
+  "BV-AMB-050"
+ ],
+ "promovidas": [],
+ "ja_importadas": [],
+ "duplicadas": [],
+ "conflitos": [],
+ "invalidas": [],
+ "integridade": [],
+ "excecoes": [],
+ "arquivos_sem_manifesto": [
+  {
+   "arquivo": "BV-AMB-020-inovacao-cientifica.png",
+   "bytes": 2187981,
+   "sha256": "b91c78a4d9b5618def06446c585f886ca4831ce130bf4f1c64a6743533df30eb",
+   "candidato_id": null
+  },
+  {
+   "arquivo": "BV-AMB-030-reflorestamento.png",
+   "bytes": 3373463,
+   "sha256": "57ad2cba80470fb614b2bf16945525098a85a8035d145bca42ddcecc5d2ca1a7",
+   "candidato_id": null
+  },
+  {
+   "arquivo": "BV-AMB-045-coleta-seletiva.png",
+   "bytes": 2587538,
+   "sha256": "7aaba441409faa649c98dd265246bc9f5b992061dc12085a64e0f52807bc10b5",
+   "candidato_id": null
+  }
+ ],
+ "ausentes": [],
+ "nao_depositadas": [],
+ "versoes_alternativas": [
+  {
+   "id": "BV-AMB-020",
+   "versoes": [
+    {
+     "manifesto": "MANIFESTO-BV-AMB-LOTE-04.json",
+     "arquivo": "BV-AMB-020-inovacao-cientifica-r2.png",
+     "sha256": "5931e61dba72c182bc758d18a79b5d2b79ee60ed3fef9d372a78a1c54b2d0251",
+     "status": "RECOMENDADA_PARA_USO_ILUSTRATIVO",
+     "historica": false
+    },
+    {
+     "manifesto": "MANIFESTO-BV-AMB-LOTE-04.json",
+     "arquivo": "BV-AMB-020-inovacao-cientifica.png",
+     "sha256": "b91c78a4d9b5618def06446c585f886ca4831ce130bf4f1c64a6743533df30eb",
+     "status": "PRESERVADA_NAO_RECOMENDADA_PARA_PUBLICACAO",
+     "historica": true
+    }
+   ]
+  },
+  {
+   "id": "BV-AMB-030",
+   "versoes": [
+    {
+     "manifesto": "MANIFESTO-BV-AMB-LOTE-04.json",
+     "arquivo": "BV-AMB-030-reflorestamento-r2.png",
+     "sha256": "29177f39c5766b07f51811084552ac65bae42628f9d6e9463d2c62fda54cd50b",
+     "status": "RECOMENDADA_PARA_USO_ILUSTRATIVO",
+     "historica": false
+    },
+    {
+     "manifesto": "MANIFESTO-BV-AMB-LOTE-04.json",
+     "arquivo": "BV-AMB-030-reflorestamento.png",
+     "sha256": "57ad2cba80470fb614b2bf16945525098a85a8035d145bca42ddcecc5d2ca1a7",
+     "status": "PRESERVADA_NAO_RECOMENDADA_PARA_PUBLICACAO",
+     "historica": true
+    }
+   ]
+  },
+  {
+   "id": "BV-AMB-045",
+   "versoes": [
+    {
+     "manifesto": "MANIFESTO-BV-AMB-LOTE-04.json",
+     "arquivo": "BV-AMB-045-coleta-seletiva-r2.png",
+     "sha256": "2c548565371b2f3739bb0c89bf9ecab408e66154c36e69af6e1aa8a984a74107",
+     "status": "RECOMENDADA_PARA_USO_ILUSTRATIVO",
+     "historica": false
+    },
+    {
+     "manifesto": "MANIFESTO-BV-AMB-LOTE-04.json",
+     "arquivo": "BV-AMB-045-coleta-seletiva.png",
+     "sha256": "7aaba441409faa649c98dd265246bc9f5b992061dc12085a64e0f52807bc10b5",
+     "status": "PRESERVADA_NAO_RECOMENDADA_PARA_PUBLICACAO",
+     "historica": true
+    }
+   ]
+  }
+ ],
+ "reconciliadas_por_hash": [],
+ "arquivos_na_pasta": 53,
+ "lacunas_de_sequencia": [],
+ "resumo": {
+  "importadas": 50,
+  "promovidas": 0,
+  "ja_importadas": 0,
+  "duplicadas": 0,
+  "conflitos": 0,
+  "invalidas": 0,
+  "integridade": 0,
+  "excecoes": 0,
+  "arquivos_sem_manifesto": 3,
+  "ausentes": 0,
+  "nao_depositadas": 0,
+  "versoes_alternativas": 3,
+  "reconciliadas_por_hash": 0,
+  "lacunas_de_sequencia": 0
+ },
+ "armazenamento": {
+  "imagens_no_catalogo": 371,
+  "bytes_variantes": 111452214,
+  "mb_variantes": 111.45,
+  "limite_gratuito_r2_gb": 10,
+  "uso_do_limite_pct": 1.1145
+ }
+}

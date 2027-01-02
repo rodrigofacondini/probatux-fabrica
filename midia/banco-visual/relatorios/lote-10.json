@@ -1,0 +1,2475 @@
+{
+ "lote": "10",
+ "nome_lote": "Turismo e Patrimônio Mundial",
+ "manifesto": "BV-TMW-L10-Manifesto-CP01.json, BV-TMW-L10-Manifesto-CP02.json, BV-TMW-L10-Manifesto-CP03-Hibrido.json, BV-TMW-L10-Manifesto-CP04-Hibrido.json, BV-TMW-L10-Manifesto-CP05-Hibrido.json, BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+ "linhas": 50,
+ "gerado_em": "2027-01-02T01:22:32.975116Z",
+ "importadas": [
+  "BV-TMW-001",
+  "BV-TMW-002",
+  "BV-TMW-003",
+  "BV-TMW-004",
+  "BV-TMW-005",
+  "BV-TMW-006",
+  "BV-TMW-007",
+  "BV-TMW-008",
+  "BV-TMW-009",
+  "BV-TMW-010",
+  "BV-TMW-011",
+  "BV-TMW-012",
+  "BV-TMW-013",
+  "BV-TMW-014",
+  "BV-TMW-015",
+  "BV-TMW-016",
+  "BV-TMW-017",
+  "BV-TMW-018",
+  "BV-TMW-019",
+  "BV-TMW-020",
+  "BV-TMW-021",
+  "BV-TMW-022",
+  "BV-TMW-023",
+  "BV-TMW-024",
+  "BV-TMW-025",
+  "BV-TMW-026",
+  "BV-TMW-027",
+  "BV-TMW-028",
+  "BV-TMW-029",
+  "BV-TMW-030",
+  "BV-TMW-031",
+  "BV-TMW-032",
+  "BV-TMW-033",
+  "BV-TMW-034",
+  "BV-TMW-035",
+  "BV-TMW-036",
+  "BV-TMW-037",
+  "BV-TMW-038",
+  "BV-TMW-040",
+  "BV-TMW-041",
+  "BV-TMW-042",
+  "BV-TMW-043",
+  "BV-TMW-044",
+  "BV-TMW-045",
+  "BV-TMW-046",
+  "BV-TMW-047",
+  "BV-TMW-048",
+  "BV-TMW-050"
+ ],
+ "promovidas": [],
+ "ja_importadas": [],
+ "duplicadas": [],
+ "conflitos": [],
+ "invalidas": [],
+ "integridade": [],
+ "excecoes": [
+  {
+   "id": "BV-TMW-048",
+   "tipo_imagem": "origem_indeterminada",
+   "motivo": "classificação editorial indeterminada: foto declarada como real, mas faltam: licença reconhecida"
+  }
+ ],
+ "arquivos_sem_manifesto": [
+  {
+   "arquivo": "BV-TMW-039-burj-khalifa-ilustracao-ia.png",
+   "bytes": 2513942,
+   "sha256": "bfe6471e4c57ba77714b2707342739c6830d928692c4177c6b3f48f0f380a052",
+   "candidato_id": "BV-TMW-039"
+  },
+  {
+   "arquivo": "BV-TMW-049-uluru-ilustracao-ia.png",
+   "bytes": 2466926,
+   "sha256": "9226bc22833881d0fb8f4cb206dd13cd08607ca58e8f0de7438ca810d2011a48",
+   "candidato_id": "BV-TMW-049"
+  }
+ ],
+ "ausentes": [],
+ "nao_depositadas": [
+  {
+   "id": "BV-TMW-039",
+   "assunto": "Burj Khalifa",
+   "motivo": "retido/bloqueado/não recomendado: ilustracao_ia_retida_depositada_verificada  "
+  },
+  {
+   "id": "BV-TMW-049",
+   "assunto": "Uluru",
+   "motivo": "retido/bloqueado/não recomendado: ilustracao_ia_retida_depositada_verificada  "
+  }
+ ],
+ "versoes_alternativas": [
+  {
+   "id": "BV-TMW-001",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "BV-TMW-001-eiffel-tower.jpg",
+     "sha256": "9d7437277ec94b0d555258e64046c284aaf354e943521bef92e084dd82a3580a",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "BV-TMW-001-eiffel-tower.jpg",
+     "sha256": "9d7437277ec94b0d555258e64046c284aaf354e943521bef92e084dd82a3580a",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-001-eiffel-tower.jpg",
+     "sha256": "9d7437277ec94b0d555258e64046c284aaf354e943521bef92e084dd82a3580a",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-001-eiffel-tower.jpg",
+     "sha256": "9d7437277ec94b0d555258e64046c284aaf354e943521bef92e084dd82a3580a",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-001-eiffel-tower.jpg",
+     "sha256": "9d7437277ec94b0d555258e64046c284aaf354e943521bef92e084dd82a3580a",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-001-eiffel-tower.jpg",
+     "sha256": "9d7437277ec94b0d555258e64046c284aaf354e943521bef92e084dd82a3580a",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-002",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "BV-TMW-002-museu-do-louvre.jpg",
+     "sha256": "8a31982f4f02e1d45586a385a258d03b0066204f7cb1d85bda00fbe00121d936",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "BV-TMW-002-museu-do-louvre.jpg",
+     "sha256": "8a31982f4f02e1d45586a385a258d03b0066204f7cb1d85bda00fbe00121d936",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-002-museu-do-louvre.jpg",
+     "sha256": "8a31982f4f02e1d45586a385a258d03b0066204f7cb1d85bda00fbe00121d936",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-002-museu-do-louvre.jpg",
+     "sha256": "8a31982f4f02e1d45586a385a258d03b0066204f7cb1d85bda00fbe00121d936",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-002-museu-do-louvre.jpg",
+     "sha256": "8a31982f4f02e1d45586a385a258d03b0066204f7cb1d85bda00fbe00121d936",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-002-museu-do-louvre.jpg",
+     "sha256": "8a31982f4f02e1d45586a385a258d03b0066204f7cb1d85bda00fbe00121d936",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-003",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "BV-TMW-003-big-ben.jpg",
+     "sha256": "9238cff2fa27dd876d43ada629c6e8b14273d7f651a03a19aa7ffc9f575d02e7",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "BV-TMW-003-big-ben.jpg",
+     "sha256": "9238cff2fa27dd876d43ada629c6e8b14273d7f651a03a19aa7ffc9f575d02e7",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-003-big-ben.jpg",
+     "sha256": "9238cff2fa27dd876d43ada629c6e8b14273d7f651a03a19aa7ffc9f575d02e7",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-003-big-ben.jpg",
+     "sha256": "9238cff2fa27dd876d43ada629c6e8b14273d7f651a03a19aa7ffc9f575d02e7",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-003-big-ben.jpg",
+     "sha256": "9238cff2fa27dd876d43ada629c6e8b14273d7f651a03a19aa7ffc9f575d02e7",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-003-big-ben.jpg",
+     "sha256": "9238cff2fa27dd876d43ada629c6e8b14273d7f651a03a19aa7ffc9f575d02e7",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-004",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "BV-TMW-004-stonehenge.jpg",
+     "sha256": "f9f5505d459b8a6d6368dccfc46670da0c86f96b788384babdf512f95325ef50",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "BV-TMW-004-stonehenge.jpg",
+     "sha256": "f9f5505d459b8a6d6368dccfc46670da0c86f96b788384babdf512f95325ef50",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-004-stonehenge.jpg",
+     "sha256": "f9f5505d459b8a6d6368dccfc46670da0c86f96b788384babdf512f95325ef50",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-004-stonehenge.jpg",
+     "sha256": "f9f5505d459b8a6d6368dccfc46670da0c86f96b788384babdf512f95325ef50",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-004-stonehenge.jpg",
+     "sha256": "f9f5505d459b8a6d6368dccfc46670da0c86f96b788384babdf512f95325ef50",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-004-stonehenge.jpg",
+     "sha256": "f9f5505d459b8a6d6368dccfc46670da0c86f96b788384babdf512f95325ef50",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-005",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "BV-TMW-005-coliseu-de-roma.jpg",
+     "sha256": "9156a3a4bd00c43133daa7fd64bf1e238b47b4083787704a64dc4120ad5d38e1",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "BV-TMW-005-coliseu-de-roma.jpg",
+     "sha256": "9156a3a4bd00c43133daa7fd64bf1e238b47b4083787704a64dc4120ad5d38e1",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-005-coliseu-de-roma.jpg",
+     "sha256": "9156a3a4bd00c43133daa7fd64bf1e238b47b4083787704a64dc4120ad5d38e1",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-005-coliseu-de-roma.jpg",
+     "sha256": "9156a3a4bd00c43133daa7fd64bf1e238b47b4083787704a64dc4120ad5d38e1",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-005-coliseu-de-roma.jpg",
+     "sha256": "9156a3a4bd00c43133daa7fd64bf1e238b47b4083787704a64dc4120ad5d38e1",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-005-coliseu-de-roma.jpg",
+     "sha256": "9156a3a4bd00c43133daa7fd64bf1e238b47b4083787704a64dc4120ad5d38e1",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-006",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "BV-TMW-006-torre-de-pisa.jpg",
+     "sha256": "5d2bacfb835f6f427696ac23bdbbab22c792ce6e0c3a107c50417483c605a2ff",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "BV-TMW-006-torre-de-pisa.jpg",
+     "sha256": "5d2bacfb835f6f427696ac23bdbbab22c792ce6e0c3a107c50417483c605a2ff",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-006-torre-de-pisa.jpg",
+     "sha256": "5d2bacfb835f6f427696ac23bdbbab22c792ce6e0c3a107c50417483c605a2ff",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-006-torre-de-pisa.jpg",
+     "sha256": "5d2bacfb835f6f427696ac23bdbbab22c792ce6e0c3a107c50417483c605a2ff",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-006-torre-de-pisa.jpg",
+     "sha256": "5d2bacfb835f6f427696ac23bdbbab22c792ce6e0c3a107c50417483c605a2ff",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-006-torre-de-pisa.jpg",
+     "sha256": "5d2bacfb835f6f427696ac23bdbbab22c792ce6e0c3a107c50417483c605a2ff",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-007",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "BV-TMW-007-veneza.jpg",
+     "sha256": "9e8028baec4996a0672863c122dc5a76e2d68a77d7970bfe5cc2ce662c7f5cde",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "BV-TMW-007-veneza.jpg",
+     "sha256": "9e8028baec4996a0672863c122dc5a76e2d68a77d7970bfe5cc2ce662c7f5cde",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-007-veneza.jpg",
+     "sha256": "9e8028baec4996a0672863c122dc5a76e2d68a77d7970bfe5cc2ce662c7f5cde",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-007-veneza.jpg",
+     "sha256": "9e8028baec4996a0672863c122dc5a76e2d68a77d7970bfe5cc2ce662c7f5cde",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-007-veneza.jpg",
+     "sha256": "9e8028baec4996a0672863c122dc5a76e2d68a77d7970bfe5cc2ce662c7f5cde",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-007-veneza.jpg",
+     "sha256": "9e8028baec4996a0672863c122dc5a76e2d68a77d7970bfe5cc2ce662c7f5cde",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-008",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-008-basilica-de-sao-pedro-ilustracao-ia.png",
+     "sha256": "835e9c7a826fa3c283ba4fd9d2ab77f5e32198391acd06b59a89b96b7fccad2c",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-008-basilica-de-sao-pedro-ilustracao-ia.png",
+     "sha256": "835e9c7a826fa3c283ba4fd9d2ab77f5e32198391acd06b59a89b96b7fccad2c",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-008-basilica-de-sao-pedro-ilustracao-ia.png",
+     "sha256": "835e9c7a826fa3c283ba4fd9d2ab77f5e32198391acd06b59a89b96b7fccad2c",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-008-basilica-de-sao-pedro-ilustracao-ia.png",
+     "sha256": "835e9c7a826fa3c283ba4fd9d2ab77f5e32198391acd06b59a89b96b7fccad2c",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-009",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-009-sagrada-familia-ilustracao-ia.png",
+     "sha256": "3d9f20c43086440fe2d88ed0c3960da8cc8c8327b22818133c0396d90276eb19",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-009-sagrada-familia-ilustracao-ia.png",
+     "sha256": "3d9f20c43086440fe2d88ed0c3960da8cc8c8327b22818133c0396d90276eb19",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-009-sagrada-familia-ilustracao-ia.png",
+     "sha256": "3d9f20c43086440fe2d88ed0c3960da8cc8c8327b22818133c0396d90276eb19",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-009-sagrada-familia-ilustracao-ia.png",
+     "sha256": "3d9f20c43086440fe2d88ed0c3960da8cc8c8327b22818133c0396d90276eb19",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-010",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "BV-TMW-010-alhambra.jpg",
+     "sha256": "7e57a0671a904a9291c4347e3d77ff3eaaf38cc182119d42993e358d95afe41c",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "BV-TMW-010-alhambra.jpg",
+     "sha256": "7e57a0671a904a9291c4347e3d77ff3eaaf38cc182119d42993e358d95afe41c",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-010-alhambra.jpg",
+     "sha256": "7e57a0671a904a9291c4347e3d77ff3eaaf38cc182119d42993e358d95afe41c",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-010-alhambra.jpg",
+     "sha256": "7e57a0671a904a9291c4347e3d77ff3eaaf38cc182119d42993e358d95afe41c",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-010-alhambra.jpg",
+     "sha256": "7e57a0671a904a9291c4347e3d77ff3eaaf38cc182119d42993e358d95afe41c",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-010-alhambra.jpg",
+     "sha256": "7e57a0671a904a9291c4347e3d77ff3eaaf38cc182119d42993e358d95afe41c",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-011",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "BV-TMW-011-portao-de-brandemburgo.jpg",
+     "sha256": "47bf5979e950dffe7a968abd9830b1015b5bec58f129e835df279d04584e5eb4",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "BV-TMW-011-portao-de-brandemburgo.jpg",
+     "sha256": "47bf5979e950dffe7a968abd9830b1015b5bec58f129e835df279d04584e5eb4",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-011-portao-de-brandemburgo.jpg",
+     "sha256": "47bf5979e950dffe7a968abd9830b1015b5bec58f129e835df279d04584e5eb4",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-011-portao-de-brandemburgo.jpg",
+     "sha256": "47bf5979e950dffe7a968abd9830b1015b5bec58f129e835df279d04584e5eb4",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-011-portao-de-brandemburgo.jpg",
+     "sha256": "47bf5979e950dffe7a968abd9830b1015b5bec58f129e835df279d04584e5eb4",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-011-portao-de-brandemburgo.jpg",
+     "sha256": "47bf5979e950dffe7a968abd9830b1015b5bec58f129e835df279d04584e5eb4",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-012",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-012-castelo-neuschwanstein-ilustracao-ia.png",
+     "sha256": "3bc8787b212327a396b1b7574834798524948eaf2b4f5159c6a661e995fe400f",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-012-castelo-neuschwanstein-ilustracao-ia.png",
+     "sha256": "3bc8787b212327a396b1b7574834798524948eaf2b4f5159c6a661e995fe400f",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-012-castelo-neuschwanstein-ilustracao-ia.png",
+     "sha256": "3bc8787b212327a396b1b7574834798524948eaf2b4f5159c6a661e995fe400f",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-012-castelo-neuschwanstein-ilustracao-ia.png",
+     "sha256": "3bc8787b212327a396b1b7574834798524948eaf2b4f5159c6a661e995fe400f",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-013",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-013-torre-de-belem-ilustracao-ia.png",
+     "sha256": "ed902c359f4090817bf19fe04b33bcefec10eb215fd1d24a42673566f16b1490",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-013-torre-de-belem-ilustracao-ia.png",
+     "sha256": "ed902c359f4090817bf19fe04b33bcefec10eb215fd1d24a42673566f16b1490",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-013-torre-de-belem-ilustracao-ia.png",
+     "sha256": "ed902c359f4090817bf19fe04b33bcefec10eb215fd1d24a42673566f16b1490",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-013-torre-de-belem-ilustracao-ia.png",
+     "sha256": "ed902c359f4090817bf19fe04b33bcefec10eb215fd1d24a42673566f16b1490",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-014",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-014-acropole-de-atenas-ilustracao-ia.png",
+     "sha256": "192ac56d3745c88acee6ff4bd3430846c8267a74b0785f7be9ddf59382f5985e",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-014-acropole-de-atenas-ilustracao-ia.png",
+     "sha256": "192ac56d3745c88acee6ff4bd3430846c8267a74b0785f7be9ddf59382f5985e",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-014-acropole-de-atenas-ilustracao-ia.png",
+     "sha256": "192ac56d3745c88acee6ff4bd3430846c8267a74b0785f7be9ddf59382f5985e",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-014-acropole-de-atenas-ilustracao-ia.png",
+     "sha256": "192ac56d3745c88acee6ff4bd3430846c8267a74b0785f7be9ddf59382f5985e",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-015",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-015-catedral-sao-basilio-ilustracao-ia.png",
+     "sha256": "eaa4bb0122d9deb48967cf25d4c9423daeddc530a662b3aee0e72d9dbf86b041",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-015-catedral-sao-basilio-ilustracao-ia.png",
+     "sha256": "eaa4bb0122d9deb48967cf25d4c9423daeddc530a662b3aee0e72d9dbf86b041",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-015-catedral-sao-basilio-ilustracao-ia.png",
+     "sha256": "eaa4bb0122d9deb48967cf25d4c9423daeddc530a662b3aee0e72d9dbf86b041",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-015-catedral-sao-basilio-ilustracao-ia.png",
+     "sha256": "eaa4bb0122d9deb48967cf25d4c9423daeddc530a662b3aee0e72d9dbf86b041",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-016",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "BV-TMW-016-estatua-da-liberdade.jpg",
+     "sha256": "5fb4fda60256b7921826182a31f9929479926dbe7b946e0a3dcc66752fb2b8b3",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-016-estatua-da-liberdade.jpg",
+     "sha256": "5fb4fda60256b7921826182a31f9929479926dbe7b946e0a3dcc66752fb2b8b3",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-016-estatua-da-liberdade.jpg",
+     "sha256": "5fb4fda60256b7921826182a31f9929479926dbe7b946e0a3dcc66752fb2b8b3",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-016-estatua-da-liberdade.jpg",
+     "sha256": "5fb4fda60256b7921826182a31f9929479926dbe7b946e0a3dcc66752fb2b8b3",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-016-estatua-da-liberdade.jpg",
+     "sha256": "5fb4fda60256b7921826182a31f9929479926dbe7b946e0a3dcc66752fb2b8b3",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-017",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-017-times-square-ilustracao-ia.png",
+     "sha256": "3b352e076288a160d5e9a88e7834137ac27972a5e5ff3a197abad7696b872b08",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-017-times-square-ilustracao-ia.png",
+     "sha256": "3b352e076288a160d5e9a88e7834137ac27972a5e5ff3a197abad7696b872b08",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-017-times-square-ilustracao-ia.png",
+     "sha256": "3b352e076288a160d5e9a88e7834137ac27972a5e5ff3a197abad7696b872b08",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-017-times-square-ilustracao-ia.png",
+     "sha256": "3b352e076288a160d5e9a88e7834137ac27972a5e5ff3a197abad7696b872b08",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-018",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "BV-TMW-018-grand-canyon.jpg",
+     "sha256": "5560cda1bd40bba6d7053c4e436c5bc0fea1b7784284292532757495b3dbc243",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-018-grand-canyon.jpg",
+     "sha256": "5560cda1bd40bba6d7053c4e436c5bc0fea1b7784284292532757495b3dbc243",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-018-grand-canyon.jpg",
+     "sha256": "5560cda1bd40bba6d7053c4e436c5bc0fea1b7784284292532757495b3dbc243",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-018-grand-canyon.jpg",
+     "sha256": "5560cda1bd40bba6d7053c4e436c5bc0fea1b7784284292532757495b3dbc243",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-018-grand-canyon.jpg",
+     "sha256": "5560cda1bd40bba6d7053c4e436c5bc0fea1b7784284292532757495b3dbc243",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-019",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-019-ponte-golden-gate-ilustracao-ia.png",
+     "sha256": "5e34b58fb184f22a8fb3069489bbd26f067b5d876f7ad41b72db036e6c3493bc",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-019-ponte-golden-gate-ilustracao-ia.png",
+     "sha256": "5e34b58fb184f22a8fb3069489bbd26f067b5d876f7ad41b72db036e6c3493bc",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-019-ponte-golden-gate-ilustracao-ia.png",
+     "sha256": "5e34b58fb184f22a8fb3069489bbd26f067b5d876f7ad41b72db036e6c3493bc",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-019-ponte-golden-gate-ilustracao-ia.png",
+     "sha256": "5e34b58fb184f22a8fb3069489bbd26f067b5d876f7ad41b72db036e6c3493bc",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-020",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-020-cataratas-niagara-ilustracao-ia.png",
+     "sha256": "29a0e4054cc3b0a4542ca5652bd80f0bd992fe056501286a813e9b97e46f0bf0",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-020-cataratas-niagara-ilustracao-ia.png",
+     "sha256": "29a0e4054cc3b0a4542ca5652bd80f0bd992fe056501286a813e9b97e46f0bf0",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-020-cataratas-niagara-ilustracao-ia.png",
+     "sha256": "29a0e4054cc3b0a4542ca5652bd80f0bd992fe056501286a813e9b97e46f0bf0",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-020-cataratas-niagara-ilustracao-ia.png",
+     "sha256": "29a0e4054cc3b0a4542ca5652bd80f0bd992fe056501286a813e9b97e46f0bf0",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-021",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-021-parque-banff-ilustracao-ia.png",
+     "sha256": "ea95fa1148c13ca8048ee9d0820ccb90b5e08e20b3d21ff2f479138ea063c66a",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-021-parque-banff-ilustracao-ia.png",
+     "sha256": "ea95fa1148c13ca8048ee9d0820ccb90b5e08e20b3d21ff2f479138ea063c66a",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-021-parque-banff-ilustracao-ia.png",
+     "sha256": "ea95fa1148c13ca8048ee9d0820ccb90b5e08e20b3d21ff2f479138ea063c66a",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-021-parque-banff-ilustracao-ia.png",
+     "sha256": "ea95fa1148c13ca8048ee9d0820ccb90b5e08e20b3d21ff2f479138ea063c66a",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-022",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-022-chichen-itza-ilustracao-ia.png",
+     "sha256": "e5111f06a2e7e464839fe67f625bce623420fe32d85761f3b6a3f973f2fdf802",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-022-chichen-itza-ilustracao-ia.png",
+     "sha256": "e5111f06a2e7e464839fe67f625bce623420fe32d85761f3b6a3f973f2fdf802",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-022-chichen-itza-ilustracao-ia.png",
+     "sha256": "e5111f06a2e7e464839fe67f625bce623420fe32d85761f3b6a3f973f2fdf802",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-023",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-023-machu-picchu-ilustracao-ia.png",
+     "sha256": "d6bc205640aa15fec2a0a2c63dbec8e74daf05e816d1a6139c4ad239b8288baa",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-023-machu-picchu-ilustracao-ia.png",
+     "sha256": "d6bc205640aa15fec2a0a2c63dbec8e74daf05e816d1a6139c4ad239b8288baa",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-023-machu-picchu-ilustracao-ia.png",
+     "sha256": "d6bc205640aa15fec2a0a2c63dbec8e74daf05e816d1a6139c4ad239b8288baa",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-024",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-024-salar-de-uyuni-ilustracao-ia.png",
+     "sha256": "790f4aa1bf4b2126f4398d568db8d5a21fbe00c42d5ee6e23400110aba8bcb6e",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-024-salar-de-uyuni-ilustracao-ia.png",
+     "sha256": "790f4aa1bf4b2126f4398d568db8d5a21fbe00c42d5ee6e23400110aba8bcb6e",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-024-salar-de-uyuni-ilustracao-ia.png",
+     "sha256": "790f4aa1bf4b2126f4398d568db8d5a21fbe00c42d5ee6e23400110aba8bcb6e",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-025",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-025-deserto-atacama-ilustracao-ia.png",
+     "sha256": "78c3aa848ad1626f93967a605cac59aa7f8416fb42f5487128ba4ad38153984c",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-025-deserto-atacama-ilustracao-ia.png",
+     "sha256": "78c3aa848ad1626f93967a605cac59aa7f8416fb42f5487128ba4ad38153984c",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-025-deserto-atacama-ilustracao-ia.png",
+     "sha256": "78c3aa848ad1626f93967a605cac59aa7f8416fb42f5487128ba4ad38153984c",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-026",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-026-grande-muralha-china-ilustracao-ia.png",
+     "sha256": "68487b3ac7324ac4bffb312bd9918852f5c331b8c249354cc7c8776b06031811",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-026-grande-muralha-china-ilustracao-ia.png",
+     "sha256": "68487b3ac7324ac4bffb312bd9918852f5c331b8c249354cc7c8776b06031811",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-026-grande-muralha-china-ilustracao-ia.png",
+     "sha256": "68487b3ac7324ac4bffb312bd9918852f5c331b8c249354cc7c8776b06031811",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-027",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-027-cidade-proibida-ilustracao-ia.png",
+     "sha256": "7b43ddd3a5c9f289bad99e2e5567a55801955461a8a8f114cd56fa607a239a87",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-027-cidade-proibida-ilustracao-ia.png",
+     "sha256": "7b43ddd3a5c9f289bad99e2e5567a55801955461a8a8f114cd56fa607a239a87",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-027-cidade-proibida-ilustracao-ia.png",
+     "sha256": "7b43ddd3a5c9f289bad99e2e5567a55801955461a8a8f114cd56fa607a239a87",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-028",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-028-exercito-terracota-ilustracao-ia.png",
+     "sha256": "c08163071705e011adcbc7e4ef0ca3aed22d066ba6bd92a47e10f8ed753798a2",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-028-exercito-terracota-ilustracao-ia.png",
+     "sha256": "c08163071705e011adcbc7e4ef0ca3aed22d066ba6bd92a47e10f8ed753798a2",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-028-exercito-terracota-ilustracao-ia.png",
+     "sha256": "c08163071705e011adcbc7e4ef0ca3aed22d066ba6bd92a47e10f8ed753798a2",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-029",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-029-taj-mahal-ilustracao-ia.png",
+     "sha256": "3aed5a43156af8941e9f3845fb96ea67f190b7a213f2c47ec042e2dc2ca69f38",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-029-taj-mahal-ilustracao-ia.png",
+     "sha256": "3aed5a43156af8941e9f3845fb96ea67f190b7a213f2c47ec042e2dc2ca69f38",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-029-taj-mahal-ilustracao-ia.png",
+     "sha256": "3aed5a43156af8941e9f3845fb96ea67f190b7a213f2c47ec042e2dc2ca69f38",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-030",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-030-forte-vermelho-delhi-ilustracao-ia.png",
+     "sha256": "395dc722936c1be5ab108f2cb95b4385f7e02d2979c6ddd7dbe9cce6a53b7eeb",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-030-forte-vermelho-delhi-ilustracao-ia.png",
+     "sha256": "395dc722936c1be5ab108f2cb95b4385f7e02d2979c6ddd7dbe9cce6a53b7eeb",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-030-forte-vermelho-delhi-ilustracao-ia.png",
+     "sha256": "395dc722936c1be5ab108f2cb95b4385f7e02d2979c6ddd7dbe9cce6a53b7eeb",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-031",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-031-monte-fuji-ilustracao-ia.png",
+     "sha256": "62faade99769a4d79515602050be74a35dc7d196bd03c231b588905b4ab7e4fa",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-031-monte-fuji-ilustracao-ia.png",
+     "sha256": "62faade99769a4d79515602050be74a35dc7d196bd03c231b588905b4ab7e4fa",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-031-monte-fuji-ilustracao-ia.png",
+     "sha256": "62faade99769a4d79515602050be74a35dc7d196bd03c231b588905b4ab7e4fa",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-032",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-032-templo-kinkaku-ji-ilustracao-ia.png",
+     "sha256": "1d224aa915e6ddf43e5b54f183b60175ef734aef8d6fa976884588d9422a7733",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-032-templo-kinkaku-ji-ilustracao-ia.png",
+     "sha256": "1d224aa915e6ddf43e5b54f183b60175ef734aef8d6fa976884588d9422a7733",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-033",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-033-palacio-gyeongbokgung-ilustracao-ia.png",
+     "sha256": "78e88798af8d5bd81a7357574b326996614f9dfcc2ad67c9ba3dd57a4907aa72",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-033-palacio-gyeongbokgung-ilustracao-ia.png",
+     "sha256": "78e88798af8d5bd81a7357574b326996614f9dfcc2ad67c9ba3dd57a4907aa72",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-034",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-034-marina-bay-sands-ilustracao-ia.png",
+     "sha256": "c1433b6512a50fd6d94f092d52fc5d7db789982651d67d0eba30ca67e5df5d97",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-034-marina-bay-sands-ilustracao-ia.png",
+     "sha256": "c1433b6512a50fd6d94f092d52fc5d7db789982651d67d0eba30ca67e5df5d97",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-035",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-035-angkor-wat-ilustracao-ia.png",
+     "sha256": "b0e5ab139ca65cc52a7253322bf987acb45fc1ca0a409164199bc63f6c7c03c9",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-035-angkor-wat-ilustracao-ia.png",
+     "sha256": "b0e5ab139ca65cc52a7253322bf987acb45fc1ca0a409164199bc63f6c7c03c9",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-036",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-036-grande-palacio-bangkok-ilustracao-ia.png",
+     "sha256": "5eafdabf33116c1bb2b63ba5cb67128fd2305d8cd1f41086269ef74a9e4e482a",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-036-grande-palacio-bangkok-ilustracao-ia.png",
+     "sha256": "5eafdabf33116c1bb2b63ba5cb67128fd2305d8cd1f41086269ef74a9e4e482a",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-037",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-037-baia-ha-long-ilustracao-ia.png",
+     "sha256": "463ebdc9b7207be9023a96e3b312b5a4c44fb30ce7701739f16d60c88ea8f0f0",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-037-baia-ha-long-ilustracao-ia.png",
+     "sha256": "463ebdc9b7207be9023a96e3b312b5a4c44fb30ce7701739f16d60c88ea8f0f0",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-038",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-038-petra-ilustracao-ia.png",
+     "sha256": "6575a2eb44f0c50052593e3f04a99e0ef67bb878ee137b044da6752c0400606b",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-038-petra-ilustracao-ia.png",
+     "sha256": "6575a2eb44f0c50052593e3f04a99e0ef67bb878ee137b044da6752c0400606b",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-039",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "RETIDO_DIREITOS_NAO_COMPROVADOS",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "RETIDO_DIREITOS_NAO_COMPROVADOS",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "RETIDO_DIREITOS_NAO_COMPROVADOS",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "RETIDO_DIREITOS_NAO_COMPROVADOS",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-039-burj-khalifa-ilustracao-ia.png",
+     "sha256": "bfe6471e4c57ba77714b2707342739c6830d928692c4177c6b3f48f0f380a052",
+     "status": "ILUSTRACAO_IA_RETIDA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-039-burj-khalifa-ilustracao-ia.png",
+     "sha256": "bfe6471e4c57ba77714b2707342739c6830d928692c4177c6b3f48f0f380a052",
+     "status": "ILUSTRACAO_IA_RETIDA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-040",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-040-capadocia-ilustracao-ia.png",
+     "sha256": "74a3d36d1507e22b7daac1b0208e329754a3c94d7303ece04c67170ee55c85c3",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-040-capadocia-ilustracao-ia.png",
+     "sha256": "74a3d36d1507e22b7daac1b0208e329754a3c94d7303ece04c67170ee55c85c3",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-041",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-041-piramides-gize-ilustracao-ia.png",
+     "sha256": "03a3cf2b9abe3cb1d4287db534e6dc4eff8b03c0180437a725c34f4cbc1af9f5",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-041-piramides-gize-ilustracao-ia.png",
+     "sha256": "03a3cf2b9abe3cb1d4287db534e6dc4eff8b03c0180437a725c34f4cbc1af9f5",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-042",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-042-esfinge-gize-ilustracao-ia.png",
+     "sha256": "0ef084f48a6860bb9f8ddab8ae17342352a2a5abd279c2fc829b8ec8a5c701a3",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-043",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-043-templo-abu-simbel-ilustracao-ia.png",
+     "sha256": "476c8ae235844a622d280cef74424ecac09a191a3f212da91517ec24653143a5",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-044",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-044-monte-kilimanjaro-ilustracao-ia.png",
+     "sha256": "e4c7b014df8a6ccab800d890702b13447f420171b2e2e30ee6169ff9b5562a61",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-045",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-045-montanha-da-mesa-ilustracao-ia.png",
+     "sha256": "e3c68430f312c6ec5c832ccfc54ad285e4a4e8dd08612c91851693d347a400f8",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-046",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-046-cataratas-vitoria-ilustracao-ia.png",
+     "sha256": "5a9ec08dc4acd2b6764c6fba2510fdbeb68edb6fd44ae98f6d78161b1fd68e2a",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-047",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-047-opera-sydney-ilustracao-ia.png",
+     "sha256": "c481f7b9f338acf310e8da4e690d28bd3cb94ba667f4b4494d21b2bb678d36cd",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-048",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "BV-TMW-048-grande-barreira-corais.jpg",
+     "sha256": "f5b95bdc54a4e1913c69ce5759b28c2137ffe00a2b0cf9003247cb89e7daf7ea",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "BV-TMW-048-grande-barreira-corais.jpg",
+     "sha256": "f5b95bdc54a4e1913c69ce5759b28c2137ffe00a2b0cf9003247cb89e7daf7ea",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "BV-TMW-048-grande-barreira-corais.jpg",
+     "sha256": "f5b95bdc54a4e1913c69ce5759b28c2137ffe00a2b0cf9003247cb89e7daf7ea",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "BV-TMW-048-grande-barreira-corais.jpg",
+     "sha256": "f5b95bdc54a4e1913c69ce5759b28c2137ffe00a2b0cf9003247cb89e7daf7ea",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-048-grande-barreira-corais.jpg",
+     "sha256": "f5b95bdc54a4e1913c69ce5759b28c2137ffe00a2b0cf9003247cb89e7daf7ea",
+     "status": "DEPOSITADO_INTEGRIDADE_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-049",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "RETIDO_DIREITOS_NAO_COMPROVADOS",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "RETIDO_DIREITOS_NAO_COMPROVADOS",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "RETIDO_DIREITOS_NAO_COMPROVADOS",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "RETIDO_DIREITOS_NAO_COMPROVADOS",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "RETIDO_DIREITOS_NAO_COMPROVADOS",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-049-uluru-ilustracao-ia.png",
+     "sha256": "9226bc22833881d0fb8f4cb206dd13cd08607ca58e8f0de7438ca810d2011a48",
+     "status": "ILUSTRACAO_IA_RETIDA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-TMW-050",
+   "versoes": [
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP02.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP03-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP04-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP05-Hibrido.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "PENDENTE_MATERIALIZACAO",
+     "historica": false
+    },
+    {
+     "manifesto": "BV-TMW-L10-Manifesto-CP06-Hibrido.json",
+     "arquivo": "BV-TMW-050-milford-sound-ilustracao-ia.png",
+     "sha256": "c11342ee843c95b2e155a80f2460f8c571421febcb23ccbcb4e8d9e995f970df",
+     "status": "ILUSTRACAO_IA_DEPOSITADA_VERIFICADA",
+     "historica": false
+    }
+   ]
+  }
+ ],
+ "reconciliadas_por_hash": [],
+ "arquivos_na_pasta": 50,
+ "lacunas_de_sequencia": [],
+ "resumo": {
+  "importadas": 48,
+  "promovidas": 0,
+  "ja_importadas": 0,
+  "duplicadas": 0,
+  "conflitos": 0,
+  "invalidas": 0,
+  "integridade": 0,
+  "excecoes": 1,
+  "arquivos_sem_manifesto": 2,
+  "ausentes": 0,
+  "nao_depositadas": 2,
+  "versoes_alternativas": 50,
+  "reconciliadas_por_hash": 0,
+  "lacunas_de_sequencia": 0
+ },
+ "armazenamento": {
+  "imagens_no_catalogo": 98,
+  "bytes_variantes": 26215392,
+  "mb_variantes": 26.22,
+  "limite_gratuito_r2_gb": 10,
+  "uso_do_limite_pct": 0.2622
+ }
+}

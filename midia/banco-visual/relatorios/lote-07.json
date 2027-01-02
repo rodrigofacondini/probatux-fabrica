@@ -1,0 +1,587 @@
+{
+ "lote": "07",
+ "nome_lote": "Capitais Brasileiras",
+ "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json, PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+ "linhas": 27,
+ "gerado_em": "2027-01-02T01:26:26.912364Z",
+ "importadas": [
+  "BV-CAP-001",
+  "BV-CAP-002",
+  "BV-CAP-003",
+  "BV-CAP-004",
+  "BV-CAP-005",
+  "BV-CAP-006",
+  "BV-CAP-007",
+  "BV-CAP-008",
+  "BV-CAP-009",
+  "BV-CAP-010",
+  "BV-CAP-011",
+  "BV-CAP-012",
+  "BV-CAP-013",
+  "BV-CAP-014",
+  "BV-CAP-015",
+  "BV-CAP-016",
+  "BV-CAP-017",
+  "BV-CAP-018",
+  "BV-CAP-019",
+  "BV-CAP-020",
+  "BV-CAP-021",
+  "BV-CAP-022",
+  "BV-CAP-023",
+  "BV-CAP-024",
+  "BV-CAP-025",
+  "BV-CAP-026",
+  "BV-CAP-027"
+ ],
+ "promovidas": [],
+ "ja_importadas": [],
+ "duplicadas": [],
+ "conflitos": [],
+ "invalidas": [],
+ "integridade": [],
+ "excecoes": [],
+ "arquivos_sem_manifesto": [],
+ "ausentes": [],
+ "nao_depositadas": [],
+ "versoes_alternativas": [
+  {
+   "id": "BV-CAP-001",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-001-rio-branco-ac-ia.png",
+     "sha256": "1da4faf709759ba2a680f4c4998cd8bd0eec945e449e1ffe4a0db7a4c7ec2c2f",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-002",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-002-macapa-ap-ia.png",
+     "sha256": "eb90d9b7b593b17f576158573654e79f7b3e341cdc7e4348315c32d483cc07e7",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-003",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-003-manaus-am-ia.png",
+     "sha256": "1a66df654a87b4cd2485d2a6299cf4d7d960a13e799eacd61dc1c2cde968a3de",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-004",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-004-belem-pa-ia.png",
+     "sha256": "ba09933c0692a6fd06979193b962cd2a9bdd1d9b50df89a9dd6d6bd2b3728f92",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-005",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-005-porto-velho-ro-ia.png",
+     "sha256": "b898062b6358aeec34cdab6f825fcd583e8a6e5ab77bb378ce6cb73b39458184",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-006",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-006-boa-vista-rr-ia.png",
+     "sha256": "e088098d7ed58b4816aaae74a05f26b36a2a22274647ab12d18fcbcdec02fcde",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-007",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-007-palmas-to-ia.png",
+     "sha256": "cf6fadce65d7815104fb857496fddd2eae281a90f17d4e3d20e9a89275058189",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-008",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-008-maceio-al-ia.png",
+     "sha256": "95f9f6c2e517d55f45ae02ba31792d273e235d91d6aea8d9cebab6e023ed14ab",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-009",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-009-salvador-ba-ia.png",
+     "sha256": "4408127c764488c274abccdff21dfa34abd1fcc746035a3bebdf5ecc7908e759",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-010",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-010-fortaleza-ce-ia.png",
+     "sha256": "9c1ad9e5e7b9b3d3f684c0356be9ea2a108fa2f02a8e9bc307893e0087d70456",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-011",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-011-sao-luis-ma-ia.png",
+     "sha256": "2aff9335b4aca26dc191f0b8681eba68ecc587b9a3b034110465016964e2b5c6",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-012",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-012-joao-pessoa-pb-ia.png",
+     "sha256": "55ac0d2a64760e3d95545888cc0aad1577c721b4011c579d4e33b641bc858d97",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-013",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-013-recife-pe-ia.png",
+     "sha256": "211f8d89ea76232da2dc8766581a536f28bcf180ff13e2374aa7592842adcd1a",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-014",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-014-teresina-pi-ia.png",
+     "sha256": "b2b88f287343a975e656f25e1b772331cda34eb0022048c9fd55aca23ad9e5ab",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-015",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-015-natal-rn-ia.png",
+     "sha256": "5c296312ee28174da54a7f7f02fee92dd4b19acba32c0f7b7033704d5100813e",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-016",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-016-aracaju-se-ia.png",
+     "sha256": "1b36a4ee43d966d204582f3785f34aefc943532d1e32639cfd99c4e13db30fe8",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-017",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-017-brasilia-df-ia.png",
+     "sha256": "9c27ab62d2e5b5d171a3d4dca26d700d1dee5ed9887de796c1aa635cb6b20e4c",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-018",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-018-goiania-go-ia.png",
+     "sha256": "3648b17965d253147de9c0e51d1542d37e1b014d220c60d59f9c35f02a7c3e24",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-019",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-019-cuiaba-mt-ia.png",
+     "sha256": "2261d524193a81965f7c4fe965190f3ee7d1db7c3daea668846b67a14144c6fb",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-020",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-020-campo-grande-ms-ia.png",
+     "sha256": "e80091d8c8c640b5781c37fff01a409abc44ce760da24c0b784935db8d2ba29b",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-021",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-021-vitoria-es-ia.png",
+     "sha256": "f19bfa5a2b6f5f8338b59cb9ddc5ea2d866838edac28ea8a5a805f1f6edb698e",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-022",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-022-belo-horizonte-mg-ia.png",
+     "sha256": "47f4f15f1a793c96485b79527c521db4d641be12807125b0bc5e586c9e142d91",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-023",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-023-rio-de-janeiro-rj-ia.png",
+     "sha256": "d6893cf322de5558a4638a58d74b2c52cdef49d8f96fa2b144aba22a22b13e1f",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-024",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-024-sao-paulo-sp-ia.png",
+     "sha256": "3266eed2abe6cb8ddfb17ca32e9a578d42bf0f1a7872beed61955eeb14006e7a",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-025",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-025-curitiba-pr-ia.png",
+     "sha256": "3ca34f8997dbcb32ae46f2b6d80ba45fb479ed888f29fe06734d53d3e7843a73",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-026",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-026-porto-alegre-rs-ia.png",
+     "sha256": "4c13664eb13aef9171bce81f859a1c4d44d95b41063f7b049767e1996749ea7d",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  },
+  {
+   "id": "BV-CAP-027",
+   "versoes": [
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json",
+     "arquivo": "",
+     "sha256": null,
+     "status": "SELECAO_DOCUMENTAL — PENDENTE_DE_AQUISICAO_BINARIA",
+     "historica": false
+    },
+    {
+     "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
+     "arquivo": "BV-CAP-027-florianopolis-sc-ia.png",
+     "sha256": "651aa1dbc65ddfa899b65ec87832c1578924a51a12c6762362cc51a6fd64082f",
+     "status": "GERADA — DEPOSITADA — INTEGRIDADE CONFERIDA",
+     "historica": false
+    }
+   ]
+  }
+ ],
+ "reconciliadas_por_hash": [],
+ "arquivos_na_pasta": 27,
+ "lacunas_de_sequencia": [],
+ "resumo": {
+  "importadas": 27,
+  "promovidas": 0,
+  "ja_importadas": 0,
+  "duplicadas": 0,
+  "conflitos": 0,
+  "invalidas": 0,
+  "integridade": 0,
+  "excecoes": 0,
+  "arquivos_sem_manifesto": 0,
+  "ausentes": 0,
+  "nao_depositadas": 0,
+  "versoes_alternativas": 27,
+  "reconciliadas_por_hash": 0,
+  "lacunas_de_sequencia": 0
+ },
+ "armazenamento": {
+  "imagens_no_catalogo": 221,
+  "bytes_variantes": 66566266,
+  "mb_variantes": 66.57,
+  "limite_gratuito_r2_gb": 10,
+  "uso_do_limite_pct": 0.6657
+ }
+}
