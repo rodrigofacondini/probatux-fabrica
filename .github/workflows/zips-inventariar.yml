@@ -31,5 +31,12 @@ jobs:
       - name: Inventariar
         run: python3 scripts/inventariar_drive_zips.py "${{ inputs.ids }}" inventario-zips.json
         env: { GOOGLE_ACCESS_TOKEN: "${{ steps.auth.outputs.access_token }}" }
+      - name: Resumo (só contagens)
+        run: |
+          python3 -I - <<'PY'
+          import json
+          for s,v in json.load(open('inventario-zips.json')).items():
+              print(f"::notice title={s}::lido={v.get('lido')} motivo={v.get('motivo')} arquivos={v.get('arquivos')} paginas={v.get('paginas_pdf')} crc_ok={v.get('crc_ok')} pdf_erro={v.get('pdf_com_erro')} sem_texto={v.get('pdf_sem_texto')} suspeitos={len(v.get('marcadores_suspeitos') or [])}")
+          PY
       - uses: actions/upload-artifact@v4
         with: { name: inventario-zips, path: inventario-zips.json, retention-days: 3 }
