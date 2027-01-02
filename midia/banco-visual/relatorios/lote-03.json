@@ -3,8 +3,10 @@
  "nome_lote": "Segurança, Sociedade e Educação",
  "manifesto": "BV-SOC-03-Manifesto-Parcial.json",
  "linhas": 50,
- "gerado_em": "2027-01-02T01:32:11.627441Z",
- "importadas": [
+ "gerado_em": "2027-01-02T02:12:47.417835Z",
+ "importadas": [],
+ "promovidas": [],
+ "ja_importadas": [
   "BV-SOC-001",
   "BV-SOC-002",
   "BV-SOC-003",
@@ -21,8 +23,6 @@
   "BV-SOC-014",
   "BV-SOC-015"
  ],
- "promovidas": [],
- "ja_importadas": [],
  "duplicadas": [],
  "conflitos": [],
  "invalidas": [],
@@ -249,25 +249,33 @@
    "arquivo": "Imagem ChatGPT 1_01_2027, 21_44_33.png",
    "bytes": 2599971,
    "sha256": "7503dc04670f81c51dfd9d65bbb1ca284db631ff9fce1f2cb5e10e363c68e18a",
-   "candidato_id": null
+   "candidato_id": null,
+   "duplicata_de": "BV-SOC-012",
+   "motivo": "mesmo conteúdo de um registro já importado"
   },
   {
    "arquivo": "Imagem ChatGPT 1_01_2027, 21_45_00.png",
    "bytes": 2525172,
    "sha256": "88aba0b78267dbd23dab1f8d9c3893c401d85e7f62a12ba04c2f0eef60dedaf5",
-   "candidato_id": null
+   "candidato_id": null,
+   "duplicata_de": "BV-SOC-004",
+   "motivo": "mesmo conteúdo de um registro já importado"
   },
   {
    "arquivo": "Imagem ChatGPT 1_01_2027, 21_45_21.png",
    "bytes": 2177354,
    "sha256": "6a543265e0337fc396fc11bd4f5b56885d824f234475aa1c1af2d4146ecfce94",
-   "candidato_id": null
+   "candidato_id": null,
+   "duplicata_de": "BV-SOC-002",
+   "motivo": "mesmo conteúdo de um registro já importado"
   },
   {
    "arquivo": "Imagem ChatGPT 1_01_2027, 21_45_40.png",
    "bytes": 3026282,
    "sha256": "e807de5c5c759094548428b2687ec2e706368f39996a5df9f715d6413b77568f",
-   "candidato_id": null
+   "candidato_id": null,
+   "duplicata_de": "BV-SOC-001",
+   "motivo": "mesmo conteúdo de um registro já importado"
   },
   {
    "arquivo": "Imagem ChatGPT 1_01_2027, 21_45_47.png",
@@ -515,9 +523,9 @@
  "arquivos_na_pasta": 56,
  "lacunas_de_sequencia": [],
  "resumo": {
-  "importadas": 15,
+  "importadas": 0,
   "promovidas": 0,
-  "ja_importadas": 0,
+  "ja_importadas": 15,
   "duplicadas": 0,
   "conflitos": 0,
   "invalidas": 0,
@@ -531,10 +539,15 @@
   "lacunas_de_sequencia": 0
  },
  "armazenamento": {
-  "imagens_no_catalogo": 386,
-  "bytes_variantes": 115218960,
-  "mb_variantes": 115.22,
+  "imagens_no_catalogo": 485,
+  "bytes_variantes": 136878710,
+  "mb_variantes": 136.88,
   "limite_gratuito_r2_gb": 10,
-  "uso_do_limite_pct": 1.1522
+  "uso_do_limite_pct": 1.3688
+ },
+ "inventario_drive": {
+  "arquivos_de_imagem_encontrados": 56,
+  "bytes_originais": 124030498,
+  "divergentes_do_checksum": []
  }
 }

@@ -1,13 +1,20 @@
 {
  "lotes": 11,
  "imagens_encontradas": 535,
- "importadas_agora": 485,
- "ja_importadas": 0,
+ "importadas_agora": 470,
+ "importadas_total": 485,
+ "ja_importadas": 15,
  "duplicadas": 0,
  "excecoes": 4,
  "integridade": 0,
  "invalidas": 4,
  "ausentes": [
+  {
+   "id": "BV-POL-037",
+   "assunto": "Justiça Eleitoral",
+   "motivo": "HTTP 400, moderation_blocked, etapa de entrada; não foi gerado nem depositado arquivo.",
+   "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json"
+  },
   {
    "id": "BV-INS-025",
    "assunto": null,
@@ -85,14 +92,8 @@
    "assunto": null,
    "motivo": "pendente no manifesto",
    "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-POL-037",
-   "assunto": "Justiça Eleitoral",
-   "motivo": "HTTP 400, moderation_blocked, etapa de entrada; não foi gerado nem depositado arquivo.",
-   "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json"
   }
  ],
  "arquivos_sem_manifesto": 46,
- "bytes_originais_no_drive": 1320452608
+ "bytes_originais_no_drive": 124030498
 }
