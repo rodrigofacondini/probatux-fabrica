@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Carrega PDFs de kits que estão como ARQUIVOS/PASTAS no Drive (somente leitura) para o bucket PRIVADO de estado do R2,
 sob kits/<slug>/<chave>.pdf, com chave = sha1(slug + NUL + 'drive:' + idDoArquivo)[:20]. Nada é copiado no Drive nem regenerado.
-Entradas: "slug:pasta:ID" (varre subpastas) ou "slug:arquivo:ID". Idempotente. Logs: só contagens; inventário (nomes, ids, páginas, sha256) em JSON cifrado.
+Entradas: "slug:pasta:ID" (varre subpastas) ou "slug:arquivo:ID". Planilha XLSX só entra por "arquivo" explícito (guardada sem conversão, .xlsx; recusada se o pacote estiver corrompido ou tiver macro, vínculo externo ou conexão). Idempotente. Logs: só contagens; inventário (nomes, ids, páginas, sha256) em JSON cifrado.
 Uso: GOOGLE_ACCESS_TOKEN=... R2_*=... python3 scripts/carregar_pastas_r2.py "slug:pasta:ID,..." saida.json"""
-import os, sys, json, re, hashlib, io, urllib.request, urllib.error, urllib.parse, importlib.util
+import os, sys, json, re, hashlib, io, zipfile, urllib.request, urllib.error, urllib.parse, importlib.util
 raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sp = importlib.util.spec_from_file_location('r2', os.path.join(raiz, 'cms', 'r2_estado.py')); r2m = importlib.util.module_from_spec(sp); sp.loader.exec_module(r2m)
 try:
@@ -31,6 +31,14 @@ def varrer(pasta, token, prefixo=''):
     for f in filhos(pasta, token):
         if f['mimeType'] == 'application/vnd.google-apps.folder': yield from varrer(f['id'], token, prefixo + f['name'] + '/')
         else: f['pasta'] = prefixo; yield f
+XLSX = 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'
+def xlsx_ok(dados):
+    # Integridade do pacote e ausência de macro, vínculo externo, conexão de dados ou objeto embutido (o conteúdo original não é alterado).
+    try:
+        z = zipfile.ZipFile(io.BytesIO(dados))
+        if z.testzip() is not None: return False
+        return not any(re.search(r'vbaProject|externalLinks/|connections\.xml|embeddings/|activeX/', n) for n in z.namelist())
+    except Exception: return False
 def existe(bucket, key):
     try: bucket._do('HEAD', key); return True
     except urllib.error.HTTPError as e:
@@ -46,6 +54,15 @@ def main():
             sem += 1; inv.append({'slug': slug, 'alvo': fid, 'sem_acesso': e.code}); continue
         for f in arquivos:
             reg = {'slug': slug, 'id': f['id'], 'nome': f['name'], 'pasta': f['pasta'], 'mime': f['mimeType'], 'bytes': int(f.get('size') or 0)}
+            if f['mimeType'] == XLSX and tipo == 'arquivo':
+                k = f"kits/{slug}/{chave(slug, f['id'])}.xlsx"; reg['chave'] = chave(slug, f['id'])
+                try: dados = get(f"{API}/{f['id']}?alt=media&supportsAllDrives=true", token, raw=True)
+                except urllib.error.HTTPError as e: erro += 1; reg['erro'] = e.code; inv.append(reg); continue
+                reg['sha256'] = hashlib.sha256(dados).hexdigest(); reg['bytes'] = len(dados); reg['xlsx_ok'] = xlsx_ok(dados)
+                if not reg['xlsx_ok']: erro += 1
+                elif existe(bucket, k): exist += 1
+                else: bucket.por(k, dados, XLSX); novos += 1
+                inv.append(reg); continue
             if f['mimeType'] != 'application/pdf': nao_pdf += 1; inv.append(reg); continue
             k = f"kits/{slug}/{chave(slug, f['id'])}.pdf"; reg['chave'] = chave(slug, f['id'])
             try:
