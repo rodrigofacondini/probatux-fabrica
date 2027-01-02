@@ -1,14 +1,14 @@
 [
  {
-  "banco": "wikimedia",
-  "id": "4543862",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/PCESE.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "pagina": "https://commons.wikimedia.org/wiki/File:PCESE.png",
-  "licenca": "cc0",
-  "licenca_url": null,
-  "credito": "Polícia Civil do Estado de Sergipe",
-  "titulo": "File:PCESE.png",
-  "largura": 1606,
-  "altura": 2094
+  "banco": "openverse",
+  "id": "35a6a87f-e380-48cc-86f6-0fc2d7869cd4",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/PCTO_%288718392537%29.jpg",
+  "pagina": "https://commons.wikimedia.org/w/index.php?curid=51748126",
+  "licenca": "cc_by",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "credito": "André Gustavo Stumpf from Brasil",
+  "titulo": "File:PCTO (8718392537).jpg",
+  "largura": 3912,
+  "altura": 3098
  }
 ]
