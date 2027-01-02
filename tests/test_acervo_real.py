@@ -21,7 +21,7 @@ def gravar(caminho, obj):
 class TestAcervoReal(unittest.TestCase):
     def setUp(self):
         self.t = tempfile.mkdtemp(); self.raiz = os.path.join(self.t, "Banco Visual Permanente")
-        self.kw = dict(saida=os.path.join(self.t, "s"), estado_arq=os.path.join(self.t, "e.json"), arq_catalogo=os.path.join(self.t, "c.json"), relatorio_dir=os.path.join(self.t, "r"))
+        self.kw = dict(saida=os.path.join(self.t, "s"), estado_arq=os.path.join(self.t, "e.json"), arq_catalogo=os.path.join(self.t, "c.json"), relatorio_dir=os.path.join(self.t, "r"), complementos_dir=os.path.join(self.t, "compl"))
         # Lote 02 (esquema 'imagens' + matriz_pendente): 1 IA depositada + BV-POL-037 bloqueada
         l2 = os.path.join(self.raiz, "02 — Política, Administração Pública e Justiça")
         h = img(os.path.join(l2, "BV-POL-001-democracia.png"), 1, fmt="PNG")
@@ -121,6 +121,21 @@ class TestAcervoReal(unittest.TestCase):
     def test_incremental_segunda_rodada_nao_repete(self):
         self.rodar(); r = self.rodar()
         self.assertTrue(all(not x["importadas"] for x in r.values())); self.assertIn("BV-POL-001", r["02"]["ja_importadas"])
+
+    def test_producao_publica_no_r2_o_que_foi_aprovado_em_homologacao_e_so_isso(self):
+        class R:
+            def __init__(s): s.puts = []
+            def put(s, k, p): s.puts.append(k)
+            def url(s, k): return "https://x/" + k
+        self.rodar(estado_padrao="aprovada")                    # homologação: aprovada, sem R2
+        cat = json.load(open(self.kw["arq_catalogo"])); self.assertFalse(any(v.get("publicada") for v in cat.values()))
+        r2 = R(); rels = bv.processar_acervo(self.raiz, estado_padrao="pendente", r2=r2, **self.kw)      # produção: estado padrão pendente NÃO rebaixa o aprovado
+        cat = json.load(open(self.kw["arq_catalogo"])); pub = {k for k, v in cat.items() if v.get("publicada")}
+        self.assertIn("BV-POL-001", pub); self.assertTrue(r2.puts)
+        self.assertTrue(all(cat[k]["estado"] == "aprovada" for k in pub))
+        self.assertFalse(any(v.get("publicada") for v in cat.values() if v["estado"] != "aprovada"))      # exceções (licença/indeterminada) seguem fora
+        var = lambda: [k for k in r2.puts if '__noticia_' in k]; n = len(var()); outra = bv.processar_acervo(self.raiz, estado_padrao="pendente", r2=r2, **self.kw)
+        self.assertEqual(len(var()), n); self.assertFalse(any(x.get("publicadas_no_r2") for x in outra))      # repetir é inofensivo
 
     def test_classificacao_nunca_assume_ia_por_falta_de_campo(self):
         self.assertEqual(mb.classificar("", "CC0", "x", "http://f")[0], "origem_indeterminada")
