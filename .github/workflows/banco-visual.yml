@@ -52,6 +52,8 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
           R2_PUBLIC_BASE_URL: ${{ vars.R2_PUBLIC_BASE_URL || 'https://midia.probatux.academy' }}
+      - name: Substituições da Fábrica Visual (entram pendentes; nunca sobem ao R2 sem autorização)
+        run: python3 -m fabrica.substituicoes
       - name: Variantes geradas (evidência de armazenamento; 7 dias)
         if: ${{ (inputs.modo || 'homologacao') == 'homologacao' }}
         uses: actions/upload-artifact@v4
