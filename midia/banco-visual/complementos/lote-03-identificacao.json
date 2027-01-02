@@ -953,6 +953,33 @@
     "confianca": "media",
     "excedente_sem_assunto_no_manifesto": true
    }
+  },
+  {
+   "identificador": "BV-SOC-055",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_45_47.png",
+   "assunto_principal": "Atendimento a famílias na escola",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "atendimento",
+    "família",
+    "escola",
+    "orientação educacional"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Coordenadora escolar conversa com uma responsável em sala de atendimento. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher de blazer verde à mesa conversa com outra mulher, de costas, em sala com plantas e livros.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2228124,
+   "sha256": "5624ca79e1f6bd8117879479ad608cdf20c218e42b8df916882163919d019b72",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "media",
+    "excedente_sem_assunto_no_manifesto": true
+   }
   }
  ]
 }
