@@ -62,7 +62,7 @@ def rodada(raiz_id, estado="pendente", so_lote=None, r2=None):
                 sem = rel.get("arquivos_sem_manifesto") or []
                 if sem:       # nomes genéricos sem manifesto: folhas de contato para identificação semântica (ver fabrica/folha_de_contato.py)
                     from .folha_de_contato import folhas
-                    try: folhas(sem, _pasta_lote(tmp, n), f"midia/banco-visual/folhas/lote-{n:02d}")
+                    try: folhas(sem, _pasta_lote(tmp, n), f"midia/banco-visual/folhas/lote-{n}")
                     except Exception as e: rel.setdefault("avisos", []).append(f"folha de contato: {e}")
         finally: shutil.rmtree(tmp, ignore_errors=True)
     return rels

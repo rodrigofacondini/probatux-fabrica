@@ -321,6 +321,7 @@ def processar_acervo(raiz, saida="midia/banco-visual/saida", estado_padrao="pend
         rel = _novo_relatorio(n_lote, ", ".join(sorted({m[0] for m in mans})), len(por_id))
         rel["arquivos_na_pasta"] = len(arqs)
         usados = set()
+        por_hash_registro = {h: i for i, r0 in por_id.items() for h in (r0.get('sha256'), r0.get('sha256_drive')) if h for i in [i]}
         for idn, r in sorted(por_id.items()):
             arq, como = _achar_arquivo(r, por_nome, por_id_arq, por_sha)
             if not r["depositado"] and not (arq and como == "hash" and not re.search(r"retid|bloquead|rejeit|substituid|nao recomend", sem_acento((r["status_origem"] or "") + " " + (r.get("motivo_nao_depositado") or "")).lower())):
@@ -333,7 +334,9 @@ def processar_acervo(raiz, saida="midia/banco-visual/saida", estado_padrao="pend
             if c in usados: continue
             n = os.path.basename(c)
             alt = re.match(r"^(bv-[a-z]+-\d+)-.*-ia\.(png|jpg|jpeg|webp)$", n, re.I)
-            rel["arquivos_sem_manifesto"].append({"arquivo": os.path.relpath(c, pasta), "bytes": os.path.getsize(c), "sha256": _sha_arquivo(c), "candidato_id": alt.group(1).upper() if alt else None})
+            sha_c = _sha_arquivo(c); dup = por_hash_registro.get(sha_c)
+            rel["arquivos_sem_manifesto"].append({"arquivo": os.path.relpath(c, pasta), "bytes": os.path.getsize(c), "sha256": sha_c, "candidato_id": alt.group(1).upper() if alt else None,
+                                                  **({"duplicata_de": dup, "motivo": "mesmo conteúdo de um registro já importado"} if dup else {})})
         hashes_txt = _hashes_txt(pasta)
         for c in [a for a in arqs if a not in usados]:                 # versão editorial IA de um ativo que já tem foto (subpasta 'imagens ilustrativas IA')
             n = os.path.basename(c)
