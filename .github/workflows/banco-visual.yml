@@ -43,6 +43,15 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           R2_BUCKET: ${{ secrets.R2_BUCKET }}
           R2_PUBLIC_BASE_URL: ${{ vars.R2_PUBLIC_BASE_URL || 'https://midia.probatux.academy' }}
+      - name: Fotografias externas autorizadas (acervo oficial do STF)
+        run: python3 -m fabrica.candidatas_externas
+        env:
+          BV_MODO: ${{ inputs.modo || 'homologacao' }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          R2_PUBLIC_BASE_URL: ${{ vars.R2_PUBLIC_BASE_URL || 'https://midia.probatux.academy' }}
       - name: Variantes geradas (evidência de armazenamento; 7 dias)
         if: ${{ (inputs.modo || 'homologacao') == 'homologacao' }}
         uses: actions/upload-artifact@v4

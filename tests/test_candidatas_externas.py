@@ -9,6 +9,7 @@ class T(unittest.TestCase):
     def test_so_entra_autorizada_com_credito_fotografo_stf(self):
         d = tempfile.mkdtemp(); j = os.path.join(d, "c.json")
         doc = json.load(open("midia/fontes-externas/candidatas-stf-fachin-fux.json", encoding="utf-8"))
+        for c in doc["candidatas"]: c.pop("autorizada_dg", None)
         doc["candidatas"][1]["autorizada_dg"] = {"ordem": "A06"}
         json.dump(doc, open(j, "w", encoding="utf-8"))
         r = ce.importar(j, saida=d + "/s", estado_arq=d + "/e.json", arq_catalogo=d + "/c2.json", relatorio_dir=d + "/r", abrir=abrir)
