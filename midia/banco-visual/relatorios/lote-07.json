@@ -3,7 +3,7 @@
  "nome_lote": "Capitais Brasileiras",
  "manifesto": "PA-DG-BANCO-VISUAL-007-MANIFESTO-R01.json, PA-DG-BANCO-VISUAL-007-MANIFESTO-R02-IA.json",
  "linhas": 27,
- "gerado_em": "2027-01-02T05:15:16.949570Z",
+ "gerado_em": "2027-01-02T06:29:19.287583Z",
  "importadas": [],
  "promovidas": [],
  "ja_importadas": [
@@ -578,11 +578,11 @@
   "lacunas_de_sequencia": 0
  },
  "armazenamento": {
-  "imagens_no_catalogo": 534,
-  "bytes_variantes": 144788116,
-  "mb_variantes": 144.79,
+  "imagens_no_catalogo": 549,
+  "bytes_variantes": 147410728,
+  "mb_variantes": 147.41,
   "limite_gratuito_r2_gb": 10,
-  "uso_do_limite_pct": 1.4479
+  "uso_do_limite_pct": 1.4741
  },
  "inventario_drive": {
   "arquivos_de_imagem_encontrados": 27,

@@ -7,14 +7,8 @@
  "duplicadas": 0,
  "excecoes": 4,
  "integridade": 0,
- "invalidas": 4,
+ "invalidas": 0,
  "ausentes": [
-  {
-   "id": "BV-POL-037",
-   "assunto": "Justiça Eleitoral",
-   "motivo": "HTTP 400, moderation_blocked, etapa de entrada; não foi gerado nem depositado arquivo.",
-   "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json"
-  },
   {
    "id": "BV-INS-025",
    "assunto": null,
@@ -46,24 +40,6 @@
    "manifesto": "BV-INS-Manifesto.json"
   },
   {
-   "id": "BV-INS-038",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-041",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-045",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
    "id": "BV-INS-046",
    "assunto": null,
    "motivo": "pendente no manifesto",
@@ -71,24 +47,6 @@
   },
   {
    "id": "BV-INS-047",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-048",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-049",
-   "assunto": null,
-   "motivo": "pendente no manifesto",
-   "manifesto": "BV-INS-Manifesto.json"
-  },
-  {
-   "id": "BV-INS-050",
    "assunto": null,
    "motivo": "pendente no manifesto",
    "manifesto": "BV-INS-Manifesto.json"

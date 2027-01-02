@@ -3,7 +3,7 @@
  "nome_lote": "Turismo e Patrimônio Brasileiro",
  "manifesto": "BV-TUR-008-Manifesto.json",
  "linhas": 50,
- "gerado_em": "2027-01-02T05:14:53.591196Z",
+ "gerado_em": "2027-01-02T06:28:46.917796Z",
  "importadas": [],
  "promovidas": [],
  "ja_importadas": [
@@ -55,33 +55,25 @@
   "BV-TUR-050"
  ],
  "duplicadas": [],
- "conflitos": [],
- "invalidas": [
+ "conflitos": [
   {
    "id": "BV-TUR-027",
-   "problemas": [
-    "imagem pequena (640x480; mínimo 540px no menor lado)"
-   ]
+   "motivo": "mesmo id com conteúdo diferente: use um id novo (versão) no manifesto"
   },
   {
    "id": "BV-TUR-031",
-   "problemas": [
-    "imagem pequena (500x333; mínimo 540px no menor lado)"
-   ]
+   "motivo": "mesmo id com conteúdo diferente: use um id novo (versão) no manifesto"
   },
   {
    "id": "BV-TUR-035",
-   "problemas": [
-    "imagem pequena (640x480; mínimo 540px no menor lado)"
-   ]
+   "motivo": "mesmo id com conteúdo diferente: use um id novo (versão) no manifesto"
   },
   {
    "id": "BV-TUR-047",
-   "problemas": [
-    "imagem pequena (800x533; mínimo 540px no menor lado)"
-   ]
+   "motivo": "mesmo id com conteúdo diferente: use um id novo (versão) no manifesto"
   }
  ],
+ "invalidas": [],
  "integridade": [],
  "excecoes": [],
  "arquivos_sem_manifesto": [],
@@ -96,8 +88,8 @@
   "promovidas": 0,
   "ja_importadas": 46,
   "duplicadas": 0,
-  "conflitos": 0,
-  "invalidas": 4,
+  "conflitos": 4,
+  "invalidas": 0,
   "integridade": 0,
   "excecoes": 0,
   "arquivos_sem_manifesto": 0,
@@ -108,11 +100,11 @@
   "lacunas_de_sequencia": 0
  },
  "armazenamento": {
-  "imagens_no_catalogo": 534,
-  "bytes_variantes": 144788116,
-  "mb_variantes": 144.79,
+  "imagens_no_catalogo": 549,
+  "bytes_variantes": 147410728,
+  "mb_variantes": 147.41,
   "limite_gratuito_r2_gb": 10,
-  "uso_do_limite_pct": 1.4479
+  "uso_do_limite_pct": 1.4741
  },
  "inventario_drive": {
   "arquivos_de_imagem_encontrados": 50,

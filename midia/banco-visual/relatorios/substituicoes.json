@@ -3,8 +3,17 @@
  "nome_lote": null,
  "manifesto": "substituicoes",
  "linhas": 22,
- "gerado_em": "2027-01-02T05:18:43.475141Z",
+ "gerado_em": "2027-01-02T06:34:10.181047Z",
  "importadas": [
+  "BV-INS-025",
+  "BV-INS-026",
+  "BV-INS-030",
+  "BV-INS-031",
+  "BV-INS-032",
+  "BV-INS-046",
+  "BV-INS-047"
+ ],
+ "promovidas": [
   "BV-INS-038",
   "BV-INS-041",
   "BV-INS-045",
@@ -21,64 +30,45 @@
   "BV-TUR-035",
   "BV-TUR-047"
  ],
- "promovidas": [],
  "ja_importadas": [],
  "duplicadas": [],
  "conflitos": [],
  "invalidas": [],
  "integridade": [],
- "excecoes": [
-  {
-   "id": "BV-INS-038",
-   "tipo_imagem": "origem_indeterminada",
-   "motivo": "classificação editorial indeterminada: emblema institucional (não é fotografia): classe a decidir pela Direção-Geral"
-  },
-  {
-   "id": "BV-INS-041",
-   "tipo_imagem": "origem_indeterminada",
-   "motivo": "classificação editorial indeterminada: emblema institucional (não é fotografia): classe a decidir pela Direção-Geral"
-  },
-  {
-   "id": "BV-INS-049",
-   "tipo_imagem": "origem_indeterminada",
-   "motivo": "classificação editorial indeterminada: emblema institucional (não é fotografia): classe a decidir pela Direção-Geral"
-  }
- ],
+ "excecoes": [],
  "arquivos_sem_manifesto": [],
  "ausentes": [],
  "nao_depositadas": [],
  "versoes_alternativas": [],
  "reconciliadas_por_hash": [],
- "sem_substituta": [
-  "BV-INS-025",
-  "BV-INS-026",
-  "BV-INS-030",
-  "BV-INS-031",
-  "BV-INS-032",
-  "BV-INS-046",
-  "BV-INS-047"
+ "sem_substituta": [],
+ "reclassificadas": [
+  "BV-INS-038",
+  "BV-INS-041",
+  "BV-INS-049"
  ],
  "resumo": {
-  "importadas": 15,
-  "promovidas": 0,
+  "importadas": 7,
+  "promovidas": 15,
   "ja_importadas": 0,
   "duplicadas": 0,
   "conflitos": 0,
   "invalidas": 0,
   "integridade": 0,
-  "excecoes": 3,
+  "excecoes": 0,
   "arquivos_sem_manifesto": 0,
   "ausentes": 0,
   "nao_depositadas": 0,
   "versoes_alternativas": 0,
   "reconciliadas_por_hash": 0,
-  "sem_substituta": 7
+  "sem_substituta": 0,
+  "reclassificadas": 3
  },
  "armazenamento": {
-  "imagens_no_catalogo": 549,
-  "bytes_variantes": 147410728,
-  "mb_variantes": 147.41,
+  "imagens_no_catalogo": 556,
+  "bytes_variantes": 149243500,
+  "mb_variantes": 149.24,
   "limite_gratuito_r2_gb": 10,
-  "uso_do_limite_pct": 1.4741
+  "uso_do_limite_pct": 1.4924
  }
 }

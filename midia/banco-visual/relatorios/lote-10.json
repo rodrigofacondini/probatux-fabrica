@@ -3,7 +3,7 @@
  "nome_lote": "Turismo e Patrimônio Mundial",
  "manifesto": "BV-TMW-L10-Manifesto-CP01.json, BV-TMW-L10-Manifesto-CP02.json, BV-TMW-L10-Manifesto-CP03-Hibrido.json, BV-TMW-L10-Manifesto-CP04-Hibrido.json, BV-TMW-L10-Manifesto-CP05-Hibrido.json, BV-TMW-L10-Manifesto-CP06-Hibrido.json",
  "linhas": 50,
- "gerado_em": "2027-01-02T05:13:47.216868Z",
+ "gerado_em": "2027-01-02T06:27:26.372223Z",
  "importadas": [],
  "promovidas": [
   "BV-TMW-048"
@@ -2471,11 +2471,11 @@
   "lacunas_de_sequencia": 0
  },
  "armazenamento": {
-  "imagens_no_catalogo": 534,
-  "bytes_variantes": 144788116,
-  "mb_variantes": 144.79,
+  "imagens_no_catalogo": 549,
+  "bytes_variantes": 147410728,
+  "mb_variantes": 147.41,
   "limite_gratuito_r2_gb": 10,
-  "uso_do_limite_pct": 1.4479
+  "uso_do_limite_pct": 1.4741
  },
  "inventario_drive": {
   "arquivos_de_imagem_encontrados": 50,

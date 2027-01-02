@@ -3,7 +3,7 @@
  "nome_lote": "Política, Administração Pública e Justiça",
  "manifesto": "BV-POL-L02-Manifesto-CP01.json, BV-POL-L02-Manifesto-CP02.json, BV-POL-L02-Manifesto-CP03.json, BV-POL-L02-Manifesto-CP04-Parcial.json, BV-POL-L02-Manifesto-CP05-Parcial.json",
  "linhas": 49,
- "gerado_em": "2027-01-02T05:18:04.058122Z",
+ "gerado_em": "2027-01-02T06:33:05.966879Z",
  "importadas": [],
  "promovidas": [],
  "ja_importadas": [
@@ -63,14 +63,7 @@
  "integridade": [],
  "excecoes": [],
  "arquivos_sem_manifesto": [],
- "ausentes": [
-  {
-   "id": "BV-POL-037",
-   "assunto": "Justiça Eleitoral",
-   "motivo": "HTTP 400, moderation_blocked, etapa de entrada; não foi gerado nem depositado arquivo.",
-   "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json"
-  }
- ],
+ "ausentes": [],
  "nao_depositadas": [],
  "versoes_alternativas": [
   {
@@ -1237,7 +1230,9 @@
  ],
  "reconciliadas_por_hash": [],
  "arquivos_na_pasta": 49,
- "lacunas_de_sequencia": [],
+ "lacunas_de_sequencia": [
+  "BV-POL-037"
+ ],
  "resumo": {
   "importadas": 0,
   "promovidas": 0,
@@ -1248,18 +1243,18 @@
   "integridade": 0,
   "excecoes": 0,
   "arquivos_sem_manifesto": 0,
-  "ausentes": 1,
+  "ausentes": 0,
   "nao_depositadas": 0,
   "versoes_alternativas": 39,
   "reconciliadas_por_hash": 0,
-  "lacunas_de_sequencia": 0
+  "lacunas_de_sequencia": 1
  },
  "armazenamento": {
-  "imagens_no_catalogo": 534,
-  "bytes_variantes": 144788116,
-  "mb_variantes": 144.79,
+  "imagens_no_catalogo": 549,
+  "bytes_variantes": 147410728,
+  "mb_variantes": 147.41,
   "limite_gratuito_r2_gb": 10,
-  "uso_do_limite_pct": 1.4479
+  "uso_do_limite_pct": 1.4741
  },
  "inventario_drive": {
   "arquivos_de_imagem_encontrados": 49,

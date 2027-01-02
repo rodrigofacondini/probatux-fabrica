@@ -738,7 +738,7 @@
   "tipo_imagem": "fotografia_documental"
  },
  "BV-DEF-006": {
-  "atualizado_em": "2027-01-02T05:13:05.546892Z",
+  "atualizado_em": "2027-01-02T06:26:33.948455Z",
   "dhash": "93c2ca1ac88e274f01678f7ec10024df",
   "estado": "pendente",
   "id_midia": "BV-DEF-006",
@@ -765,7 +765,7 @@
   "tipo_imagem": "fotografia_documental"
  },
  "BV-DEF-009": {
-  "atualizado_em": "2027-01-02T05:13:06.033554Z",
+  "atualizado_em": "2027-01-02T06:26:34.355537Z",
   "dhash": "8493b14607279319085e01c4792c8719",
   "estado": "pendente",
   "id_midia": "BV-DEF-009",
@@ -936,7 +936,7 @@
   "tipo_imagem": "fotografia_documental"
  },
  "BV-DEF-028": {
-  "atualizado_em": "2027-01-02T05:13:07.673599Z",
+  "atualizado_em": "2027-01-02T06:26:35.756539Z",
   "dhash": "7d6da999a49081cb7e7402fbed648388",
   "estado": "pendente",
   "id_midia": "BV-DEF-028",
@@ -1925,6 +1925,24 @@
   "sha256": "937de69166e622b869cf2035100f2c28a5d80ec52c7dbf34ebb75f338f86669a",
   "tipo_imagem": "fotografia_documental"
  },
+ "BV-INS-025": {
+  "atualizado_em": "2027-01-02T06:34:10.215084Z",
+  "dhash": "613317171b0b5bb300c3ef3494fd7ff7",
+  "estado": "pendente",
+  "id_midia": "BV-INS-025",
+  "lote": "06",
+  "sha256": "02032ea5d5fe67236de8017ddc6932caef108a5666d41c1db875d12e36dbaac0",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-INS-026": {
+  "atualizado_em": "2027-01-02T06:34:10.708166Z",
+  "dhash": "45361619131313930100047b332cfff7",
+  "estado": "pendente",
+  "id_midia": "BV-INS-026",
+  "lote": "06",
+  "sha256": "b903289518c233007cde779040f85a14cc6729b2ec10dd50332f1e0218621419",
+  "tipo_imagem": "ilustracao_ia"
+ },
  "BV-INS-027": {
   "atualizado_em": "2027-01-02T03:28:38.193551Z",
   "dhash": "d8a73e7860786a6801073cf8cf3ff2e0",
@@ -1951,6 +1969,33 @@
   "lote": "06",
   "sha256": "a5a98e90506e9d4b57279a848ef0284e10590023baf449f44c46da94db708e35",
   "tipo_imagem": "fotografia_documental"
+ },
+ "BV-INS-030": {
+  "atualizado_em": "2027-01-02T06:34:11.153179Z",
+  "dhash": "130b1313131393aa000868d71f7ff78a",
+  "estado": "pendente",
+  "id_midia": "BV-INS-030",
+  "lote": "06",
+  "sha256": "0d98538629f1910ad682c2c3bdfeb1b83635ae8723bbb4371d63d7e566ae81cd",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-INS-031": {
+  "atualizado_em": "2027-01-02T06:34:11.622703Z",
+  "dhash": "211919191313139300031b499977ff87",
+  "estado": "pendente",
+  "id_midia": "BV-INS-031",
+  "lote": "06",
+  "sha256": "9c2d927f14b76962c90dadf4b2bd17f089383f1be2c12d75a009bd82d21e078e",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-INS-032": {
+  "atualizado_em": "2027-01-02T06:34:12.081032Z",
+  "dhash": "0f271b19313b39890104c49b376cf7f3",
+  "estado": "pendente",
+  "id_midia": "BV-INS-032",
+  "lote": "06",
+  "sha256": "0d77cabc8ec245719d6cacbd79516d7fbfc943bc9eb273d576087fe3975ceb52",
+  "tipo_imagem": "ilustracao_ia"
  },
  "BV-INS-033": {
   "atualizado_em": "2027-01-02T03:28:41.927965Z",
@@ -1998,13 +2043,13 @@
   "tipo_imagem": "fotografia_documental"
  },
  "BV-INS-038": {
-  "atualizado_em": "2027-01-02T05:18:43.534794Z",
+  "atualizado_em": "2027-01-02T06:34:12.610891Z",
   "dhash": "2b69716969716933080a9c0041f7c97f",
-  "estado": "pendente",
+  "estado": "aprovada",
   "id_midia": "BV-INS-038",
   "lote": "06",
   "sha256": "8efa20296a83f40d5a81d056098744d4a7d5f2525b7d02d9ab4ea40b29facbf7",
-  "tipo_imagem": "origem_indeterminada"
+  "tipo_imagem": "emblema_institucional"
  },
  "BV-INS-039": {
   "atualizado_em": "2027-01-02T03:28:49.160977Z",
@@ -2025,13 +2070,13 @@
   "tipo_imagem": "fotografia_documental"
  },
  "BV-INS-041": {
-  "atualizado_em": "2027-01-02T05:18:44.012661Z",
+  "atualizado_em": "2027-01-02T06:34:12.993355Z",
   "dhash": "f0ecd6e0e8baf8f0ff413cf3dd220880",
-  "estado": "pendente",
+  "estado": "aprovada",
   "id_midia": "BV-INS-041",
   "lote": "06",
   "sha256": "51f617af7114c106661049a9c44a28bbede2dc5451f96c746c708f8a5bdd54f2",
-  "tipo_imagem": "origem_indeterminada"
+  "tipo_imagem": "emblema_institucional"
  },
  "BV-INS-042": {
   "atualizado_em": "2027-01-02T03:28:52.366114Z",
@@ -2061,36 +2106,54 @@
   "tipo_imagem": "fotografia_documental"
  },
  "BV-INS-045": {
-  "atualizado_em": "2027-01-02T05:18:44.422008Z",
+  "atualizado_em": "2027-01-02T06:34:13.343972Z",
   "dhash": "5b1b1b19392b3f3f030cb20281daffff",
-  "estado": "pendente",
+  "estado": "aprovada",
   "id_midia": "BV-INS-045",
   "lote": "06",
   "sha256": "9b3dd7dac65dc4b27c1d41203185060e9ca84143c77beddbb4c6e97ba71020cd",
   "tipo_imagem": "fotografia_documental"
  },
- "BV-INS-048": {
-  "atualizado_em": "2027-01-02T05:18:44.567494Z",
-  "dhash": "75890c3774c9c983f0ff8ffe7c010000",
+ "BV-INS-046": {
+  "atualizado_em": "2027-01-02T06:34:13.455879Z",
+  "dhash": "47860133333333ab430408933b5fffa3",
   "estado": "pendente",
+  "id_midia": "BV-INS-046",
+  "lote": "06",
+  "sha256": "a8cbeffc94038524bec90478f227bca859febbd40e92ce10b1703fd8a88d424f",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-INS-047": {
+  "atualizado_em": "2027-01-02T06:34:13.919528Z",
+  "dhash": "538f2733131b538a409b8c60073bf7ce",
+  "estado": "pendente",
+  "id_midia": "BV-INS-047",
+  "lote": "06",
+  "sha256": "037023d0ce2cac7a88dc68ef26e67ecdb89b9831de37189d9bf1981b2a342375",
+  "tipo_imagem": "ilustracao_ia"
+ },
+ "BV-INS-048": {
+  "atualizado_em": "2027-01-02T06:34:14.382940Z",
+  "dhash": "75890c3774c9c983f0ff8ffe7c010000",
+  "estado": "aprovada",
   "id_midia": "BV-INS-048",
   "lote": "06",
   "sha256": "a1880d6db70928bbe61f9dcb6aada16c863c55e05e8cb1ccce7f79e097d908f0",
   "tipo_imagem": "fotografia_documental"
  },
  "BV-INS-049": {
-  "atualizado_em": "2027-01-02T05:18:45.201574Z",
+  "atualizado_em": "2027-01-02T06:34:14.914403Z",
   "dhash": "a08682aab296b286ffc036082204f702",
-  "estado": "pendente",
+  "estado": "aprovada",
   "id_midia": "BV-INS-049",
   "lote": "06",
   "sha256": "439f82ee7fa01f4dcf01216f46a83148d609d73127e8e1e54993466b3ea2d36b",
-  "tipo_imagem": "origem_indeterminada"
+  "tipo_imagem": "emblema_institucional"
  },
  "BV-INS-050": {
-  "atualizado_em": "2027-01-02T05:18:45.506126Z",
+  "atualizado_em": "2027-01-02T06:34:15.174668Z",
   "dhash": "6c7a97967edc9db2fd411e3f60c0ff3f",
-  "estado": "pendente",
+  "estado": "aprovada",
   "id_midia": "BV-INS-050",
   "lote": "06",
   "sha256": "ad0d782acf6b1ecb48b36295db3b39769467dd1b919ec8239ab375ea428a2d19",
@@ -3321,9 +3384,9 @@
   "tipo_imagem": "ilustracao_ia"
  },
  "BV-POL-037": {
-  "atualizado_em": "2027-01-02T05:18:46.067663Z",
+  "atualizado_em": "2027-01-02T06:34:15.648862Z",
   "dhash": "eccc6f0c4545607686dbe0fcff0503fe",
-  "estado": "pendente",
+  "estado": "aprovada",
   "id_midia": "BV-POL-037",
   "lote": "02",
   "sha256": "21abca3fe550bf9c9f496a37f264740598931babd7211973af5521204179e028",
@@ -3600,9 +3663,9 @@
   "tipo_imagem": "ilustracao_ia"
  },
  "BV-SOC-018": {
-  "atualizado_em": "2027-01-02T05:18:46.481934Z",
+  "atualizado_em": "2027-01-02T06:34:16.001320Z",
   "dhash": "ffbfbd8d69cd952a40c0ffff20c99d3c",
-  "estado": "pendente",
+  "estado": "aprovada",
   "id_midia": "BV-SOC-018",
   "lote": "03",
   "sha256": "f1e385e47a222197dd92ac067f080a35c0c2471d9a4bc550d4806f9ee5ae7aed",
@@ -3663,18 +3726,18 @@
   "tipo_imagem": "ilustracao_ia"
  },
  "BV-SOC-025": {
-  "atualizado_em": "2027-01-02T05:18:47.153857Z",
+  "atualizado_em": "2027-01-02T06:34:16.569359Z",
   "dhash": "f9fb72aeeaa6a46c89db52a0fbfa077c",
-  "estado": "pendente",
+  "estado": "aprovada",
   "id_midia": "BV-SOC-025",
   "lote": "03",
   "sha256": "88846c283d342edf5c9bbf6d570e54c1c7c632364f493ae1046c4e760999364f",
   "tipo_imagem": "ilustracao_ia"
  },
  "BV-SOC-026": {
-  "atualizado_em": "2027-01-02T05:18:47.680457Z",
+  "atualizado_em": "2027-01-02T06:34:17.013064Z",
   "dhash": "3030151736c7d622bec1df1b768b1860",
-  "estado": "pendente",
+  "estado": "aprovada",
   "id_midia": "BV-SOC-026",
   "lote": "03",
   "sha256": "7db4cd9daad451e618245d94b5f783467131c44f1809945a7ed946dfa9d3bf1c",
@@ -3708,9 +3771,9 @@
   "tipo_imagem": "ilustracao_ia"
  },
  "BV-SOC-030": {
-  "atualizado_em": "2027-01-02T05:18:48.065143Z",
+  "atualizado_em": "2027-01-02T06:34:17.339994Z",
   "dhash": "8bcd0f0f071617160000f0ff9fffaf7d",
-  "estado": "pendente",
+  "estado": "aprovada",
   "id_midia": "BV-SOC-030",
   "lote": "03",
   "sha256": "774967bb2454f515ff53452993919c64bf8ca268164e6bf4d25002d268204920",
@@ -4356,7 +4419,7 @@
   "tipo_imagem": "ilustracao_ia"
  },
  "BV-TMW-048": {
-  "atualizado_em": "2027-01-02T05:13:51.206326Z",
+  "atualizado_em": "2027-01-02T06:27:29.760610Z",
   "dhash": "b2991d1607122309469001703c166601",
   "estado": "pendente",
   "id_midia": "BV-TMW-048",
@@ -4608,9 +4671,9 @@
   "tipo_imagem": "fotografia_documental"
  },
  "BV-TUR-027": {
-  "atualizado_em": "2027-01-02T05:18:48.677272Z",
+  "atualizado_em": "2027-01-02T06:34:17.857410Z",
   "dhash": "4767474969606c64dc382f1f9bcfffe1",
-  "estado": "pendente",
+  "estado": "aprovada",
   "id_midia": "BV-TUR-027",
   "lote": "08",
   "sha256": "55f788ddf7e415ddb562b45fc95be7e4745c1beb4748758bee6819d2e9420bbd",
@@ -4644,9 +4707,9 @@
   "tipo_imagem": "fotografia_documental"
  },
  "BV-TUR-031": {
-  "atualizado_em": "2027-01-02T05:18:49.330716Z",
+  "atualizado_em": "2027-01-02T06:34:18.401416Z",
   "dhash": "7f072f25331b2d4c40fffe6de7963f7f",
-  "estado": "pendente",
+  "estado": "aprovada",
   "id_midia": "BV-TUR-031",
   "lote": "08",
   "sha256": "1c380944dc6377e2d110677345f0a5c5260749c9429f703c205a4e454d23b274",
@@ -4680,9 +4743,9 @@
   "tipo_imagem": "fotografia_documental"
  },
  "BV-TUR-035": {
-  "atualizado_em": "2027-01-02T05:18:50.151139Z",
+  "atualizado_em": "2027-01-02T06:34:19.093225Z",
   "dhash": "7baca5dc4f74f1efd3002f80ff0ce0ff",
-  "estado": "pendente",
+  "estado": "aprovada",
   "id_midia": "BV-TUR-035",
   "lote": "08",
   "sha256": "81d029e24698a43a67e04c6b95c13d7542f9c3b9246ecee23eca660abd5bb249",
@@ -4788,9 +4851,9 @@
   "tipo_imagem": "fotografia_documental"
  },
  "BV-TUR-047": {
-  "atualizado_em": "2027-01-02T05:18:50.210952Z",
+  "atualizado_em": "2027-01-02T06:34:19.143481Z",
   "dhash": "03001898b0626727ffcfeffb3fc0002e",
-  "estado": "pendente",
+  "estado": "aprovada",
   "id_midia": "BV-TUR-047",
   "lote": "08",
   "sha256": "368362c71962c57d375262944d0e189b25bfce879e81e52a3bd6128c7524b03d",

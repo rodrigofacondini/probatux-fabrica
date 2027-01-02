@@ -2672,7 +2672,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:13:05.546892Z",
+  "processada_em": "2027-01-02T06:26:33.948455Z",
   "tipo_imagem": "fotografia_documental",
   "alt": "Vista do MiG-31 com fuselagem alongada.",
   "legenda": "MiG-31 da Força Aérea Russa.",
@@ -2899,7 +2899,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:13:06.033554Z",
+  "processada_em": "2027-01-02T06:26:34.355537Z",
   "tipo_imagem": "fotografia_documental",
   "alt": "Caça Eurofighter com asas triangulares.",
   "legenda": "Typhoon F2 da Royal Air Force.",
@@ -4374,7 +4374,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:13:07.673599Z",
+  "processada_em": "2027-01-02T06:26:35.756539Z",
   "tipo_imagem": "fotografia_documental",
   "alt": "Helicóptero militar apresentado ao público no museu.",
   "legenda": "Chinook em exposição no museu Volandia.",
@@ -10229,7 +10229,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:13:51.206326Z",
+  "processada_em": "2027-01-02T06:27:29.760610Z",
   "tipo_imagem": "origem_indeterminada",
   "alt": "Vista orbital de recifes e lagoas rasas em tons turquesa, cercadas pelas águas escuras do mar.",
   "legenda": "Três recifes da Grande Barreira de Corais próximos às ilhas Whitsunday, fotografados da Estação Espacial Internacional.",
@@ -45998,7 +45998,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -46030,8 +46030,8 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:43.534794Z",
-  "tipo_imagem": "origem_indeterminada",
+  "processada_em": "2027-01-02T06:34:12.610891Z",
+  "tipo_imagem": "emblema_institucional",
   "alt": "Polícia Civil da Paraíba: brasão da Polícia Civil da Paraíba",
   "legenda": "Polícia Civil da Paraíba: brasão da Polícia Civil da Paraíba",
   "assuntos": [
@@ -46054,7 +46054,7 @@
   "fonte": "Wikimedia Commons / fonte indicada",
   "licenca_texto": "CC BY",
   "restricoes": "Brasão: símbolo oficial do órgão, retrato vertical e sem 16:9; usar só como identificação do órgão, sem sugerir endosso.",
-  "classificacao_motivo": "emblema institucional (não é fotografia): classe a decidir pela Direção-Geral"
+  "classificacao_motivo": "emblema institucional: símbolo oficial do órgão, não é fotografia nem imagem de IA (classe definida pela Direção-Geral, A06)"
  },
  "BV-INS-041": {
   "id_midia": "BV-INS-041",
@@ -46070,7 +46070,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -46102,8 +46102,8 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:44.012661Z",
-  "tipo_imagem": "origem_indeterminada",
+  "processada_em": "2027-01-02T06:34:12.993355Z",
+  "tipo_imagem": "emblema_institucional",
   "alt": "Polícia Civil do Piauí: brasão da Polícia Civil do Piauí",
   "legenda": "Polícia Civil do Piauí: brasão da Polícia Civil do Piauí",
   "assuntos": [
@@ -46126,7 +46126,7 @@
   "fonte": "Wikimedia Commons / fonte indicada",
   "licenca_texto": "CC0",
   "restricoes": "Brasão: símbolo oficial do órgão, retrato vertical e sem 16:9; usar só como identificação do órgão, sem sugerir endosso.",
-  "classificacao_motivo": "emblema institucional (não é fotografia): classe a decidir pela Direção-Geral"
+  "classificacao_motivo": "emblema institucional: símbolo oficial do órgão, não é fotografia nem imagem de IA (classe definida pela Direção-Geral, A06)"
  },
  "BV-INS-045": {
   "id_midia": "BV-INS-045",
@@ -46142,7 +46142,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_card": {
@@ -46156,7 +46156,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:44.422008Z",
+  "processada_em": "2027-01-02T06:34:13.343972Z",
   "tipo_imagem": "fotografia_documental",
   "alt": "Polícia Civil de Rondônia: papiloscopia: impressões digitais em tela",
   "legenda": "Polícia Civil de Rondônia: papiloscopia: impressões digitais em tela",
@@ -46195,7 +46195,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -46227,7 +46227,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:44.567494Z",
+  "processada_em": "2027-01-02T06:34:14.382940Z",
   "tipo_imagem": "fotografia_documental",
   "alt": "Polícia Civil de São Paulo: viatura histórica Chevrolet Veraneio",
   "legenda": "Polícia Civil de São Paulo: viatura histórica Chevrolet Veraneio",
@@ -46266,7 +46266,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -46298,8 +46298,8 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:45.201574Z",
-  "tipo_imagem": "origem_indeterminada",
+  "processada_em": "2027-01-02T06:34:14.914403Z",
+  "tipo_imagem": "emblema_institucional",
   "alt": "Polícia Civil de Sergipe: brasão da Polícia Civil de Sergipe",
   "legenda": "Polícia Civil de Sergipe: brasão da Polícia Civil de Sergipe",
   "assuntos": [
@@ -46322,7 +46322,7 @@
   "fonte": "Wikimedia Commons / fonte indicada",
   "licenca_texto": "CC0",
   "restricoes": "Brasão: símbolo oficial do órgão, retrato vertical e sem 16:9; usar só como identificação do órgão, sem sugerir endosso.",
-  "classificacao_motivo": "emblema institucional (não é fotografia): classe a decidir pela Direção-Geral"
+  "classificacao_motivo": "emblema institucional: símbolo oficial do órgão, não é fotografia nem imagem de IA (classe definida pela Direção-Geral, A06)"
  },
  "BV-INS-050": {
   "id_midia": "BV-INS-050",
@@ -46338,7 +46338,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -46370,7 +46370,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:45.506126Z",
+  "processada_em": "2027-01-02T06:34:15.174668Z",
   "tipo_imagem": "fotografia_documental",
   "alt": "Polícia Civil do Tocantins: viatura da Polícia Civil do Tocantins",
   "legenda": "Polícia Civil do Tocantins: viatura da Polícia Civil do Tocantins",
@@ -46409,7 +46409,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -46441,7 +46441,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:46.067663Z",
+  "processada_em": "2027-01-02T06:34:15.648862Z",
   "tipo_imagem": "ilustracao_ia",
   "alt": "Seção eleitoral vazia com urna genérica",
   "legenda": "Seção eleitoral vazia com urna genérica",
@@ -46476,7 +46476,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -46508,7 +46508,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:46.481934Z",
+  "processada_em": "2027-01-02T06:34:16.001320Z",
   "tipo_imagem": "ilustracao_ia",
   "alt": "Estrada de terra até marco de divisa, sem pessoas",
   "legenda": "Estrada de terra até marco de divisa, sem pessoas",
@@ -46543,7 +46543,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -46575,7 +46575,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:47.153857Z",
+  "processada_em": "2027-01-02T06:34:16.569359Z",
   "tipo_imagem": "ilustracao_ia",
   "alt": "Mãos de diferentes tons de pele unidas, sem rostos",
   "legenda": "Mãos de diferentes tons de pele unidas, sem rostos",
@@ -46610,7 +46610,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -46642,7 +46642,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:47.680457Z",
+  "processada_em": "2027-01-02T06:34:17.013064Z",
   "tipo_imagem": "ilustracao_ia",
   "alt": "Balança em equilíbrio com dois símbolos idênticos, sem pessoas",
   "legenda": "Balança em equilíbrio com dois símbolos idênticos, sem pessoas",
@@ -46677,7 +46677,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -46709,7 +46709,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:48.065143Z",
+  "processada_em": "2027-01-02T06:34:17.339994Z",
   "tipo_imagem": "ilustracao_ia",
   "alt": "Escada de madeira em muro de tijolos rumo ao amanhecer, sem pessoas",
   "legenda": "Escada de madeira em muro de tijolos rumo ao amanhecer, sem pessoas",
@@ -46744,7 +46744,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -46776,7 +46776,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:48.677272Z",
+  "processada_em": "2027-01-02T06:34:17.857410Z",
   "tipo_imagem": "fotografia_documental",
   "alt": "Centro Histórico de São Luís",
   "legenda": "Centro Histórico de São Luís",
@@ -46814,7 +46814,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_destaque": {
@@ -46846,7 +46846,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:49.330716Z",
+  "processada_em": "2027-01-02T06:34:18.401416Z",
   "tipo_imagem": "fotografia_documental",
   "alt": "Ponta do Seixas, João Pessoa",
   "legenda": "Ponta do Seixas, João Pessoa",
@@ -46884,7 +46884,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_card": {
@@ -46898,7 +46898,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:50.151139Z",
+  "processada_em": "2027-01-02T06:34:19.093225Z",
   "tipo_imagem": "fotografia_documental",
   "alt": "Maragogi",
   "legenda": "Maragogi",
@@ -46936,7 +46936,7 @@
   "id_conteudo": null,
   "orgao": null,
   "carreira": null,
-  "estado": "pendente",
+  "estado": "aprovada",
   "problemas": [],
   "variantes": {
    "noticia_card": {
@@ -46950,7 +46950,7 @@
    }
   },
   "publicada": false,
-  "processada_em": "2027-01-02T05:18:50.210952Z",
+  "processada_em": "2027-01-02T06:34:19.143481Z",
   "tipo_imagem": "fotografia_documental",
   "alt": "Mercado Ver-o-Peso, Belém",
   "legenda": "Mercado Ver-o-Peso, Belém",
@@ -46972,6 +46972,496 @@
   "autor": "marcusrg",
   "fonte": "Wikimedia Commons / fonte indicada",
   "licenca_texto": "CC BY 2.0",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-INS-025": {
+  "id_midia": "BV-INS-025",
+  "arquivo_origem": "BV-INS-025-policia-civil-al-ia.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-INS-025__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-025__noticia_destaque.webp",
+    "bytes": 104978,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-INS-025__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-025__noticia_card.webp",
+    "bytes": 39140,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-INS-025__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-025__noticia_og.webp",
+    "bytes": 104086,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T06:34:10.215084Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Polícia Civil AL: ilustração temática gerada por IA",
+  "legenda": "Polícia Civil AL: ilustração temática gerada por IA",
+  "assuntos": [
+   "Polícia Civil AL: ilustração temática gerada por IA"
+  ],
+  "entidades": [
+   "Polícia Civil AL"
+  ],
+  "palavras_chave": [],
+  "lote": "06",
+  "id_original": "BV-INS-025",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "02032ea5d5fe67236de8017ddc6932caef108a5666d41c1db875d12e36dbaac0",
+  "dhash": "613317171b0b5bb300c3ef3494fd7ff7",
+  "locais": [],
+  "geografia": {},
+  "autor": "Probatux Academy",
+  "licenca_texto": "propria",
+  "restricoes": "Ilustração gerada por IA; identificar sempre como tal. Sem texto, sem pessoas, sem fachada. A silhueta do estado é estilizada e não é cartograficamente exata; não usar como mapa nem como representação oficial do órgão.",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-INS-026": {
+  "id_midia": "BV-INS-026",
+  "arquivo_origem": "BV-INS-026-policia-civil-ap-ia.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-INS-026__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-026__noticia_destaque.webp",
+    "bytes": 106878,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-INS-026__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-026__noticia_card.webp",
+    "bytes": 41628,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-INS-026__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-026__noticia_og.webp",
+    "bytes": 104272,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T06:34:10.708166Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Polícia Civil AP: ilustração temática gerada por IA",
+  "legenda": "Polícia Civil AP: ilustração temática gerada por IA",
+  "assuntos": [
+   "Polícia Civil AP: ilustração temática gerada por IA"
+  ],
+  "entidades": [
+   "Polícia Civil AP"
+  ],
+  "palavras_chave": [],
+  "lote": "06",
+  "id_original": "BV-INS-026",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "b903289518c233007cde779040f85a14cc6729b2ec10dd50332f1e0218621419",
+  "dhash": "45361619131313930100047b332cfff7",
+  "locais": [],
+  "geografia": {},
+  "autor": "Probatux Academy",
+  "licenca_texto": "propria",
+  "restricoes": "Ilustração gerada por IA; identificar sempre como tal. Sem texto, sem pessoas, sem fachada. A silhueta do estado é estilizada e não é cartograficamente exata; não usar como mapa nem como representação oficial do órgão.",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-INS-030": {
+  "id_midia": "BV-INS-030",
+  "arquivo_origem": "BV-INS-030-policia-civil-df-ia.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-INS-030__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-030__noticia_destaque.webp",
+    "bytes": 105500,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-INS-030__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-030__noticia_card.webp",
+    "bytes": 39258,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-INS-030__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-030__noticia_og.webp",
+    "bytes": 103118,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T06:34:11.153179Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Polícia Civil DF: ilustração temática gerada por IA",
+  "legenda": "Polícia Civil DF: ilustração temática gerada por IA",
+  "assuntos": [
+   "Polícia Civil DF: ilustração temática gerada por IA"
+  ],
+  "entidades": [
+   "Polícia Civil DF"
+  ],
+  "palavras_chave": [],
+  "lote": "06",
+  "id_original": "BV-INS-030",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "0d98538629f1910ad682c2c3bdfeb1b83635ae8723bbb4371d63d7e566ae81cd",
+  "dhash": "130b1313131393aa000868d71f7ff78a",
+  "locais": [],
+  "geografia": {},
+  "autor": "Probatux Academy",
+  "licenca_texto": "propria",
+  "restricoes": "Ilustração gerada por IA; identificar sempre como tal. Sem texto, sem pessoas, sem fachada. A silhueta do estado é estilizada e não é cartograficamente exata; não usar como mapa nem como representação oficial do órgão.",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-INS-031": {
+  "id_midia": "BV-INS-031",
+  "arquivo_origem": "BV-INS-031-policia-civil-es-ia.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-INS-031__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-031__noticia_destaque.webp",
+    "bytes": 100362,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-INS-031__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-031__noticia_card.webp",
+    "bytes": 39256,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-INS-031__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-031__noticia_og.webp",
+    "bytes": 98492,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T06:34:11.622703Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Polícia Civil ES: ilustração temática gerada por IA",
+  "legenda": "Polícia Civil ES: ilustração temática gerada por IA",
+  "assuntos": [
+   "Polícia Civil ES: ilustração temática gerada por IA"
+  ],
+  "entidades": [
+   "Polícia Civil ES"
+  ],
+  "palavras_chave": [],
+  "lote": "06",
+  "id_original": "BV-INS-031",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "9c2d927f14b76962c90dadf4b2bd17f089383f1be2c12d75a009bd82d21e078e",
+  "dhash": "211919191313139300031b499977ff87",
+  "locais": [],
+  "geografia": {},
+  "autor": "Probatux Academy",
+  "licenca_texto": "propria",
+  "restricoes": "Ilustração gerada por IA; identificar sempre como tal. Sem texto, sem pessoas, sem fachada. A silhueta do estado é estilizada e não é cartograficamente exata; não usar como mapa nem como representação oficial do órgão.",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-INS-032": {
+  "id_midia": "BV-INS-032",
+  "arquivo_origem": "BV-INS-032-policia-civil-go-ia.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-INS-032__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-032__noticia_destaque.webp",
+    "bytes": 136442,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-INS-032__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-032__noticia_card.webp",
+    "bytes": 48994,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-INS-032__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-032__noticia_og.webp",
+    "bytes": 132138,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T06:34:12.081032Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Polícia Civil GO: ilustração temática gerada por IA",
+  "legenda": "Polícia Civil GO: ilustração temática gerada por IA",
+  "assuntos": [
+   "Polícia Civil GO: ilustração temática gerada por IA"
+  ],
+  "entidades": [
+   "Polícia Civil GO"
+  ],
+  "palavras_chave": [],
+  "lote": "06",
+  "id_original": "BV-INS-032",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "0d77cabc8ec245719d6cacbd79516d7fbfc943bc9eb273d576087fe3975ceb52",
+  "dhash": "0f271b19313b39890104c49b376cf7f3",
+  "locais": [],
+  "geografia": {},
+  "autor": "Probatux Academy",
+  "licenca_texto": "propria",
+  "restricoes": "Ilustração gerada por IA; identificar sempre como tal. Sem texto, sem pessoas, sem fachada. A silhueta do estado é estilizada e não é cartograficamente exata; não usar como mapa nem como representação oficial do órgão.",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-INS-046": {
+  "id_midia": "BV-INS-046",
+  "arquivo_origem": "BV-INS-046-policia-civil-rr-ia.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-INS-046__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-046__noticia_destaque.webp",
+    "bytes": 113592,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-INS-046__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-046__noticia_card.webp",
+    "bytes": 40874,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-INS-046__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-046__noticia_og.webp",
+    "bytes": 113820,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T06:34:13.455879Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Polícia Civil RR: ilustração temática gerada por IA",
+  "legenda": "Polícia Civil RR: ilustração temática gerada por IA",
+  "assuntos": [
+   "Polícia Civil RR: ilustração temática gerada por IA"
+  ],
+  "entidades": [
+   "Polícia Civil RR"
+  ],
+  "palavras_chave": [],
+  "lote": "06",
+  "id_original": "BV-INS-046",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "a8cbeffc94038524bec90478f227bca859febbd40e92ce10b1703fd8a88d424f",
+  "dhash": "47860133333333ab430408933b5fffa3",
+  "locais": [],
+  "geografia": {},
+  "autor": "Probatux Academy",
+  "licenca_texto": "propria",
+  "restricoes": "Ilustração gerada por IA; identificar sempre como tal. Sem texto, sem pessoas, sem fachada. A silhueta do estado é estilizada e não é cartograficamente exata; não usar como mapa nem como representação oficial do órgão.",
+  "classificacao_motivo": "manifesto da Fábrica Visual"
+ },
+ "BV-INS-047": {
+  "id_midia": "BV-INS-047",
+  "arquivo_origem": "BV-INS-047-policia-civil-sc-ia.jpg",
+  "tema": "banco-visual-substituicoes",
+  "finalidade": "banco_visual_permanente",
+  "origem": "Banco Visual Permanente (Probatux)",
+  "fonte_url": null,
+  "licenca_url": null,
+  "licenca": "propria",
+  "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+  "ilustrativa": true,
+  "id_conteudo": null,
+  "orgao": null,
+  "carreira": null,
+  "estado": "pendente",
+  "problemas": [],
+  "variantes": {
+   "noticia_destaque": {
+    "arquivo": "BV-INS-047__noticia_destaque.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-047__noticia_destaque.webp",
+    "bytes": 111530,
+    "dimensoes": [
+     1200,
+     675
+    ]
+   },
+   "noticia_card": {
+    "arquivo": "BV-INS-047__noticia_card.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-047__noticia_card.webp",
+    "bytes": 40250,
+    "dimensoes": [
+     640,
+     360
+    ]
+   },
+   "noticia_og": {
+    "arquivo": "BV-INS-047__noticia_og.webp",
+    "chave": "m/portal/banco-visual-substituicoes/BV-INS-047__noticia_og.webp",
+    "bytes": 108164,
+    "dimensoes": [
+     1200,
+     630
+    ]
+   }
+  },
+  "publicada": false,
+  "processada_em": "2027-01-02T06:34:13.919528Z",
+  "tipo_imagem": "ilustracao_ia",
+  "alt": "Polícia Civil SC: ilustração temática gerada por IA",
+  "legenda": "Polícia Civil SC: ilustração temática gerada por IA",
+  "assuntos": [
+   "Polícia Civil SC: ilustração temática gerada por IA"
+  ],
+  "entidades": [
+   "Polícia Civil SC"
+  ],
+  "palavras_chave": [],
+  "lote": "06",
+  "id_original": "BV-INS-047",
+  "origem_banco": "banco_visual_permanente",
+  "fato_real": false,
+  "sha256": "037023d0ce2cac7a88dc68ef26e67ecdb89b9831de37189d9bf1981b2a342375",
+  "dhash": "538f2733131b538a409b8c60073bf7ce",
+  "locais": [],
+  "geografia": {},
+  "autor": "Probatux Academy",
+  "licenca_texto": "propria",
+  "restricoes": "Ilustração gerada por IA; identificar sempre como tal. Sem texto, sem pessoas, sem fachada. A silhueta do estado é estilizada e não é cartograficamente exata; não usar como mapa nem como representação oficial do órgão.",
   "classificacao_motivo": "manifesto da Fábrica Visual"
  }
 }
