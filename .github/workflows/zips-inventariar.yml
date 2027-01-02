@@ -43,7 +43,7 @@ jobs:
           # Nomes de arquivos dos kits não vão em claro ao log/artefato público: cifra híbrida (AES-256 + RSA-OAEP).
           openssl rand -hex 32 > k.txt
           openssl enc -aes-256-cbc -pbkdf2 -salt -in inventario-zips.json -out inv.enc -pass file:k.txt
-          openssl pkeyutl -encrypt -pubin -inkey scripts/inventario-chave-publica.pem -pkeyopt rsa_padding:oaep -in k.txt -out k.enc
+          openssl pkeyutl -encrypt -pubin -inkey scripts/inventario-chave-publica.pem -pkeyopt rsa_padding_mode:oaep -in k.txt -out k.enc
           python3 -I - <<'PY'
           import base64, zlib
           b = base64.b64encode(open('k.enc','rb').read()).decode() + '.' + base64.b64encode(open('inv.enc','rb').read()).decode()
