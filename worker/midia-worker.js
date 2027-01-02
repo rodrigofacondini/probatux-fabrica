@@ -4,7 +4,7 @@
 //   audio/catalogo-publico.json (Fábrica de Áudio: podcasts autorizados) -> campo "chave" de cada item
 // Os próprios catálogos e m/indice/** são públicos. Tudo o mais (estoque, estado, benchmark, teste) responde 404.
 const CAT_M = "m/catalogo-publico.json", CAT_A = "audio/catalogo-publico.json";
-const FORMATO = [/^m\/portal\/[a-z0-9-]+\/IM-[0-9a-f]{12}__[a-z_]+\.webp$/, /^audio\/podcasts\/[A-Za-z0-9._\/-]+\.(m4a|mp3|mp4)$/];
+const FORMATO = [/^m\/portal\/[a-z0-9-]+\/(?:IM-[0-9a-f]{12}|BV-[A-Z0-9]+(?:-[A-Z0-9]+)*)__[a-z_]+\.webp$/, /^audio\/podcasts\/[A-Za-z0-9._\/-]+\.(m4a|mp3|mp4)$/];
 const FIXOS = [/^m\/catalogo-publico\.json$/, /^audio\/catalogo-publico\.json$/, /^m\/indice\/(orgao\/)?[a-z0-9-]+\.json$/];
 const TTL_MEM = 60_000;
 let memo = { t: 0, set: null };
