@@ -53,15 +53,18 @@ jobs:
           print('partes', len(p))"
           rm -f k.txt inventario-zips.json inv.enc inv.z k.enc
       - name: Anotações 1
-        run: python3 -I -c "
+        run: |
+          python3 -I -c "
           p=open('partes.txt').read().split('\n')
           print('::notice title=inv-total::%d' % len(p))
           [print('::notice title=inv-%02d::%s' % (i, x)) for i, x in enumerate(p[:9])]"
       - name: Anotações 2
-        run: python3 -I -c "
+        run: |
+          python3 -I -c "
           p=open('partes.txt').read().split('\n')
           [print('::notice title=inv-%02d::%s' % (i+9, x)) for i, x in enumerate(p[9:19])]"
       - name: Anotações 3
-        run: python3 -I -c "
+        run: |
+          python3 -I -c "
           p=open('partes.txt').read().split('\n')
           [print('::notice title=inv-%02d::%s' % (i+19, x)) for i, x in enumerate(p[19:29])]"
