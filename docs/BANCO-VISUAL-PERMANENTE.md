@@ -39,3 +39,10 @@ Pontos por termo da imagem (entidade > assunto > palavra-chave) encontrado na ma
 2. Conferir o manifesto real do primeiro lote contra os apelidos de coluna.
 3. Rodar o workflow com `pendente`, olhar o relatório, depois com `aprovada` no R2 de homologação; o PND já lê o catálogo no próximo ciclo.
 4. Chaves gratuitas Pixabay/Pexels/Unsplash (opcional) e conferência dos acervos institucionais.
+
+## A05-R1 — integração do acervo real (535 imagens, 11 lotes)
+- **Rodar (homologação, sem R2, sem custo):** Actions → `banco-visual` → modo `homologacao`. Requer a variável `DRIVE_BANCO_VISUAL_ID=16kNvbIsTFYA_l3k5nta76iYT7lDeBFK9` e a conta de serviço já com leitura na pasta (nenhuma pasta nova, nenhum compartilhamento público). Produção (`modo=producao`, envia ao R2 de produção) só com autorização do fundador e da Direção-Geral.
+- O importador lê os manifestos reais (`fabrica/manifestos_bv.py`), reconhece versões/checkpoints, subpastas, nomes genéricos (por sha256), versões alternativas IA (`-IA`, `versao_alternativa_de`) e registra ausências (ex.: BV-POL-037).
+- Classes: fotografia_documental (autor + fonte + licença reconhecida + link do original), fotografia_ilustrativa, ilustracao_ia, origem_indeterminada. **Campo `tipo` ausente nunca vira IA.** GFDL e licença não confirmada ficam pendentes (exceção).
+- Arquivos sem manifesto (lote 03, "Imagem ChatGPT …"): a rodada gera folhas de contato (artefato `banco-visual-folhas`); a identificação vai em `midia/banco-visual/complementos/lote-03-*.json` (mesmo formato dos manifestos, chave `sha256`) e a importação seguinte incorpora sem mexer no código.
+- Relatórios: `midia/banco-visual/relatorios/consolidado.json` (total encontrado, importadas, duplicadas, exceções, ausentes, bytes).

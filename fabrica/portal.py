@@ -15,11 +15,11 @@ SLOTS = {
  "institucional_topo": (1920, 700), "area_aluno_topo": (1600, 400)}
 ESTADOS = ("pendente", "em_validacao", "aprovada", "rejeitada", "substituida")
 # Transparência visual (ordem A04): o leitor sempre sabe o que está vendo. IA nunca vira registro fotográfico.
-TIPOS_IMAGEM = ("fotografia_documental", "fotografia_ilustrativa", "ilustracao_ia")
+TIPOS_IMAGEM = ("fotografia_documental", "fotografia_ilustrativa", "ilustracao_ia", "origem_indeterminada")
 ROTULOS_TIPO = {"fotografia_documental": "Fotografia documental", "fotografia_ilustrativa": "Fotografia ilustrativa",
-                "ilustracao_ia": "Imagem ilustrativa gerada por inteligência artificial"}
+                "ilustracao_ia": "Imagem ilustrativa gerada por inteligência artificial", "origem_indeterminada": "Imagem de origem ainda não determinada"}
 OBRIG = ("tema", "finalidade", "origem", "licenca", "estado")
-LICENCAS_OK = ("propria", "institucional", "cc0", "dominio_publico", "cc_by", "gerada_gratis", "autorizada_fundador")
+LICENCAS_OK = ("propria", "institucional", "cc0", "dominio_publico", "cc_by", "cc_by_sa", "ogl", "godl", "gerada_gratis", "autorizada_fundador", "gfdl", "desconhecida")
 MIN_LADO = 540  # cobre slots de card 640x360 com upscale máximo ~18%
 
 def sha(b): return hashlib.sha256(b).hexdigest()
@@ -31,7 +31,9 @@ def validar(caminho, meta):
         if not meta.get(k): p.append(f"metadado ausente: {k}")
     if meta.get("estado") not in ESTADOS: p.append("estado inválido")
     if meta.get("licenca") not in LICENCAS_OK: p.append("licença não aceita para uso comercial automático")
-    if meta.get("licenca") == "cc_by" and not meta.get("credito"): p.append("CC BY exige crédito")
+    if meta.get("licenca") in ("cc_by", "cc_by_sa", "ogl", "godl") and not meta.get("credito"): p.append("licença com atribuição exige crédito")
+    if t_ind := (meta.get("tipo_imagem") == "origem_indeterminada" and meta.get("estado") == "aprovada"): p.append("origem indeterminada não pode ser aprovada (revisão humana primeiro)")
+    if meta.get("licenca") in ("gfdl", "desconhecida") and meta.get("estado") == "aprovada": p.append("licença que exige decisão humana não pode ser aprovada automaticamente")
     if meta.get("banco") and not meta.get("fonte_url"): p.append("foto de banco exige link da fonte")
     t = meta.get("tipo_imagem")
     if t is not None and t not in TIPOS_IMAGEM: p.append(f"tipo_imagem inválido: {t}")
@@ -52,7 +54,8 @@ def otimizar(caminho, slot, qualidade=82):
     b = io.BytesIO(); im.save(b, "WEBP", quality=qualidade, method=6)
     return b.getvalue()
 
-CAMPOS_BV = ("tipo_imagem", "alt", "legenda", "assuntos", "entidades", "palavras_chave", "lote", "id_original", "origem_banco", "fato_real", "sha256", "dhash")
+CAMPOS_BV = ("tipo_imagem", "alt", "legenda", "assuntos", "entidades", "palavras_chave", "lote", "id_original", "origem_banco", "fato_real", "sha256", "dhash",
+             "locais", "geografia", "autor", "fonte", "licenca_texto", "restricoes", "classificacao_motivo", "versao_alternativa_de", "drive_id")
 
 def processar(caminho, saida, r2=None, catalogo=None, meta=None):
     """caminho = imagem; metadados em <caminho>.json (ou `meta`, já em memória). Devolve registro do catálogo.
@@ -99,7 +102,8 @@ def indice_publico(cat, url=None):
     for r in cat.values():
         if r.get("publicada") and r.get("estado") == "aprovada":
             itens.append({k: r.get(k) for k in ("id_midia", "tema", "finalidade", "ilustrativa", "licenca", "licenca_url", "credito", "fonte_url", "id_conteudo", "orgao", "carreira",
-                                                 "tipo_imagem", "alt", "legenda", "assuntos", "entidades", "palavras_chave", "lote", "id_original", "origem_banco", "fato_real")}
+                                                 "tipo_imagem", "alt", "legenda", "assuntos", "entidades", "palavras_chave", "lote", "id_original", "origem_banco", "fato_real",
+                                                 "locais", "geografia", "autor", "fonte", "licenca_texto", "versao_alternativa_de")}
                          | {"rotulo_tipo": ROTULOS_TIPO.get(r.get("tipo_imagem"))}
                          | {"variantes": {s: (url(v["chave"]) if url else v["url"]) for s, v in r["variantes"].items() if v.get("url")}})
     return {"versao": 1, "gerado_em": datetime.datetime.utcnow().isoformat() + "Z", "itens": sorted(itens, key=lambda x: x["id_midia"])}

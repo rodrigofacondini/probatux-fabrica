@@ -77,7 +77,9 @@ class TestBancoVisual(unittest.TestCase):
         bv.processar_lote(self.lote, estado_padrao="aprovada", r2=R(), **self.kw)
         cat = json.load(open(self.kw["arq_catalogo"]))
         pub = portal.indice_publico(cat)
-        self.assertEqual(len(pub["itens"]), 2)
+        # L01-002 não declara tipo: NÃO vira IA nem foto; fica 'origem_indeterminada', pendente, fora do índice público (A05-R1)
+        self.assertEqual([x["id_original"] for x in pub["itens"]], ["L01-001"])
+        self.assertEqual(cat["BV-L01-002"]["tipo_imagem"], "origem_indeterminada"); self.assertEqual(cat["BV-L01-002"]["estado"], "pendente")
         it = [x for x in pub["itens"] if x["id_original"] == "L01-001"][0]
         self.assertEqual(it["rotulo_tipo"], "Imagem ilustrativa gerada por inteligência artificial"); self.assertIn("assuntos", it)
 
