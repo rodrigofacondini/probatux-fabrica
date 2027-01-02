@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "banco": "openverse",
+  "id": "97439a18-3013-4599-aad4-0eb1c8e8e10c",
+  "url": "https://live.staticflickr.com/244/454611567_498aa9b2d5_b.jpg",
+  "pagina": "https://www.flickr.com/photos/49503185029@N01/454611567",
+  "licenca": "cc_by",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "credito": "marcusrg - Hello, nice to meet you!",
+  "titulo": "Ver-o-Peso - Belém do Pará",
+  "largura": 1024,
+  "altura": 624
+ },
+ {
+  "banco": "openverse",
+  "id": "feaf6e85-5eed-422b-ac06-5ccf327da07a",
+  "url": "https://live.staticflickr.com/2806/9702820420_e719b1231c_b.jpg",
+  "pagina": "https://www.flickr.com/photos/39097610@N04/9702820420",
+  "licenca": "cc_by",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "credito": "emerson.pardo",
+  "titulo": "Trabalhador no Ver-O-Peso",
+  "largura": 1024,
+  "altura": 683
+ },
+ {
+  "banco": "openverse",
+  "id": "8acfbc47-2772-4dcd-ae2d-004bf89d390b",
+  "url": "https://live.staticflickr.com/2068/2056131666_ab13e0d80f_b.jpg",
+  "pagina": "https://www.flickr.com/photos/8518656@N07/2056131666",
+  "licenca": "cc_by",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
+  "credito": "Jay Woodworth",
+  "titulo": "Belem, Brazil, Ver o Peso Market",
+  "largura": 1024,
+  "altura": 768
+ }
+]
