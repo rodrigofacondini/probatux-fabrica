@@ -1,0 +1,958 @@
+{
+ "ordem": "PA-DG-BANCO-VISUAL-003",
+ "lote": "03 — Segurança, Sociedade e Educação",
+ "data": "2027-01-02",
+ "status": "MANIFESTO COMPLEMENTAR — identificação visual dos arquivos com nome genérico",
+ "observacoes": [
+  "Complementa BV-SOC-03-Manifesto-Parcial.json. Mantidos pendentes (sem imagem identificada): BV-SOC-018 Segurança nas fronteiras, BV-SOC-025 Igualdade racial, BV-SOC-026 Igualdade de gênero, BV-SOC-030 Mobilidade social.",
+  "Quatro arquivos são cópias em PNG de imagens já importadas (SOC-001, 002, 004 e 012) e um é duplicata de 21_43_42: não entram novamente.",
+  "Confiança 'media': assunto plausível, a confirmar pela Direção; a imagem em si é válida."
+ ],
+ "registros": [
+  {
+   "identificador": "BV-SOC-016",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_42.png",
+   "assunto_principal": "Proteção à infância",
+   "categoria": "Proteção social",
+   "palavras_chave": [
+    "criança",
+    "infância",
+    "acolhimento",
+    "assistência social"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Profissional de assistência conversa com uma criança acompanhada da responsável. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher à mesa conversa com menina de laço rosa e outra mulher, em sala com brinquedos.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2097830,
+   "sha256": "8c540df0bed89f15e3e9ee06a56c800e4fd755ad36fc64b19f2e51087dd0d1bb",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-017",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_44_15.png",
+   "assunto_principal": "Proteção aos idosos",
+   "categoria": "Proteção social",
+   "palavras_chave": [
+    "idosa",
+    "idoso",
+    "atendimento",
+    "assistência social"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Agente de assistência social atende uma idosa e a orienta sobre documentos. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher de colete conversa com senhora idosa sentada à mesa, com papéis.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2411442,
+   "sha256": "19b3835e0d262e3a3a662dbafe33abe8bd7747fe030ec2b4a1fd2f67f284bd02",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-019",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_44_04.png",
+   "assunto_principal": "Operações de busca e salvamento",
+   "categoria": "Segurança e emergências",
+   "palavras_chave": [
+    "busca e salvamento",
+    "resgate",
+    "mapa",
+    "capacete"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Equipe de resgate de capacete e colete laranja planeja a busca sobre um mapa. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Quatro pessoas com capacetes e coletes laranja olham um mapa, com cordas e mochila.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2566390,
+   "sha256": "252ad2d8e4bd49369472815b127e5374d8828e05e54d051f99edc82070b037c5",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-020",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_01.png",
+   "assunto_principal": "Atendimento a emergências",
+   "categoria": "Segurança e emergências",
+   "palavras_chave": [
+    "emergência",
+    "paramédicos",
+    "ambulância",
+    "socorro"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Paramédicos acolhem um homem ao lado de uma ambulância. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Dois socorristas de uniforme agachados confortam um homem sentado; ambulância ao fundo.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2338713,
+   "sha256": "e0b8bef7d02647d43c8683f21e6124a3fe89a4c588617c9bfa5cbb14ac39ecda",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-021",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_11.png",
+   "assunto_principal": "Inclusão social",
+   "categoria": "Sociedade",
+   "palavras_chave": [
+    "inclusão",
+    "diversidade",
+    "cadeira de rodas",
+    "oficina"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Grupo diverso, incluindo uma pessoa cadeirante, participa de uma oficina criativa. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Pessoas ao redor de uma mesa com materiais de arte, entre elas uma em cadeira de rodas.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2451858,
+   "sha256": "d8dace6fc78d507c99ef032d3bf85be2fc7c07345a421d008d5a1025f478684e",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-022",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_44_22.png",
+   "assunto_principal": "Acessibilidade urbana",
+   "categoria": "Sociedade",
+   "palavras_chave": [
+    "acessibilidade",
+    "cadeirante",
+    "piso tátil",
+    "calçada"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Cadeirante atravessa a calçada com rebaixamento e piso tátil. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Homem em cadeira de rodas numa calçada com piso tátil amarelo e faixa de pedestres.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2778729,
+   "sha256": "ac6b4e9587cc02aff3df45d34ef5bf8793dc697aa6873a389fcaf0e5d4f34c99",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-023",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_54.png",
+   "assunto_principal": "Cordão de girassóis",
+   "categoria": "Sociedade",
+   "palavras_chave": [
+    "cordão de girassóis",
+    "deficiências ocultas",
+    "identificação",
+    "inclusão"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Mulher usa o cordão de girassóis, símbolo de deficiências ocultas. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher sorri ao ar livre usando um cordão verde com girassóis.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2391520,
+   "sha256": "91a9ba102fcc4fd0bd6f1a2a7e519a061e29e987aea12e58e8575724cbc0cfe2",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-024",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_02.png",
+   "assunto_principal": "Diversidade cultural",
+   "categoria": "Sociedade",
+   "palavras_chave": [
+    "diversidade cultural",
+    "artesanato",
+    "feira",
+    "cultura popular"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Pessoas de origens diversas conversam numa feira de artesanato. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Grupo sorridente diante de uma barraca de tecidos e artesanato ao ar livre.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2883776,
+   "sha256": "b2312e05f801bb3345e850d7083478e37c43aebc22a71a3303db54676f6a7efa",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-027",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_58.png",
+   "assunto_principal": "Migração interna",
+   "categoria": "Sociedade",
+   "palavras_chave": [
+    "migração",
+    "família",
+    "viagem",
+    "rodoviária"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Família com malas aguarda numa estação rodoviária. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Casal e uma menina sentados com malas numa plataforma, com ônibus ao fundo.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2425654,
+   "sha256": "c7dbc3f32d73a10c2fd03f4dbbff9462a4882123e22d662357d113ce99a71df2",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-028",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_29.png",
+   "assunto_principal": "População em situação de rua",
+   "categoria": "Proteção social",
+   "palavras_chave": [
+    "situação de rua",
+    "abordagem social",
+    "assistência",
+    "escuta"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Assistente social conversa com um homem em situação de rua num banco de praça. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher de colete faz anotações enquanto conversa com homem de casaco num banco.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2399561,
+   "sha256": "081b23719aae75cd234d75e5e882431acea006be13ea60dbb7b16f7c223be33d",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-029",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_25.png",
+   "assunto_principal": "Habitação popular",
+   "categoria": "Sociedade",
+   "palavras_chave": [
+    "habitação popular",
+    "moradia",
+    "conjunto habitacional",
+    "bairro"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Moradores caminham num conjunto de casas populares ao entardecer. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Rua com casas coloridas, árvores e pessoas caminhando ao pôr do sol.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 3031834,
+   "sha256": "36608829f3bba002f2796c5e48fbb7326a0a28c89993fca49d88c7db2962018a",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-031",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_46.png",
+   "assunto_principal": "Educação infantil",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "educação infantil",
+    "creche",
+    "crianças",
+    "brincadeira"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Professora brinca com crianças pequenas de blocos de montar. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher sentada no chão com crianças pequenas empilhando blocos coloridos.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2204404,
+   "sha256": "f8ff284108121abc6ca654c9ac2761f597777cbcdf3e253c8bf57244dc7e0337",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-032",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_49.png",
+   "assunto_principal": "Ensino fundamental",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "ensino fundamental",
+    "escola",
+    "professora",
+    "alunos"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Professora acompanha alunos do ensino fundamental em atividade em sala. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Professora inclinada sobre a mesa com crianças de uniforme escrevendo em cadernos.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2300664,
+   "sha256": "9bdfc361144a5da11231f0ab28eb7e15b00fa45f462d19db5a7cb7a0696559d8",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-033",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_31.png",
+   "assunto_principal": "Ensino médio",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "ensino médio",
+    "laboratório",
+    "estudantes",
+    "ciências"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Estudantes do ensino médio realizam atividade com um microscópio. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Adolescentes de uniforme em volta de uma mesa com microscópio e planta.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2197972,
+   "sha256": "24eb5eeb763502877a7f3c279a7df21f075bed3eb06940daccf4067bbf7c5e5f",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-034",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_51.png",
+   "assunto_principal": "Ensino superior",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "ensino superior",
+    "universidade",
+    "campus",
+    "estudantes"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Universitários estudam juntos ao ar livre no campus. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Quatro jovens sorridentes com notebook e livros numa mesa externa, com prédio ao fundo.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2458581,
+   "sha256": "3e3812b2b54cf60a1ced4be5c4d1121882559cfcf69844c4d38764411c669ecb",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-035",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_37.png",
+   "assunto_principal": "Educação profissional",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "educação profissional",
+    "curso técnico",
+    "eletrotécnica",
+    "oficina"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Instrutora orienta alunos de curso técnico numa bancada de eletricidade. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Quatro pessoas de óculos de proteção e macacão montam um circuito elétrico.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2411108,
+   "sha256": "58fd9829f050abb49bea9605d8c9d0d9a5fdd4aa863781a21906a54aa69db7ee",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-036",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_34.png",
+   "assunto_principal": "Educação especial",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "educação especial",
+    "material tátil",
+    "inclusão escolar",
+    "atendimento educacional"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Professora trabalha com crianças usando materiais sensoriais e didáticos. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher e crianças ao redor de uma mesa com bolas sensoriais e peças de contagem.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2374139,
+   "sha256": "404acfbd3cbb516c1b00f9c70ad17c708bab3e5a89dbe3dddfc5d80b3308d339",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "media",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-037",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_21.png",
+   "assunto_principal": "Alfabetização",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "alfabetização",
+    "escrita",
+    "cartões de letras",
+    "criança"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Professora acompanha uma criança que escreve com cartões de letras à mesa. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher e menino escrevendo num caderno, com cartões e livros coloridos.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2122262,
+   "sha256": "1fcf45eaa84b9f380a9e459e4cd80dbd74e610c0c2143abcf69567b61896f7eb",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-038",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_22.png",
+   "assunto_principal": "Educação de jovens e adultos",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "educação de jovens e adultos",
+    "EJA",
+    "alfabetização de adultos",
+    "sala de aula"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Adultos estudam numa turma de educação de jovens e adultos com o professor. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Professor orienta alunos adultos sorridentes, que escrevem em cadernos.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2256555,
+   "sha256": "d096a32e45bd04baa8ddf4e5f359841257b8217763ab68d96818ee68449b0daf",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-039",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_25.png",
+   "assunto_principal": "Bibliotecas públicas",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "biblioteca pública",
+    "leitura",
+    "livros",
+    "leitores"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Leitores de várias idades usam uma biblioteca pública. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher mostra um livro a um jovem de mochila; pessoas leem às mesas ao fundo.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2429576,
+   "sha256": "5b7909a585d6dcd5bfa1f06dd2b228a8dfe479701d36557860311c052716696d",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-040",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_19.png",
+   "assunto_principal": "Formação de professores",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "formação de professores",
+    "formação continuada",
+    "oficina",
+    "docentes"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Formadora conduz um encontro de formação com educadores. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher em pé fala a um grupo sentado à mesa com cadernos e notebook.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2381950,
+   "sha256": "143aaf63860ba817d785798423cd58251de6813b9e6838a1d29823d371526a6f",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "media",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-041",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_40_55.png",
+   "assunto_principal": "Candidatos estudando",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "candidatos",
+    "estudo",
+    "concurso",
+    "biblioteca"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Três candidatos estudam numa biblioteca com livros, caderno e notebook. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Pessoas sentadas à mesa de biblioteca lendo, escrevendo e usando notebook.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2377943,
+   "sha256": "5e16fa1707b9bc0d6d3510fd0fce99a38fa62f3dab9354aa3dc547cb763d2905",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-042",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_11.png",
+   "assunto_principal": "Realização de prova objetiva",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "prova objetiva",
+    "concurso",
+    "sala de prova",
+    "candidato"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Candidato faz uma prova em sala com outros candidatos e uma fiscal ao fundo. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Jovem escreve numa carteira; outros candidatos e uma fiscal em pé ao fundo.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 1941776,
+   "sha256": "06e8f08c70952ed69505d8485e4ef18ea345bdac1fdb44dfae8a38b4616ae476",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-043",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_42.png",
+   "assunto_principal": "Preparação para redação",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "redação",
+    "escrita",
+    "estudo",
+    "livros"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Estudante escreve um texto em caderno ao lado de livros abertos. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher escreve à mesa com livros abertos, caneca e planta.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2035818,
+   "sha256": "dfdc4674e2c2bd831a13999acebe3b804d8a8ac743587da13ecad84311f89d3f",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-044",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_13.png",
+   "assunto_principal": "Ensino a distância",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "ensino a distância",
+    "EAD",
+    "videoaula",
+    "fone de ouvido"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Estudante acompanha uma videoaula em casa e faz anotações. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Jovem de fone de ouvido escreve num caderno diante de um notebook com professor em vídeo.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2052421,
+   "sha256": "76f64d4e1c15e9eca7ac6b9d091ded85a6b24eefc7f03c4461fb15ad18d691a5",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-045",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_16.png",
+   "assunto_principal": "Estudos digitais",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "estudos digitais",
+    "tablet",
+    "notebook",
+    "estudo online"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Estudante usa tablet e notebook para estudar. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Rapaz de óculos escreve numa tablet, com notebook, cadernos e plantas na mesa.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2284907,
+   "sha256": "62c8ab6fa7a25831981efc121f86691b6a4944c33e7f7cec2ec7b173ccf4b220",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "media",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-046",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_06.png",
+   "assunto_principal": "Planejamento de estudos",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "planejamento de estudos",
+    "agenda",
+    "cronograma",
+    "organização"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Pessoa preenche uma agenda de estudos sobre a mesa. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mão escreve num planner aberto; canetas marca-texto, café e bloco de notas ao redor.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2469224,
+   "sha256": "8ed53603734c7f8a36855baf0ccd9f5075c84cf4834287d777edf0724cb947f3",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-047",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_37.png",
+   "assunto_principal": "Revisão de conteúdos",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "revisão",
+    "flashcards",
+    "memorização",
+    "estudo"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Estudante revisa conteúdos com cartões de memorização. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher segura dois cartões coloridos; livros, canetas e notas sobre a mesa.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2069964,
+   "sha256": "49046b040e52d5432fa1750b5858267779aaf57e2594d3d8f3e1da8399899a8c",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-048",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_55.png",
+   "assunto_principal": "Teste de aptidão física",
+   "categoria": "Segurança e emergências",
+   "palavras_chave": [
+    "aptidão física",
+    "teste físico",
+    "corrida",
+    "pista"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Candidatos correm numa pista de atletismo enquanto um avaliador acompanha. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Seis pessoas correndo numa pista vermelha; um avaliador com prancheta à esquerda.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: alta).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2634252,
+   "sha256": "828739a526eb00d8fef26e0a7da3fccd3a85642d711e4b69e3837d37b9999ab5",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "alta",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-049",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_40.png",
+   "assunto_principal": "Formação de servidores",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "formação de servidores",
+    "capacitação",
+    "treinamento",
+    "serviço público"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Instrutora conduz uma capacitação para servidores numa sala. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher em pé apresenta diante de um quadro a um grupo sentado em roda.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2202124,
+   "sha256": "04879316d0a5e9f1dc4661ee5f1fc6e2835b9e6b74dc730ae96d72a74200ba3d",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "media",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-050",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_17.png",
+   "assunto_principal": "Pesquisa acadêmica",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "pesquisa acadêmica",
+    "estudo em grupo",
+    "biblioteca",
+    "universidade"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Pesquisadores discutem um trabalho numa biblioteca universitária. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Cinco pessoas à mesa com livros e notebook em debate, cercadas de estantes.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2278239,
+   "sha256": "23b648688161fae2a97d73a0131d0fbc10f8e65e74aa7361b1d6b1b416c4b3ca",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "media",
+    "excedente_sem_assunto_no_manifesto": false
+   }
+  },
+  {
+   "identificador": "BV-SOC-051",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_41_56.png",
+   "assunto_principal": "Atendimento a estudantes",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "atendimento",
+    "secretaria",
+    "matrícula",
+    "estudante"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Servidores atendem um estudante no balcão de uma secretaria escolar. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Duas pessoas de camisa escura atendem um jovem de mochila, com tablet e monitor.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 1913203,
+   "sha256": "99a56e856639d0198e27c87614552a13a7d35d5709ded2b4947b1a223b4452c5",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "media",
+    "excedente_sem_assunto_no_manifesto": true
+   }
+  },
+  {
+   "identificador": "BV-SOC-052",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_42_32.png",
+   "assunto_principal": "Treinamento técnico supervisionado",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "treinamento técnico",
+    "mentoria",
+    "indústria",
+    "laboratório"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Instrutora ensina um aprendiz em laboratório industrial. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher de óculos de proteção mostra uma peça a um homem de macacão; notebook à frente.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2301010,
+   "sha256": "916d9bc87b2d258bc145692251930df367d4c54970f4cb77f70ab5b150354e0b",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "media",
+    "excedente_sem_assunto_no_manifesto": true
+   }
+  },
+  {
+   "identificador": "BV-SOC-053",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_43_08.png",
+   "assunto_principal": "Estudo individual com notebook",
+   "categoria": "Educação",
+   "palavras_chave": [
+    "estudo individual",
+    "notebook",
+    "anotações",
+    "biblioteca"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Estudante faz anotações diante do notebook numa sala de estudo. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Mulher de cabelo cacheado escreve num caderno com notebook e caneca à frente.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2138482,
+   "sha256": "f08f030ee370077350cc84fc3945b21fe1d91c18d479216788f7ddc083c3dac5",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "media",
+    "excedente_sem_assunto_no_manifesto": true
+   }
+  },
+  {
+   "identificador": "BV-SOC-054",
+   "arquivo": "Imagem ChatGPT 1_01_2027, 21_44_09.png",
+   "assunto_principal": "Trabalho colaborativo em equipe",
+   "categoria": "Sociedade",
+   "palavras_chave": [
+    "trabalho em equipe",
+    "reunião",
+    "colaboração",
+    "escritório"
+   ],
+   "instituicoes_localidades": "Cenário genérico; Brasil",
+   "legenda": "Equipe discute um projeto em volta de notebooks. (Imagem ilustrativa gerada por IA.)",
+   "texto_alternativo": "Cinco pessoas de idades variadas conversam à mesa com notebooks e canecas.",
+   "origem": "Imagem ilustrativa gerada por IA",
+   "condicoes_restricoes": "Ilustração gerada por IA; não apresentar como fotografia nem como registro de pessoa, local ou evento real. Origem inferida do nome do arquivo (\"Imagem ChatGPT\") e do manifesto do lote (imagens de IA); assunto identificado por revisão visual (confiança: media).",
+   "formato": "PNG",
+   "status_producao": "produzida",
+   "status_drive": "depositada e verificada",
+   "tamanho_bytes": 2064331,
+   "sha256": "bec994ee3c4658c54a8801a63449d85df2d713678c60204efa874f1cbd3f5bbe",
+   "identificacao": {
+    "metodo": "revisão visual da folha de contato",
+    "confianca": "media",
+    "excedente_sem_assunto_no_manifesto": true
+   }
+  }
+ ]
+}
