@@ -111,6 +111,18 @@ def extrair(slug, zip_path):
                      'problemas': sorted(set(prob))[:40], 'comentarios': len(coment)})
     return {'slug': slug, 'simulados': sims}
 
+def diagnostico(slug, zip_path):
+    """Amostra do texto dos PDFs candidatos (para ajustar o extrator); sai cifrada, nunca em log."""
+    z = zipfile.ZipFile(zip_path); out = []
+    with tempfile.TemporaryDirectory() as d:
+        for i in z.infolist():
+            if i.is_dir() or not i.filename.lower().endswith('.pdf'): continue
+            if not re.search(r'prova|simul|gabar|chave|coment|resol', i.filename, re.I): continue
+            p = os.path.join(d, 'x.pdf'); open(p, 'wb').write(z.read(i)); t = pdf_texto(p)
+            m = re.search(r'gabarito', t, re.I)
+            out.append({'caminho': i.filename, 'chars': len(t), 'inicio': t[:1800], 'meio': t[len(t)//2:len(t)//2+1200], 'gabarito': t[m.start():m.start()+1200] if m else ''})
+    return {'slug': slug, 'arquivos': out}
+
 def baixar(file_id, destino, token):
     req = urllib.request.Request(f'https://www.googleapis.com/drive/v3/files/{file_id}?alt=media&supportsAllDrives=true', headers={'Authorization': 'Bearer ' + token})
     with urllib.request.urlopen(req, timeout=300) as r, open(destino, 'wb') as f:
@@ -119,6 +131,8 @@ def baixar(file_id, destino, token):
             if not b: break
             f.write(b)
 
+DIAG = len(sys.argv) > 3 and sys.argv[3] == 'diag'
+
 def main():
     pares = [p.split(':', 1) for p in sys.argv[1].split(',') if ':' in p]
     token = os.environ['GOOGLE_ACCESS_TOKEN']; saida = {}
@@ -126,10 +140,11 @@ def main():
         with tempfile.TemporaryDirectory() as d:
             z = os.path.join(d, 'k.zip')
             try:
-                baixar(fid, z, token); saida[slug] = extrair(slug, z)
+                baixar(fid, z, token); saida[slug] = (diagnostico if DIAG else extrair)(slug, z)
             except urllib.error.HTTPError as e:
                 saida[slug] = {'slug': slug, 'erro': f'http_{e.code}', 'simulados': []}
     json.dump(saida, open(sys.argv[2], 'w'), ensure_ascii=False)
+    if DIAG: return
     lin = []
     for s, v in saida.items():
         sims = v['simulados']; q = sum(len(x['itens']) for x in sims); com = sum(1 for x in sims if x['problemas'])

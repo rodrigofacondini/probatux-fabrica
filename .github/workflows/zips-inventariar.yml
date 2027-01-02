@@ -26,7 +26,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install pypdf
       - run: sudo apt-get install -y poppler-utils >/dev/null
-        if: ${{ inputs.modo == 'simulados' }}
+        if: ${{ startsWith(inputs.modo, 'simulados') }}
       - id: auth
         uses: google-github-actions/auth@v2
         with:
@@ -35,15 +35,15 @@ jobs:
           token_format: access_token
           access_token_scopes: https://www.googleapis.com/auth/drive.readonly
       - name: Extrair simulados
-        if: ${{ inputs.modo == 'simulados' }}
-        run: python3 scripts/extrair_simulados.py "${{ inputs.ids }}" inventario-zips.json
+        if: ${{ startsWith(inputs.modo, 'simulados') }}
+        run: python3 scripts/extrair_simulados.py "${{ inputs.ids }}" inventario-zips.json ${{ inputs.modo == 'simulados-diag' && 'diag' || '' }}
         env: { GOOGLE_ACCESS_TOKEN: "${{ steps.auth.outputs.access_token }}" }
       - name: Inventariar
-        if: ${{ inputs.modo != 'simulados' }}
+        if: ${{ !startsWith(inputs.modo, 'simulados') }}
         run: python3 scripts/inventariar_drive_zips.py "${{ inputs.ids }}" inventario-zips.json
         env: { GOOGLE_ACCESS_TOKEN: "${{ steps.auth.outputs.access_token }}" }
       - name: Resumo (só contagens)
-        if: ${{ inputs.modo != 'simulados' }}
+        if: ${{ !startsWith(inputs.modo, 'simulados') }}
         run: |
           python3 -I - <<'PY'
           import json
