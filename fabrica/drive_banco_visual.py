@@ -2,7 +2,7 @@
 Pasta-mãe (id em DRIVE_BANCO_VISUAL_ID): uma subpasta por lote ('01 — Economia…', 'Lote 07 — …'), com subpastas livres dentro (recursivo).
 Usa as permissões que já existem (conta de serviço/WIF somente leitura): não cria pasta, não copia arquivo no Drive e não ativa compartilhamento.
 Lote novo, arquivo novo ou manifesto novo = aparece sozinho na próxima rodada; nenhuma linha de código muda. Originais NÃO vão para o repositório."""
-import os, sys, json, tempfile, shutil, hashlib, re
+import os, re, sys, json, tempfile, shutil, hashlib, re
 from urllib.parse import quote
 from . import drive_entrada as d, banco_visual as bv
 
@@ -48,6 +48,7 @@ def _pasta_lote(tmp, n):
 
 def rodada(raiz_id, estado="pendente", so_lote=None, r2=None):
     rels = []
+    so_lote = bv.lote_de(so_lote) if so_lote else None          # '3', '03' e 'Lote 3' valem o mesmo lote
     for sub in listar_todos(raiz_id):
         if sub.get("mimeType") != "application/vnd.google-apps.folder": continue
         n = bv.lote_de(sub["name"])
@@ -59,6 +60,7 @@ def rodada(raiz_id, estado="pendente", so_lote=None, r2=None):
                 rel["inventario_drive"] = {"arquivos_de_imagem_encontrados": len(inv), "bytes_originais": sum(i["bytes"] for i in inv),
                                            "divergentes_do_checksum": [i for i in inv if i.get("erro")]}
                 rels.append(rel)
+                json.dump(rel, open(os.path.join("midia/banco-visual/relatorios", f"lote-{n}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)   # guarda o inventário do Drive junto do relatório do lote
                 sem = rel.get("arquivos_sem_manifesto") or []
                 if sem:       # nomes genéricos sem manifesto: folhas de contato para identificação semântica (ver fabrica/folha_de_contato.py)
                     from .folha_de_contato import folhas
@@ -72,9 +74,20 @@ def consolidar(rels):
     """Números do relatório final da ordem A05-R1."""
     soma = lambda k: sum(len(r.get(k, [])) for r in rels)
     return {"lotes": len(rels), "imagens_encontradas": sum(r["inventario_drive"]["arquivos_de_imagem_encontrados"] for r in rels if "inventario_drive" in r),
-            "importadas_agora": soma("importadas"), "ja_importadas": soma("ja_importadas"), "duplicadas": soma("duplicadas"), "excecoes": soma("excecoes"),
+            "importadas_agora": soma("importadas"), "importadas_total": soma("importadas") + soma("ja_importadas"), "ja_importadas": soma("ja_importadas"), "duplicadas": soma("duplicadas"), "excecoes": soma("excecoes"),
             "integridade": soma("integridade"), "invalidas": soma("invalidas"), "ausentes": [a for r in rels for a in r.get("ausentes", [])],
             "arquivos_sem_manifesto": soma("arquivos_sem_manifesto"), "bytes_originais_no_drive": sum(r["inventario_drive"]["bytes_originais"] for r in rels if "inventario_drive" in r)}
+
+
+def consolidado_do_disco(pasta="midia/banco-visual/relatorios"):
+    """Relatórios de TODOS os lotes já processados (uma rodada de um lote só não apaga o consolidado dos outros)."""
+    out = []
+    for f in sorted(os.listdir(pasta)):
+        if re.match(r"^lote-\d+\.json$", f):
+            r = json.load(open(os.path.join(pasta, f), encoding="utf-8"))
+            r.setdefault("inventario_drive", {"arquivos_de_imagem_encontrados": r.get("arquivos_na_pasta", 0), "bytes_originais": 0})
+            out.append(r)
+    return out
 
 
 if __name__ == "__main__":
@@ -83,6 +96,7 @@ if __name__ == "__main__":
     r2 = R2.do_ambiente() if modo == "producao" else None
     estado = os.environ.get("BV_ESTADO") or ("aprovada" if modo == "homologacao" else "pendente")
     r = rodada(os.environ["DRIVE_BANCO_VISUAL_ID"], estado, os.environ.get("BV_LOTE") or None, r2)
-    resumo = consolidar(r); os.makedirs("midia/banco-visual/relatorios", exist_ok=True)
+    if not r: raise SystemExit("nenhum lote processado (confira o campo lote); consolidado mantido")
+    r = consolidado_do_disco(); resumo = consolidar(r); os.makedirs("midia/banco-visual/relatorios", exist_ok=True)
     json.dump(resumo, open("midia/banco-visual/relatorios/consolidado.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps(resumo, ensure_ascii=False, indent=1))
