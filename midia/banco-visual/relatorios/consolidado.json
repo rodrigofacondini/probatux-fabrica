@@ -1,13 +1,98 @@
 {
- "lotes": 0,
- "imagens_encontradas": 0,
- "importadas_agora": 0,
+ "lotes": 11,
+ "imagens_encontradas": 535,
+ "importadas_agora": 485,
  "ja_importadas": 0,
  "duplicadas": 0,
- "excecoes": 0,
+ "excecoes": 4,
  "integridade": 0,
- "invalidas": 0,
- "ausentes": [],
- "arquivos_sem_manifesto": 0,
- "bytes_originais_no_drive": 0
+ "invalidas": 4,
+ "ausentes": [
+  {
+   "id": "BV-INS-025",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-026",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-030",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-031",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-032",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-038",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-041",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-045",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-046",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-047",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-048",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-049",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-INS-050",
+   "assunto": null,
+   "motivo": "pendente no manifesto",
+   "manifesto": "BV-INS-Manifesto.json"
+  },
+  {
+   "id": "BV-POL-037",
+   "assunto": "Justiça Eleitoral",
+   "motivo": "HTTP 400, moderation_blocked, etapa de entrada; não foi gerado nem depositado arquivo.",
+   "manifesto": "BV-POL-L02-Manifesto-CP05-Parcial.json"
+  }
+ ],
+ "arquivos_sem_manifesto": 46,
+ "bytes_originais_no_drive": 1320452608
 }
