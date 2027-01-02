@@ -3,7 +3,7 @@
 sob kits/<slug>/<chave>.pdf, com chave = sha1(slug + NUL + 'drive:' + idDoArquivo)[:20]. Nada é copiado no Drive nem regenerado.
 Entradas: "slug:pasta:ID" (varre subpastas) ou "slug:arquivo:ID". Idempotente. Logs: só contagens; inventário (nomes, ids, páginas, sha256) em JSON cifrado.
 Uso: GOOGLE_ACCESS_TOKEN=... R2_*=... python3 scripts/carregar_pastas_r2.py "slug:pasta:ID,..." saida.json"""
-import os, sys, json, hashlib, io, urllib.request, urllib.error, urllib.parse, importlib.util
+import os, sys, json, re, hashlib, io, urllib.request, urllib.error, urllib.parse, importlib.util
 raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sp = importlib.util.spec_from_file_location('r2', os.path.join(raiz, 'cms', 'r2_estado.py')); r2m = importlib.util.module_from_spec(sp); sp.loader.exec_module(r2m)
 try:
@@ -58,7 +58,7 @@ def main():
                     lt = PdfReader(io.BytesIO(dados)); reg['paginas'] = len(lt.pages)
                     txt = '\n'.join((p.extract_text() or '') for p in lt.pages)
                     reg['caracteres'] = len(txt.strip())
-                    reg['unidades'] = [l.strip()[:110] for l in txt.split('\n') if l.strip().lower().startswith('unidade')][:80]
+                    reg['unidades'] = [l.strip()[:110] for l in txt.split('\n') if re.match(r'^(unidade|[A-Za-z]{2,5}-\d{2}\s*[—–-])', l.strip(), re.I)][:80]
                 except Exception: reg['pdf_ok'] = False
             if existe(bucket, k): exist += 1
             else: bucket.por(k, dados, 'application/pdf'); novos += 1
