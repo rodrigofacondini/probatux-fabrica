@@ -25,7 +25,7 @@ def inventariar(slug, caminho):
                 reg["paginas"] = n; pag_total += n
                 texto = ''.join((pg.extract_text() or '') for pg in leitor.pages)
                 if len(texto.strip()) < 200:
-                    sem_texto += 1
+                    sem_texto += 1; reg["sem_texto"] = True; reg["caracteres"] = len(texto.strip())
                 m = MARCA.search(texto)
                 if m:
                     suspeitos.append([i.filename, m.group(0)])
