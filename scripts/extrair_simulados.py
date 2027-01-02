@@ -53,8 +53,10 @@ def parse_caderno(txt):
         it['tb'] = next((i for i, t in enumerate(textos) if t['de'] <= it['n'] <= t['ate']), None)
     return itens, textos
 
-GAB_TAB = re.compile(r'Quest[ãa]o\s+(\d{1,3})\s+Gabarito:\s*(?:letra\s+)?([A-E]|Certo|Errado|C|E)\b', re.I)
+GAB_TAB = re.compile(r'Quest[ãa]o\s+(\d{1,3})\s*(?:[—–-]\s*)?Gabarito:\s*(?:letra\s+)?([A-E]|Certo|Errado|C|E)\b', re.I)
 COM = re.compile(r'^\s*QUEST[ÃA]O\s+(\d{1,3})\s*[—–-]\s*([A-E]|Certo|Errado|C|E)\s*$', re.I)
+RESP = re.compile(r'^\s*Resposta\s+[àa]\s+quest[ãa]o\s+(\d{1,3})\s*$', re.I)
+GLIN = re.compile(r'^\s*Gabarito:\s*(?:letra\s+)?([A-E]|Certo|Errado)\b\.?\s*$', re.I)
 def parse_gabarito(txt):
     L = limpar_linhas(txt); tabela = {}; com = {}; resp = {}
     for l in L:
@@ -63,17 +65,22 @@ def parse_gabarito(txt):
     for l in L:
         m = COM.match(l)
         if m: atual = int(m.group(1)); resp[atual] = m.group(2).upper()[0]; com[atual] = []; continue
+        m = RESP.match(l)
+        if m: atual = int(m.group(1)); com[atual] = []; continue
+        m = GLIN.match(l)
+        if m and atual is not None and atual not in resp: resp[atual] = m.group(1).upper()[0]; continue
         if atual is not None and l.strip(): com[atual].append(l.strip())
     comentarios = {n: re.sub(r'\s+', ' ', ' '.join(v)).strip() for n, v in com.items()}
     return tabela, resp, comentarios
 
 def chave_sim(caminho):
     s = unicodedata.normalize('NFKD', caminho).encode('ascii', 'ignore').decode().lower()
-    if any(x in s for x in ('discursiva', 'redacao', 'folha', 'simples', 'revisao')): return None
+    if any(x in s for x in ('discursiva', 'redacao', 'folha', 'revisao')): return None
     ms = list(re.finditer(r'simulado[\s_-]*(?:geral[\s_-]*)?(?:n[o.]?[\s_-]*)?0*(\d+)', s))
     if not ms: return None
     n = int(ms[-1].group(1)); base = s.split('/')[-1]
-    if 'gabarito' in base: tipo = 'g'
+    if 'gabarito' in base and 'simples' in base: tipo = 's'
+    elif 'gabarito' in base: tipo = 'g'
     elif 'caderno' in base or 'questoes' in base: tipo = 'c'
     else: tipo = 'u'
     return (n, tipo)
@@ -92,10 +99,13 @@ def extrair(slug, zip_path, faixa=None):
         if faixa and not (faixa[0] <= n <= faixa[1]): continue
         p = pares[n]; prob = []
         if 'u' in p: p.setdefault('c', p['u']); p.setdefault('g', p['u'])
+        if 'g' not in p and 's' in p: p['g'] = p['s']
         if 'c' not in p: prob.append('sem_caderno')
         if 'g' not in p: prob.append('sem_gabarito')
         itens, textos = parse_caderno(p['c']) if 'c' in p else ([], [])
         tabela, resp, coment = parse_gabarito(p['g']) if 'g' in p else ({}, {}, {})
+        if 's' in p:
+            for k, v in parse_gabarito(p['s'])[0].items(): tabela.setdefault(k, v)
         nums = [it['n'] for it in itens]
         if nums != list(range(1, len(nums) + 1)): prob.append('numeracao_irregular')
         ce = 0
