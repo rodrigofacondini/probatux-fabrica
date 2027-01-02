@@ -78,7 +78,7 @@ def chave_sim(caminho):
     else: tipo = 'u'
     return (n, tipo)
 
-def extrair(slug, zip_path):
+def extrair(slug, zip_path, faixa=None):
     z = zipfile.ZipFile(zip_path); pares = {}
     with tempfile.TemporaryDirectory() as d:
         for i in z.infolist():
@@ -89,6 +89,7 @@ def extrair(slug, zip_path):
             pares.setdefault(k[0], {})[k[1]] = pdf_texto(p)
     sims = []
     for n in sorted(pares):
+        if faixa and not (faixa[0] <= n <= faixa[1]): continue
         p = pares[n]; prob = []
         if 'u' in p: p.setdefault('c', p['u']); p.setdefault('g', p['u'])
         if 'c' not in p: prob.append('sem_caderno')
@@ -101,6 +102,7 @@ def extrair(slug, zip_path):
         out = []
         for it in itens:
             g = tabela.get(it['n']) or resp.get(it['n'])
+            if len(it['alts']) == 0 and g in ('C', 'E'): it['alts'] = [{'letra': 'C', 'texto': 'Certo'}, {'letra': 'E', 'texto': 'Errado'}]
             if tabela.get(it['n']) and resp.get(it['n']) and tabela[it['n']] != resp[it['n']]: prob.append(f"gabarito_divergente_{it['n']}")
             if len(it['alts']) < 2: prob.append(f"sem_alternativas_{it['n']}")
             elif not g: prob.append(f"sem_gabarito_{it['n']}")
@@ -134,13 +136,14 @@ def baixar(file_id, destino, token):
 DIAG = len(sys.argv) > 3 and sys.argv[3] == 'diag'
 
 def main():
-    pares = [p.split(':', 1) for p in sys.argv[1].split(',') if ':' in p]
+    pares = [p.split(':') for p in sys.argv[1].split(',') if ':' in p]
     token = os.environ['GOOGLE_ACCESS_TOKEN']; saida = {}
-    for slug, fid in pares:
+    for slug, fid, *fx in pares:
+        faixa = tuple(int(x) for x in fx[0].split('-')) if fx else None
         with tempfile.TemporaryDirectory() as d:
             z = os.path.join(d, 'k.zip')
             try:
-                baixar(fid, z, token); saida[slug] = (diagnostico if DIAG else extrair)(slug, z)
+                baixar(fid, z, token); saida[slug] = (diagnostico(slug, z) if DIAG else extrair(slug, z, faixa))
             except urllib.error.HTTPError as e:
                 saida[slug] = {'slug': slug, 'erro': f'http_{e.code}', 'simulados': []}
     json.dump(saida, open(sys.argv[2], 'w'), ensure_ascii=False)
