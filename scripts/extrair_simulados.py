@@ -67,27 +67,30 @@ def parse_gabarito(txt):
     comentarios = {n: re.sub(r'\s+', ' ', ' '.join(v)).strip() for n, v in com.items()}
     return tabela, resp, comentarios
 
-def chave_sim(nome):
-    s = unicodedata.normalize('NFKD', nome).encode('ascii', 'ignore').decode().lower()
-    m = re.search(r'simulado\s*0*(\d+)', s)
-    if not m: return None
-    tipo = 'g' if 'gabarito' in s else ('c' if ('caderno' in s or 'questoes' in s) else None)
-    return (int(m.group(1)), tipo) if tipo else None
+def chave_sim(caminho):
+    s = unicodedata.normalize('NFKD', caminho).encode('ascii', 'ignore').decode().lower()
+    if any(x in s for x in ('discursiva', 'redacao', 'folha', 'simples', 'revisao')): return None
+    ms = list(re.finditer(r'simulado[\s_-]*(?:geral[\s_-]*)?(?:n[o.]?[\s_-]*)?0*(\d+)', s))
+    if not ms: return None
+    n = int(ms[-1].group(1)); base = s.split('/')[-1]
+    if 'gabarito' in base: tipo = 'g'
+    elif 'caderno' in base or 'questoes' in base: tipo = 'c'
+    else: tipo = 'u'
+    return (n, tipo)
 
 def extrair(slug, zip_path):
     z = zipfile.ZipFile(zip_path); pares = {}
     with tempfile.TemporaryDirectory() as d:
         for i in z.infolist():
             if i.is_dir() or not i.filename.lower().endswith('.pdf'): continue
-            base = i.filename.split('/')[-1]
-            if 'imulado' not in i.filename and 'IMULADO' not in i.filename: continue
-            k = chave_sim(base)
+            k = chave_sim(i.filename)
             if not k: continue
             p = os.path.join(d, 'x.pdf'); open(p, 'wb').write(z.read(i))
             pares.setdefault(k[0], {})[k[1]] = pdf_texto(p)
     sims = []
     for n in sorted(pares):
         p = pares[n]; prob = []
+        if 'u' in p: p.setdefault('c', p['u']); p.setdefault('g', p['u'])
         if 'c' not in p: prob.append('sem_caderno')
         if 'g' not in p: prob.append('sem_gabarito')
         itens, textos = parse_caderno(p['c']) if 'c' in p else ([], [])
@@ -127,9 +130,11 @@ def main():
             except urllib.error.HTTPError as e:
                 saida[slug] = {'slug': slug, 'erro': f'http_{e.code}', 'simulados': []}
     json.dump(saida, open(sys.argv[2], 'w'), ensure_ascii=False)
+    lin = []
     for s, v in saida.items():
         sims = v['simulados']; q = sum(len(x['itens']) for x in sims); com = sum(1 for x in sims if x['problemas'])
-        print(f"::notice title=simulados::kit_lido={'erro' not in v} simulados={len(sims)} questoes={q} com_problema={com}")
+        lin.append(f"{s}={'ok' if 'erro' not in v else v['erro']}/s{len(sims)}/q{q}/p{com}")
+    print('::notice title=simulados::' + ' '.join(lin))
 
 if __name__ == '__main__':
     main()
