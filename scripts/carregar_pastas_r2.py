@@ -56,7 +56,9 @@ def main():
             if PdfReader:
                 try:
                     lt = PdfReader(io.BytesIO(dados)); reg['paginas'] = len(lt.pages)
-                    reg['caracteres'] = len(''.join((p.extract_text() or '') for p in lt.pages).strip())
+                    txt = '\n'.join((p.extract_text() or '') for p in lt.pages)
+                    reg['caracteres'] = len(txt.strip())
+                    reg['unidades'] = [l.strip()[:110] for l in txt.split('\n') if l.strip().lower().startswith('unidade')][:80]
                 except Exception: reg['pdf_ok'] = False
             if existe(bucket, k): exist += 1
             else: bucket.por(k, dados, 'application/pdf'); novos += 1
