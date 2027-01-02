@@ -162,6 +162,8 @@ def _importar(m, arq, est, cat, rel, saida, r2, slots):
         if ant["sha256"] != sha: rel["conflitos"].append({"id": idn, "motivo": "mesmo id com conteúdo diferente: use um id novo (versão) no manifesto"}); return
         reg = cat.get(idm, {})
         if m["estado"] == "aprovada" and reg.get("estado") != "aprovada": pass   # promoção: segue para reprocessar
+        elif r2 is not None and reg.get("estado") == "aprovada" and not reg.get("publicada"):
+            m["estado"] = "aprovada"; rel.setdefault("publicadas_no_r2", []).append(idn)   # aprovado em homologação e ainda fora do R2: publica agora (pendentes e exceções nunca entram)
         else: rel["ja_importadas"].append(idn); return
     else:
         dup = next((o for o, v in est.items() if v["sha256"] == sha), None)
@@ -281,7 +283,7 @@ def _indexar(raiz, com_hash=True):
 
 
 def processar_acervo(raiz, saida="midia/banco-visual/saida", estado_padrao="pendente", r2=None, estado_arq="midia/banco-visual/estado.json",
-                     arq_catalogo="midia/catalogo.json", relatorio_dir="midia/banco-visual/relatorios", slots=SLOTS_PADRAO, so_lote=None, complementos=None):
+                     arq_catalogo="midia/catalogo.json", relatorio_dir="midia/banco-visual/relatorios", slots=SLOTS_PADRAO, so_lote=None, complementos=None, complementos_dir="midia/banco-visual/complementos"):
     """Importa o acervo INTEIRO (ou um lote) a partir da árvore de pastas do Banco Visual Permanente, com os manifestos REAIS.
     - recursivo: subpastas (ex.: 'Versão editorial — imagens ilustrativas IA') entram; manifestos de vários checkpoints/versões são mesclados;
     - só importa o que está depositado, fora de retido/bloqueado/pendente (pendente com arquivo presente é reconhecido pelo HASH);
@@ -298,7 +300,7 @@ def processar_acervo(raiz, saida="midia/banco-visual/saida", estado_padrao="pend
     if not lotes and lote_de(os.path.basename(raiz)): lotes[lote_de(os.path.basename(raiz))] = raiz
     rels = []
     complementos = dict(complementos or {})
-    cdir = "midia/banco-visual/complementos"        # identificação semântica feita por revisão (manifestos complementares: lote-03-*.json, mesmo formato dos manifestos)
+    cdir = complementos_dir        # identificação semântica feita por revisão (manifestos complementares: lote-03-*.json, mesmo formato dos manifestos)
     if os.path.isdir(cdir):
         for f in sorted(os.listdir(cdir)):
             n = lote_de(re.sub(r"^lote[-_ ]*", "", f, flags=re.I))
