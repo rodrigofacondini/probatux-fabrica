@@ -6,33 +6,114 @@
  "itens": [
   {
    "id": "BV-INS-025",
-   "status": "sem_substituta_livre",
-   "descricao": "Polícia Civil de Alagoas",
-   "motivo": "busca em Openverse e Wikimedia no Actions não achou foto com licença comercial e sem pessoas (só comissões do Senado, operações com pessoas ou brasões inexistentes). Opções: o Rodrigo envia uma foto da fachada ou do brasão, ou usamos imagem ilustrativa de IA rotulada."
+   "status": "substituta_gerada",
+   "descricao": "Polícia Civil AL: ilustração temática gerada por IA (lupa sobre impressão digital, distintivo genérico e silhueta estilizada do estado); não representa fachada nem brasão real",
+   "motivo": "busca em Openverse e Wikimedia no Actions não achou foto com licença comercial e sem pessoas (só comissões do Senado, operações com pessoas ou brasões inexistentes). Opções: o Rodrigo envia uma foto da fachada ou do brasão, ou usamos imagem ilustrativa de IA rotulada.",
+   "arquivo": "BV-INS-025-policia-civil-al-ia.jpg",
+   "origem": "ilustração gerada por IA",
+   "autor": "Probatux Academy",
+   "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+   "licenca": "propria",
+   "licenca_url": null,
+   "fonte_url": null,
+   "tipo_imagem": "ilustracao_ia",
+   "restricoes": "Ilustração gerada por IA; identificar sempre como tal. Sem texto, sem pessoas, sem fachada. A silhueta do estado é estilizada e não é cartograficamente exata; não usar como mapa nem como representação oficial do órgão.",
+   "sha256": "9151c34d192001a841a90ff0ebc7252946afd06e7a0b32c5db03986ec9b31e60",
+   "largura": 2048,
+   "altura": 1152,
+   "formato": "JPEG",
+   "sha256_entregue": "02032ea5d5fe67236de8017ddc6932caef108a5666d41c1db875d12e36dbaac0",
+   "estado": "pendente",
+   "aguarda": "aprovação expressa da Direção-Geral para publicar ilustração de IA (A06)"
   },
   {
    "id": "BV-INS-026",
-   "status": "sem_substituta_livre",
-   "descricao": "Polícia Civil do Amapá",
-   "motivo": "busca em Openverse e Wikimedia no Actions não achou foto com licença comercial e sem pessoas (só comissões do Senado, operações com pessoas ou brasões inexistentes). Opções: o Rodrigo envia uma foto da fachada ou do brasão, ou usamos imagem ilustrativa de IA rotulada."
+   "status": "substituta_gerada",
+   "descricao": "Polícia Civil AP: ilustração temática gerada por IA (lupa sobre impressão digital, distintivo genérico e silhueta estilizada do estado); não representa fachada nem brasão real",
+   "motivo": "busca em Openverse e Wikimedia no Actions não achou foto com licença comercial e sem pessoas (só comissões do Senado, operações com pessoas ou brasões inexistentes). Opções: o Rodrigo envia uma foto da fachada ou do brasão, ou usamos imagem ilustrativa de IA rotulada.",
+   "arquivo": "BV-INS-026-policia-civil-ap-ia.jpg",
+   "origem": "ilustração gerada por IA",
+   "autor": "Probatux Academy",
+   "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+   "licenca": "propria",
+   "licenca_url": null,
+   "fonte_url": null,
+   "tipo_imagem": "ilustracao_ia",
+   "restricoes": "Ilustração gerada por IA; identificar sempre como tal. Sem texto, sem pessoas, sem fachada. A silhueta do estado é estilizada e não é cartograficamente exata; não usar como mapa nem como representação oficial do órgão.",
+   "sha256": "492095164ac0290d7a86ddf640e69966e4c55223007b5fedf0acfa6fe74b5b26",
+   "largura": 2048,
+   "altura": 1152,
+   "formato": "JPEG",
+   "sha256_entregue": "b903289518c233007cde779040f85a14cc6729b2ec10dd50332f1e0218621419",
+   "estado": "pendente",
+   "aguarda": "aprovação expressa da Direção-Geral para publicar ilustração de IA (A06)",
+   "conciliacao_hash": "sha256 do manifesto da Fábrica não bate com o arquivo entregue; permanece pendente, sem publicação."
   },
   {
    "id": "BV-INS-030",
-   "status": "sem_substituta_livre",
-   "descricao": "Polícia Civil do Distrito Federal",
-   "motivo": "busca em Openverse e Wikimedia no Actions não achou foto com licença comercial e sem pessoas (só comissões do Senado, operações com pessoas ou brasões inexistentes). Opções: o Rodrigo envia uma foto da fachada ou do brasão, ou usamos imagem ilustrativa de IA rotulada."
+   "status": "substituta_gerada",
+   "descricao": "Polícia Civil DF: ilustração temática gerada por IA (lupa sobre impressão digital, distintivo genérico e silhueta estilizada do estado); não representa fachada nem brasão real",
+   "motivo": "busca em Openverse e Wikimedia no Actions não achou foto com licença comercial e sem pessoas (só comissões do Senado, operações com pessoas ou brasões inexistentes). Opções: o Rodrigo envia uma foto da fachada ou do brasão, ou usamos imagem ilustrativa de IA rotulada.",
+   "arquivo": "BV-INS-030-policia-civil-df-ia.jpg",
+   "origem": "ilustração gerada por IA",
+   "autor": "Probatux Academy",
+   "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+   "licenca": "propria",
+   "licenca_url": null,
+   "fonte_url": null,
+   "tipo_imagem": "ilustracao_ia",
+   "restricoes": "Ilustração gerada por IA; identificar sempre como tal. Sem texto, sem pessoas, sem fachada. A silhueta do estado é estilizada e não é cartograficamente exata; não usar como mapa nem como representação oficial do órgão.",
+   "sha256": "78797f208bc2878d52c2f681b8b6844f4a59f31a386bc7ab7a549726d9f283c0",
+   "largura": 2048,
+   "altura": 1152,
+   "formato": "JPEG",
+   "sha256_entregue": "0d98538629f1910ad682c2c3bdfeb1b83635ae8723bbb4371d63d7e566ae81cd",
+   "estado": "pendente",
+   "aguarda": "aprovação expressa da Direção-Geral para publicar ilustração de IA (A06)"
   },
   {
    "id": "BV-INS-031",
-   "status": "sem_substituta_livre",
-   "descricao": "Polícia Civil do Espírito Santo",
-   "motivo": "busca em Openverse e Wikimedia no Actions não achou foto com licença comercial e sem pessoas (só comissões do Senado, operações com pessoas ou brasões inexistentes). Opções: o Rodrigo envia uma foto da fachada ou do brasão, ou usamos imagem ilustrativa de IA rotulada."
+   "status": "substituta_gerada",
+   "descricao": "Polícia Civil ES: ilustração temática gerada por IA (lupa sobre impressão digital, distintivo genérico e silhueta estilizada do estado); não representa fachada nem brasão real",
+   "motivo": "busca em Openverse e Wikimedia no Actions não achou foto com licença comercial e sem pessoas (só comissões do Senado, operações com pessoas ou brasões inexistentes). Opções: o Rodrigo envia uma foto da fachada ou do brasão, ou usamos imagem ilustrativa de IA rotulada.",
+   "arquivo": "BV-INS-031-policia-civil-es-ia.jpg",
+   "origem": "ilustração gerada por IA",
+   "autor": "Probatux Academy",
+   "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+   "licenca": "propria",
+   "licenca_url": null,
+   "fonte_url": null,
+   "tipo_imagem": "ilustracao_ia",
+   "restricoes": "Ilustração gerada por IA; identificar sempre como tal. Sem texto, sem pessoas, sem fachada. A silhueta do estado é estilizada e não é cartograficamente exata; não usar como mapa nem como representação oficial do órgão.",
+   "sha256": "74f0de4c7852bff6520823388e63e8c0cd98069d8f7666a8b681ee3e4c5b2859",
+   "largura": 2048,
+   "altura": 1152,
+   "formato": "JPEG",
+   "sha256_entregue": "9c2d927f14b76962c90dadf4b2bd17f089383f1be2c12d75a009bd82d21e078e",
+   "estado": "pendente",
+   "aguarda": "aprovação expressa da Direção-Geral para publicar ilustração de IA (A06)"
   },
   {
    "id": "BV-INS-032",
-   "status": "sem_substituta_livre",
-   "descricao": "Polícia Civil de Goiás",
-   "motivo": "busca em Openverse e Wikimedia no Actions não achou foto com licença comercial e sem pessoas (só comissões do Senado, operações com pessoas ou brasões inexistentes). Opções: o Rodrigo envia uma foto da fachada ou do brasão, ou usamos imagem ilustrativa de IA rotulada."
+   "status": "substituta_gerada",
+   "descricao": "Polícia Civil GO: ilustração temática gerada por IA (lupa sobre impressão digital, distintivo genérico e silhueta estilizada do estado); não representa fachada nem brasão real",
+   "motivo": "busca em Openverse e Wikimedia no Actions não achou foto com licença comercial e sem pessoas (só comissões do Senado, operações com pessoas ou brasões inexistentes). Opções: o Rodrigo envia uma foto da fachada ou do brasão, ou usamos imagem ilustrativa de IA rotulada.",
+   "arquivo": "BV-INS-032-policia-civil-go-ia.jpg",
+   "origem": "ilustração gerada por IA",
+   "autor": "Probatux Academy",
+   "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+   "licenca": "propria",
+   "licenca_url": null,
+   "fonte_url": null,
+   "tipo_imagem": "ilustracao_ia",
+   "restricoes": "Ilustração gerada por IA; identificar sempre como tal. Sem texto, sem pessoas, sem fachada. A silhueta do estado é estilizada e não é cartograficamente exata; não usar como mapa nem como representação oficial do órgão.",
+   "sha256": "7b256caf577bb90930b9efe3895a8636ce3e7967c807b55f409119b8cb0c1789",
+   "largura": 2048,
+   "altura": 1152,
+   "formato": "JPEG",
+   "sha256_entregue": "0d77cabc8ec245719d6cacbd79516d7fbfc943bc9eb273d576087fe3975ceb52",
+   "estado": "pendente",
+   "aguarda": "aprovação expressa da Direção-Geral para publicar ilustração de IA (A06)"
   },
   {
    "id": "BV-INS-038",
@@ -49,7 +130,9 @@
    "sha256": "8efa20296a83f40d5a81d056098744d4a7d5f2525b7d02d9ab4ea40b29facbf7",
    "restricoes": "Brasão: símbolo oficial do órgão, retrato vertical e sem 16:9; usar só como identificação do órgão, sem sugerir endosso.",
    "sha256_manifesto": "c95fdf86e05125213cc1885726085877fe0e7fe5ffa696a11bdc0bb5d22eda5f",
-   "conferido_com_manifesto": false
+   "conferido_com_manifesto": false,
+   "estado": "aprovada",
+   "conciliacao_hash": "Hash do manifesto anterior era do arquivo baixado da fonte; a Fábrica Visual regravou a cópia entregue (recompressão/conversão), sem alterar dimensões (confirmado, A06 item 4). A cópia do catálogo é normalizada (máx. 2400 px) com sha256 próprio."
   },
   {
    "id": "BV-INS-041",
@@ -66,7 +149,9 @@
    "sha256": "51f617af7114c106661049a9c44a28bbede2dc5451f96c746c708f8a5bdd54f2",
    "restricoes": "Brasão: símbolo oficial do órgão, retrato vertical e sem 16:9; usar só como identificação do órgão, sem sugerir endosso.",
    "sha256_manifesto": "2aef3f87a891ab69df4f7b94eb0231aa6d96bf9ce781901c3d156a13bd61dcd0",
-   "conferido_com_manifesto": false
+   "conferido_com_manifesto": false,
+   "estado": "aprovada",
+   "conciliacao_hash": "Hash do manifesto anterior era do arquivo baixado da fonte; a Fábrica Visual regravou a cópia entregue (recompressão/conversão), sem alterar dimensões (confirmado, A06 item 4). A cópia do catálogo é normalizada (máx. 2400 px) com sha256 próprio."
   },
   {
    "id": "BV-INS-045",
@@ -83,19 +168,53 @@
    "sha256": "9b3dd7dac65dc4b27c1d41203185060e9ca84143c77beddbb4c6e97ba71020cd",
    "restricoes": "Conferir no contexto de uso.",
    "sha256_manifesto": "13c1fb52ff0764c5c44797d4a7580033b91864dc450cea2ee0d843861db2366e",
-   "conferido_com_manifesto": false
+   "conferido_com_manifesto": false,
+   "estado": "aprovada",
+   "conciliacao_hash": "Hash do manifesto anterior era do arquivo baixado da fonte; a Fábrica Visual regravou a cópia entregue (recompressão/conversão), sem alterar dimensões (confirmado, A06 item 4). A cópia do catálogo é normalizada (máx. 2400 px) com sha256 próprio."
   },
   {
    "id": "BV-INS-046",
-   "status": "sem_substituta_livre",
-   "descricao": "Polícia Civil de Roraima",
-   "motivo": "busca em Openverse e Wikimedia no Actions não achou foto com licença comercial e sem pessoas (só comissões do Senado, operações com pessoas ou brasões inexistentes). Opções: o Rodrigo envia uma foto da fachada ou do brasão, ou usamos imagem ilustrativa de IA rotulada."
+   "status": "substituta_gerada",
+   "descricao": "Polícia Civil RR: ilustração temática gerada por IA (lupa sobre impressão digital, distintivo genérico e silhueta estilizada do estado); não representa fachada nem brasão real",
+   "motivo": "busca em Openverse e Wikimedia no Actions não achou foto com licença comercial e sem pessoas (só comissões do Senado, operações com pessoas ou brasões inexistentes). Opções: o Rodrigo envia uma foto da fachada ou do brasão, ou usamos imagem ilustrativa de IA rotulada.",
+   "arquivo": "BV-INS-046-policia-civil-rr-ia.jpg",
+   "origem": "ilustração gerada por IA",
+   "autor": "Probatux Academy",
+   "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+   "licenca": "propria",
+   "licenca_url": null,
+   "fonte_url": null,
+   "tipo_imagem": "ilustracao_ia",
+   "restricoes": "Ilustração gerada por IA; identificar sempre como tal. Sem texto, sem pessoas, sem fachada. A silhueta do estado é estilizada e não é cartograficamente exata; não usar como mapa nem como representação oficial do órgão.",
+   "sha256": "de98bb0e51a4970935f9aeb99b821fb8e9efc92adbb0f69a476fed10dee2983c",
+   "largura": 2048,
+   "altura": 1152,
+   "formato": "JPEG",
+   "sha256_entregue": "a8cbeffc94038524bec90478f227bca859febbd40e92ce10b1703fd8a88d424f",
+   "estado": "pendente",
+   "aguarda": "aprovação expressa da Direção-Geral para publicar ilustração de IA (A06)"
   },
   {
    "id": "BV-INS-047",
-   "status": "sem_substituta_livre",
-   "descricao": "Polícia Civil de Santa Catarina",
-   "motivo": "busca em Openverse e Wikimedia no Actions não achou foto com licença comercial e sem pessoas (só comissões do Senado, operações com pessoas ou brasões inexistentes). Opções: o Rodrigo envia uma foto da fachada ou do brasão, ou usamos imagem ilustrativa de IA rotulada."
+   "status": "substituta_gerada",
+   "descricao": "Polícia Civil SC: ilustração temática gerada por IA (lupa sobre impressão digital, distintivo genérico e silhueta estilizada do estado); não representa fachada nem brasão real",
+   "motivo": "busca em Openverse e Wikimedia no Actions não achou foto com licença comercial e sem pessoas (só comissões do Senado, operações com pessoas ou brasões inexistentes). Opções: o Rodrigo envia uma foto da fachada ou do brasão, ou usamos imagem ilustrativa de IA rotulada.",
+   "arquivo": "BV-INS-047-policia-civil-sc-ia.jpg",
+   "origem": "ilustração gerada por IA",
+   "autor": "Probatux Academy",
+   "credito": "Probatux Academy / Imagem ilustrativa gerada por IA",
+   "licenca": "propria",
+   "licenca_url": null,
+   "fonte_url": null,
+   "tipo_imagem": "ilustracao_ia",
+   "restricoes": "Ilustração gerada por IA; identificar sempre como tal. Sem texto, sem pessoas, sem fachada. A silhueta do estado é estilizada e não é cartograficamente exata; não usar como mapa nem como representação oficial do órgão.",
+   "sha256": "4eafa75eb10dd2942efc31fb55dcb4d4d46fe33fc8aa540b5bc6da99d9f818cc",
+   "largura": 2048,
+   "altura": 1152,
+   "formato": "JPEG",
+   "sha256_entregue": "037023d0ce2cac7a88dc68ef26e67ecdb89b9831de37189d9bf1981b2a342375",
+   "estado": "pendente",
+   "aguarda": "aprovação expressa da Direção-Geral para publicar ilustração de IA (A06)"
   },
   {
    "id": "BV-INS-048",
@@ -112,7 +231,9 @@
    "sha256": "a1880d6db70928bbe61f9dcb6aada16c863c55e05e8cb1ccce7f79e097d908f0",
    "restricoes": "Conferir no contexto de uso.",
    "sha256_manifesto": "38a3749ced3b39edd479a533451bb93c4bfc80ee11368cfa173516996f8555eb",
-   "conferido_com_manifesto": false
+   "conferido_com_manifesto": false,
+   "estado": "aprovada",
+   "conciliacao_hash": "Hash do manifesto anterior era do arquivo baixado da fonte; a Fábrica Visual regravou a cópia entregue (recompressão/conversão), sem alterar dimensões (confirmado, A06 item 4). A cópia do catálogo é normalizada (máx. 2400 px) com sha256 próprio."
   },
   {
    "id": "BV-INS-049",
@@ -129,7 +250,9 @@
    "sha256": "439f82ee7fa01f4dcf01216f46a83148d609d73127e8e1e54993466b3ea2d36b",
    "restricoes": "Brasão: símbolo oficial do órgão, retrato vertical e sem 16:9; usar só como identificação do órgão, sem sugerir endosso.",
    "sha256_manifesto": "48cac3f72b588ff7ec670f8b01d71da2c9c57249cad8800faf88ef98120a26a3",
-   "conferido_com_manifesto": false
+   "conferido_com_manifesto": false,
+   "estado": "aprovada",
+   "conciliacao_hash": "Hash do manifesto anterior era do arquivo baixado da fonte; a Fábrica Visual regravou a cópia entregue (recompressão/conversão), sem alterar dimensões (confirmado, A06 item 4). A cópia do catálogo é normalizada (máx. 2400 px) com sha256 próprio."
   },
   {
    "id": "BV-INS-050",
@@ -146,7 +269,9 @@
    "sha256": "ad0d782acf6b1ecb48b36295db3b39769467dd1b919ec8239ab375ea428a2d19",
    "restricoes": "Conferir no contexto de uso.",
    "sha256_manifesto": "7830baf54d69f72dac1b7487795e08ea0c4c6146eaa4361e14fa34734f4e6d24",
-   "conferido_com_manifesto": false
+   "conferido_com_manifesto": false,
+   "estado": "aprovada",
+   "conciliacao_hash": "Hash do manifesto anterior era do arquivo baixado da fonte; a Fábrica Visual regravou a cópia entregue (recompressão/conversão), sem alterar dimensões (confirmado, A06 item 4). A cópia do catálogo é normalizada (máx. 2400 px) com sha256 próprio."
   },
   {
    "id": "BV-POL-037",
@@ -160,7 +285,8 @@
    "sha256": "21abca3fe550bf9c9f496a37f264740598931babd7211973af5521204179e028",
    "restricoes": "Imagem ilustrativa; não apresentar como registro documental. Urna estilizada: não usar como prova sobre urnas reais.",
    "sha256_manifesto": "c47dde41848f0b53d2cead447aa26ed80071f1177366c23978634ff1776de017",
-   "conferido_com_manifesto": true
+   "conferido_com_manifesto": true,
+   "estado": "aprovada"
   },
   {
    "id": "BV-SOC-018",
@@ -174,7 +300,8 @@
    "sha256": "f1e385e47a222197dd92ac067f080a35c0c2471d9a4bc550d4806f9ee5ae7aed",
    "restricoes": "Imagem ilustrativa; não apresentar como registro documental. Não usar para nomear nem localizar uma fronteira real.",
    "sha256_manifesto": "652b1112add4bdebff611ef7c9936d79f498839b366cb41ee12e780d2971c928",
-   "conferido_com_manifesto": true
+   "conferido_com_manifesto": true,
+   "estado": "aprovada"
   },
   {
    "id": "BV-SOC-025",
@@ -188,7 +315,8 @@
    "sha256": "88846c283d342edf5c9bbf6d570e54c1c7c632364f493ae1046c4e760999364f",
    "restricoes": "Imagem ilustrativa simbólica.",
    "sha256_manifesto": "5ec5dd9c1c8e6e33d454b9c82598150fbebff698a4cda40c47b87ce14c2b2ccb",
-   "conferido_com_manifesto": true
+   "conferido_com_manifesto": true,
+   "estado": "aprovada"
   },
   {
    "id": "BV-SOC-026",
@@ -202,7 +330,8 @@
    "sha256": "7db4cd9daad451e618245d94b5f783467131c44f1809945a7ed946dfa9d3bf1c",
    "restricoes": "Imagem ilustrativa simbólica.",
    "sha256_manifesto": "9bd3afbb60c6ad363c4ad2dd3d92fa0708f4fac341764235d02ae65c44de5466",
-   "conferido_com_manifesto": true
+   "conferido_com_manifesto": true,
+   "estado": "aprovada"
   },
   {
    "id": "BV-SOC-030",
@@ -216,7 +345,8 @@
    "sha256": "774967bb2454f515ff53452993919c64bf8ca268164e6bf4d25002d268204920",
    "restricoes": "Imagem ilustrativa simbólica.",
    "sha256_manifesto": "09aacecfa482a57d1892a66798a4a618db2bf0f212540bc1b2c05ce56ae416e5",
-   "conferido_com_manifesto": true
+   "conferido_com_manifesto": true,
+   "estado": "aprovada"
   },
   {
    "id": "BV-TUR-027",
@@ -231,7 +361,8 @@
    "altura": 1485,
    "sha256": "55f788ddf7e415ddb562b45fc95be7e4745c1beb4748758bee6819d2e9420bbd",
    "sha256_manifesto": "b647cdda9c02d2962dab7430942286adbfad59a50d29a86b6926dfd87ba675cf",
-   "conferido_com_manifesto": true
+   "conferido_com_manifesto": true,
+   "estado": "aprovada"
   },
   {
    "id": "BV-TUR-031",
@@ -246,7 +377,8 @@
    "altura": 1833,
    "sha256": "1c380944dc6377e2d110677345f0a5c5260749c9429f703c205a4e454d23b274",
    "sha256_manifesto": "44a365c0da89afdd15806fcef6023489c76cf6fb99b224fbdd4d0d042d55dcc1",
-   "conferido_com_manifesto": true
+   "conferido_com_manifesto": true,
+   "estado": "aprovada"
   },
   {
    "id": "BV-TUR-035",
@@ -261,7 +393,8 @@
    "altura": 768,
    "sha256": "81d029e24698a43a67e04c6b95c13d7542f9c3b9246ecee23eca660abd5bb249",
    "sha256_manifesto": "ce72f037b8e33cf7c4754156db5b5ebabc1bde918f6014106a5304ee38487698",
-   "conferido_com_manifesto": true
+   "conferido_com_manifesto": true,
+   "estado": "aprovada"
   },
   {
    "id": "BV-TUR-047",
@@ -276,7 +409,8 @@
    "altura": 624,
    "sha256": "368362c71962c57d375262944d0e189b25bfce879e81e52a3bd6128c7524b03d",
    "sha256_manifesto": "8d5e16f97416e19716c181ae3629389724e091a4a30ab5cccaaf98ff430ba89b",
-   "conferido_com_manifesto": true
+   "conferido_com_manifesto": true,
+   "estado": "aprovada"
   }
  ]
 }

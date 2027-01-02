@@ -1,6 +1,5 @@
 """Substituições do Banco Visual (ordem A06, item 6): imagens que faltavam (lote 06, SOC, POL-037, TUR pequenas), entregues pela Fábrica Visual
-em `midia/banco-visual/substituicoes/` (manifesto.json + imagens/). Entram SEMPRE como `pendente`: o catálogo público só serve aprovadas, então nada vai ao R2
-até a autorização expressa da Direção-Geral (aprovar = mudar `estado` no manifesto para "aprovada"). Homologação nunca sobe ao R2."""
+em `midia/banco-visual/substituicoes/` (manifesto.json + imagens/). Entram como `pendente` por padrão; `estado: aprovada` no manifesto (autorização da Direção-Geral) os libera. Só o modo producao sobe ao R2, e só o aprovado."""
 import os, re, json
 from . import banco_visual as bv, portal
 
@@ -53,4 +52,6 @@ def importar(pasta=PASTA, saida="midia/banco-visual/saida", estado_arq="midia/ba
 
 
 if __name__ == "__main__":
-    print(json.dumps(importar()["resumo"], ensure_ascii=False))     # nunca passa r2: publicação só depois da autorização
+    from .armazenamento import R2
+    r2 = R2.do_ambiente() if os.environ.get("BV_MODO") == "producao" else None       # produção: só o que o manifesto marca como "aprovada" sobe ao R2
+    print(json.dumps(importar(r2=r2)["resumo"], ensure_ascii=False))
