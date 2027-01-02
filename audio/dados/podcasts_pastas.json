@@ -95,6 +95,10 @@
   "Ética no Serviço Público": {
    "disciplina": "Ética no Serviço Público",
    "prefixo": "eti"
+  },
+  "RLM & MATEMÁTICA": {
+   "disciplina": "Raciocínio Lógico e Matemática",
+   "prefixo": "rlm"
   }
  },
  "ja_publicados_drive_ids": [
