@@ -15,9 +15,9 @@ SLOTS = {
  "institucional_topo": (1920, 700), "area_aluno_topo": (1600, 400)}
 ESTADOS = ("pendente", "em_validacao", "aprovada", "rejeitada", "substituida")
 # Transparência visual (ordem A04): o leitor sempre sabe o que está vendo. IA nunca vira registro fotográfico.
-TIPOS_IMAGEM = ("fotografia_documental", "fotografia_ilustrativa", "ilustracao_ia", "origem_indeterminada")
+TIPOS_IMAGEM = ("fotografia_documental", "fotografia_ilustrativa", "ilustracao_ia", "origem_indeterminada", "emblema_institucional")
 ROTULOS_TIPO = {"fotografia_documental": "Fotografia documental", "fotografia_ilustrativa": "Fotografia ilustrativa",
-                "ilustracao_ia": "Imagem ilustrativa gerada por inteligência artificial", "origem_indeterminada": "Imagem de origem ainda não determinada"}
+                "ilustracao_ia": "Imagem ilustrativa gerada por inteligência artificial", "origem_indeterminada": "Imagem de origem ainda não determinada", "emblema_institucional": "Emblema institucional"}
 OBRIG = ("tema", "finalidade", "origem", "licenca", "estado")
 LICENCAS_OK = ("propria", "institucional", "cc0", "dominio_publico", "cc_by", "cc_by_sa", "ogl", "godl", "gerada_gratis", "autorizada_fundador", "gfdl", "desconhecida")
 MIN_LADO = 540  # cobre slots de card 640x360 com upscale máximo ~18%

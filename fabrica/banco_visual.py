@@ -58,6 +58,7 @@ def tipo_normalizado(v):
     t = chave(v)
     if not t: return "origem_indeterminada"
     if "indetermin" in t or "desconhec" in t: return "origem_indeterminada"
+    if "emblema" in t or "brasao" in t: return "emblema_institucional"
     if "document" in t or "jornalis" in t or "registro" in t: return "fotografia_documental"
     if t in ("ia", "ai") or "gerad" in t or "artific" in t or "ilustracao" in t or "digital" in t or "sintet" in t or "original" in t: return "ilustracao_ia"
     if "foto" in t: return "fotografia_ilustrativa"
