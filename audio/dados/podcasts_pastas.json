@@ -1,5 +1,5 @@
 {
- "nota": "Sincronização Drive -> catálogo público de podcasts (R2). Fundador autorizou em 29/12/2026: o que cai nas pastas por disciplina sobe sozinho. Pastas em 'ignorar_pastas' ficam de fora até autorização expressa.",
+ "nota": "Sincronização Drive -> catálogo público de podcasts (R2). Ordem PA-DG-PODCAST-AUTOMACAO-004 (02/01/2027): pastas novas na 00 ENTRADA são descobertas sozinhas (categoria = nome da pasta, prefixo = nome simplificado); 'disciplinas' só guarda apelidos/prefixos dos episódios já publicados. Não precisa editar este arquivo para nova pasta.",
  "pasta_raiz_id": "1iRwk_Qho__VhfjiGdmbT2qYHyLI9Kp1n",
  "profundidade_maxima": 3,
  "ignorar_pastas": [
@@ -144,5 +144,8 @@
   "1hKKtpt157i9SqN09xh1jAAUfTwEhR2Vd",
   "1pBO3V9I0fh76jf-gv6DCMmwiBd3Rdbl5",
   "1EyjwlIPekevAzzvkJVK-mmb7T_kn-2qa"
+ ],
+ "conteineres": [
+  "Outras matérias"
  ]
 }
