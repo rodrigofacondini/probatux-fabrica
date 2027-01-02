@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Carrega PDFs de kits que estão como ARQUIVOS/PASTAS no Drive (somente leitura) para o bucket PRIVADO de estado do R2,
 sob kits/<slug>/<chave>.pdf, com chave = sha1(slug + NUL + 'drive:' + idDoArquivo)[:20]. Nada é copiado no Drive nem regenerado.
-Entradas: "slug:pasta:ID" (varre subpastas) ou "slug:arquivo:ID". Planilha XLSX só entra por "arquivo" explícito (guardada sem conversão, .xlsx; recusada se o pacote estiver corrompido ou tiver macro, vínculo externo ou conexão). Idempotente. Logs: só contagens; inventário (nomes, ids, páginas, sha256) em JSON cifrado.
+Entradas: "slug:pasta:ID" (varre subpastas) ou "slug:arquivo:ID". Planilha XLSX só entra por "arquivo" explícito (guardada sem conversão, .xlsx; recusada se o pacote estiver corrompido ou tiver macro, vínculo externo ou conexão). Idempotente (com ":substitui:<idAntigo>" a planilha nova sobrescreve o objeto da chave antiga). Logs: só contagens; inventário (nomes, ids, páginas, sha256) em JSON cifrado.
 Uso: GOOGLE_ACCESS_TOKEN=... R2_*=... python3 scripts/carregar_pastas_r2.py "slug:pasta:ID,..." saida.json"""
 import os, sys, json, re, hashlib, io, zipfile, urllib.request, urllib.error, urllib.parse, importlib.util
 raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -49,18 +49,19 @@ def main():
     inv = []; novos = exist = sem = nao_pdf = erro = 0
     for par in sys.argv[1].split(','):
         slug, tipo, fid = par.split(':', 2)
+        fid, _, subs = fid.partition(':substitui:')  # só XLSX por arquivo: grava a versão nova SOBRE a chave do arquivo antigo (sem objeto duplicado)
         try: arquivos = list(varrer(fid, token)) if tipo == 'pasta' else [dict(meta(fid, token), pasta='')]
         except urllib.error.HTTPError as e:
             sem += 1; inv.append({'slug': slug, 'alvo': fid, 'sem_acesso': e.code}); continue
         for f in arquivos:
             reg = {'slug': slug, 'id': f['id'], 'nome': f['name'], 'pasta': f['pasta'], 'mime': f['mimeType'], 'bytes': int(f.get('size') or 0)}
             if f['mimeType'] == XLSX and tipo == 'arquivo':
-                k = f"kits/{slug}/{chave(slug, f['id'])}.xlsx"; reg['chave'] = chave(slug, f['id'])
+                k = f"kits/{slug}/{chave(slug, subs or f['id'])}.xlsx"; reg['chave'] = chave(slug, subs or f['id'])
                 try: dados = get(f"{API}/{f['id']}?alt=media&supportsAllDrives=true", token, raw=True)
                 except urllib.error.HTTPError as e: erro += 1; reg['erro'] = e.code; inv.append(reg); continue
                 reg['sha256'] = hashlib.sha256(dados).hexdigest(); reg['bytes'] = len(dados); reg['xlsx_ok'] = xlsx_ok(dados)
                 if not reg['xlsx_ok']: erro += 1
-                elif existe(bucket, k): exist += 1
+                elif existe(bucket, k) and not subs: exist += 1
                 else: bucket.por(k, dados, XLSX); novos += 1
                 inv.append(reg); continue
             if f['mimeType'] != 'application/pdf': nao_pdf += 1; inv.append(reg); continue
