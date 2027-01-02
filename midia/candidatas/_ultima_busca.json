@@ -1,86 +1,14 @@
 [
  {
   "banco": "wikimedia",
-  "id": "77580725",
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Museu_da_Pol%C3%ADcia_Civil._%2847391250282%29.jpg/3840px-Museu_da_Pol%C3%ADcia_Civil._%2847391250282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Museu_da_Pol%C3%ADcia_Civil._(47391250282).jpg",
-  "licenca": "cc_by",
-  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
-  "credito": "Governo do Estado de São Paulo",
-  "titulo": "File:Museu da Polícia Civil. (47391250282).jpg",
-  "largura": 4000,
-  "altura": 2667
- },
- {
-  "banco": "wikimedia",
-  "id": "149358593",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Chevrolet_Veraneio_-_Pol%C3%ADcia_Civil_S%C3%A3o_Paulo_%281995%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Chevrolet_Veraneio_-_Pol%C3%ADcia_Civil_S%C3%A3o_Paulo_(1995).jpg",
+  "id": "4543862",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/PCESE.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "pagina": "https://commons.wikimedia.org/wiki/File:PCESE.png",
   "licenca": "cc0",
   "licenca_url": null,
-  "credito": "Ângelo Perosa",
-  "titulo": "File:Chevrolet Veraneio - Polícia Civil São Paulo (1995).jpg",
-  "largura": 2503,
-  "altura": 1606
- },
- {
-  "banco": "openverse",
-  "id": "578b4d09-4228-41b5-987c-3e9f05adc57c",
-  "url": "https://live.staticflickr.com/2841/12764690144_736c3d3640_b.jpg",
-  "pagina": "https://www.flickr.com/photos/34145798@N00/12764690144",
-  "licenca": "cc_by",
-  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
-  "credito": "dfactory",
-  "titulo": "covardes.",
-  "largura": 1024,
-  "altura": 683
- },
- {
-  "banco": "openverse",
-  "id": "1e6f5e41-e61d-46cc-875e-e49adfd53d40",
-  "url": "https://live.staticflickr.com/7072/7076958503_58866321a5_b.jpg",
-  "pagina": "https://www.flickr.com/photos/30067681@N08/7076958503",
-  "licenca": "cc_by",
-  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
-  "credito": "Cyro A. Silva",
-  "titulo": "Antiga viatura Chevrolet Veraneio da Polícia Civil de São Paulo",
-  "largura": 1024,
-  "altura": 638
- },
- {
-  "banco": "openverse",
-  "id": "0718bb58-60d0-432a-805f-70ec87f5852b",
-  "url": "https://live.staticflickr.com/2783/4253204597_876f05bc67_b.jpg",
-  "pagina": "https://www.flickr.com/photos/30067681@N08/4253204597",
-  "licenca": "cc_by",
-  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
-  "credito": "Cyro A. Silva",
-  "titulo": "Viaturas de 1910 - Polícia Civil de São Paulo",
-  "largura": 1024,
-  "altura": 574
- },
- {
-  "banco": "openverse",
-  "id": "93caea12-c47f-4442-abc1-e7662a2ce32b",
-  "url": "https://live.staticflickr.com/65535/51803828989_3129d26898_b.jpg",
-  "pagina": "https://www.flickr.com/photos/38014693@N04/51803828989",
-  "licenca": "cc_by",
-  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
-  "credito": "Governo do Estado de São Paulo",
-  "titulo": "Inauguração do COPOM DE São José dos Campos e 41o BPM/I de Jacareí",
-  "largura": 1024,
-  "altura": 682
- },
- {
-  "banco": "openverse",
-  "id": "8884d86b-dffb-4ccd-9d59-33b800fb9b95",
-  "url": "https://live.staticflickr.com/65535/48987314051_603522e6f7_b.jpg",
-  "pagina": "https://www.flickr.com/photos/38014693@N04/48987314051",
-  "licenca": "cc_by",
-  "licenca_url": "https://creativecommons.org/licenses/by/2.0/",
-  "credito": "Governo do Estado de São Paulo",
-  "titulo": "Coletiva de imprensa",
-  "largura": 1024,
-  "altura": 683
+  "credito": "Polícia Civil do Estado de Sergipe",
+  "titulo": "File:PCESE.png",
+  "largura": 1606,
+  "altura": 2094
  }
 ]
