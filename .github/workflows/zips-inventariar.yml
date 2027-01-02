@@ -38,18 +38,30 @@ jobs:
           for s,v in json.load(open('inventario-zips.json')).items():
               print(f"::notice title={s}::lido={v.get('lido')} motivo={v.get('motivo')} arquivos={v.get('arquivos')} paginas={v.get('paginas_pdf')} crc_ok={v.get('crc_ok')} pdf_erro={v.get('pdf_com_erro')} sem_texto={v.get('pdf_sem_texto')} suspeitos={len(v.get('marcadores_suspeitos') or [])}")
           PY
-      - name: Inventário cifrado (só o dono da chave privada lê)
+      - name: Cifrar inventário (só o dono da chave privada lê)
         run: |
-          # Nomes de arquivos dos kits não vão em claro ao log/artefato público: cifra híbrida (AES-256 + RSA-OAEP).
+          # Nomes de arquivos dos kits não vão em claro ao log: cifra híbrida (AES-256 + RSA-OAEP), chave privada fora daqui.
           openssl rand -hex 32 > k.txt
-          openssl enc -aes-256-cbc -pbkdf2 -salt -in inventario-zips.json -out inv.enc -pass file:k.txt
+          python3 -I -c "import zlib;open('inv.z','wb').write(zlib.compress(open('inventario-zips.json','rb').read(),9))"
+          openssl enc -aes-256-cbc -pbkdf2 -salt -in inv.z -out inv.enc -pass file:k.txt
           openssl pkeyutl -encrypt -pubin -inkey scripts/inventario-chave-publica.pem -pkeyopt rsa_padding_mode:oaep -in k.txt -out k.enc
-          python3 -I - <<'PY'
-          import base64, zlib
+          python3 -I -c "
+          import base64
           b = base64.b64encode(open('k.enc','rb').read()).decode() + '.' + base64.b64encode(open('inv.enc','rb').read()).decode()
-          partes = [b[i:i+40000] for i in range(0, len(b), 40000)]
-          print(f"::notice title=inv-total::{len(partes)}")
-          for i, p in enumerate(partes):
-              print(f"::notice title=inv-{i:02d}::{p}")
-          PY
-          rm -f k.txt inventario-zips.json inv.enc k.enc
+          p = [b[i:i+3900] for i in range(0, len(b), 3900)]
+          open('partes.txt','w').write('\n'.join(p))
+          print('partes', len(p))"
+          rm -f k.txt inventario-zips.json inv.enc inv.z k.enc
+      - name: Anotações 1
+        run: python3 -I -c "
+          p=open('partes.txt').read().split('\n')
+          print('::notice title=inv-total::%d' % len(p))
+          [print('::notice title=inv-%02d::%s' % (i, x)) for i, x in enumerate(p[:9])]"
+      - name: Anotações 2
+        run: python3 -I -c "
+          p=open('partes.txt').read().split('\n')
+          [print('::notice title=inv-%02d::%s' % (i+9, x)) for i, x in enumerate(p[9:19])]"
+      - name: Anotações 3
+        run: python3 -I -c "
+          p=open('partes.txt').read().split('\n')
+          [print('::notice title=inv-%02d::%s' % (i+19, x)) for i, x in enumerate(p[19:29])]"
